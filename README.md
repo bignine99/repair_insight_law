@@ -164,3 +164,104 @@ python service/retriever.py
 | Task D | 종합 보고서 | ✅ |
 | Task E | Graph 검색 N-hop BFS 강화 | ✅ |
 | Task F | 배포 패키징 | ✅ |
+| Phase 15 | 히어로 콘텐츠 대폭 보강 + AI 챗봇 최적화 | ✅ |
+| Phase 16 | SHA-256 비밀번호 보호 모달 | ✅ |
+| Phase 17 | UI/UX 정밀 조정 (탭 메뉴, 사이드바, 푸터) | ✅ |
+
+---
+
+## 9. Git 저장소 구조
+
+> ⚠️ **이 프로젝트는 두 개의 GitHub 레포와 두 개의 로컬 폴더로 구성됩니다.**
+
+### 9.1 레포지토리 매핑
+
+| 레포 | URL | 역할 |
+|------|-----|------|
+| **NNhomepage** | `https://github.com/bignine99/NNhomepage` | 전체 회사 홈페이지 (Next.js 앱) |
+| **repair_insight_law** | `https://github.com/bignine99/repair_insight_law` | 하자소송 데이터 파이프라인 |
+
+### 9.2 로컬 폴더 매핑
+
+| 폴더 | 경로 | 연결 레포 | 담당 영역 |
+|------|------|----------|----------|
+| **폴더 1** | `05 Code/251123_NNHomepage/` | `bignine99/NNhomepage` | 프론트엔드 소스 원본 |
+| **폴더 2** | `05_1_code/260501_Construction_Defect_Litigation/` | `bignine99/repair_insight_law` | 데이터 + 백엔드 |
+
+### 9.3 폴더 관계도
+
+```
+폴더 1: 251123_NNHomepage/              (GitHub: NNhomepage)
+├── src/app/repair_insight_law/
+│   ├── page.tsx                 ← 프론트엔드 원본 (서버 배포 소스)
+│   ├── components/              ← Dashboard, Sidebar, 탭 컴포넌트
+│   ├── lib/                     ← 데이터 레이어 (TypeScript)
+│   └── landing-effects.css
+└── (기타 홈페이지 라우트들...)
+
+폴더 2: 260501_Construction_Defect_Litigation/  (GitHub: repair_insight_law)
+├── scratch/page.tsx             ← 작업용 사본 (폴더 1과 동기화 필요)
+├── structured_v2/               ← 106건 정규화 JSON
+├── txt/                         ← 원본 판결문 텍스트
+├── service/                     ← Python RAG 백엔드
+├── scripts/                     ← 빌드 스크립트
+└── (문서, 데이터베이스 등)
+```
+
+---
+
+## 10. 배포 아키텍처
+
+```
+로컬 PC                           Naver Cloud Server
+┌──────────────────┐              ┌─────────────────────────────┐
+│ 폴더 1 (page.tsx)│──── SCP ────▶│ /root/homepage/             │
+│ 폴더 2 (data)    │──── SCP ────▶│ /root/repair_law/           │
+└──────────────────┘              │                             │
+                                  │ PM2 프로세스:                │
+                                  │  - ninetynine-hub (Next.js) │
+                                  │  - repair-law-rag (Python)  │
+                                  └─────────────────────────────┘
+```
+
+| 프로세스 | 포트 | 역할 |
+|---------|------|------|
+| `ninetynine-hub` | 3000 | Next.js 프론트엔드 |
+| `repair-law-rag` | 8501 | Python Hybrid RAG 백엔드 |
+
+---
+
+## 11. 보안 정책
+
+| 항목 | 조치 | 상태 |
+|------|------|------|
+| API Key | `.env` 파일 분리, `.gitignore` 등록 | ✅ |
+| 비밀번호 | SHA-256 해시만 코드에 저장, 평문 `[REDACTED]` | ✅ |
+| 서버 IP | 문서에서 `[SERVER_IP]`로 마스킹 | ✅ |
+| DB/임베딩 | `*.db`, `embeddings/`, `graph/` → `.gitignore` | ✅ |
+
+---
+
+## 12. 폴더 관리 규칙
+
+### 12.1 수정 시 원칙
+
+| 수정 대상 | 작업 폴더 | 커밋 레포 |
+|----------|----------|----------|
+| 프론트엔드 (page.tsx, 컴포넌트, CSS) | **폴더 1** (NNHomepage) | `NNhomepage` |
+| 데이터/백엔드 (JSON, Python, RAG) | **폴더 2** (Construction_Defect) | `repair_insight_law` |
+| 문서 (implementation_processes 등) | **폴더 2** | `repair_insight_law` |
+
+### 12.2 page.tsx 동기화 규칙
+
+프론트엔드 수정 시 반드시 **양쪽 폴더를 동기화**:
+```
+폴더 1에서 수정 → 서버 SCP 배포 → 폴더 2의 scratch/page.tsx에도 복사
+```
+
+### 12.3 커밋 전 보안 체크리스트
+
+- [ ] `git diff --cached -S "dongguk"` → 비밀번호 평문 없음
+- [ ] `git diff --cached -S "AIzaSy"` → API 키 없음
+- [ ] `git diff --cached -S "110.165"` → 서버 IP 없음
+- [ ] `.env` 파일이 `.gitignore`에 포함됨

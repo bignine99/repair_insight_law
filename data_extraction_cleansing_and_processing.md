@@ -417,4 +417,42 @@ v2에서 식별된 **차원 혼재** 문제의 근본적 해결을 위해 다음
 
 ---
 
+## 7. 프로젝트 저장소 및 배포 구조
+
+### 7.1 GitHub 저장소
+
+본 프로젝트의 산출물은 두 개의 GitHub 레포에 분산 관리된다.
+
+| 레포 | URL | 내용 |
+|------|-----|------|
+| **NNhomepage** | `https://github.com/bignine99/NNhomepage` | Next.js 프론트엔드 (page.tsx, 컴포넌트, 데이터 레이어) |
+| **repair_insight_law** | `https://github.com/bignine99/repair_insight_law` | 데이터 파이프라인 (106건 JSON, Python 스크립트, RAG 백엔드, 문서) |
+
+### 7.2 로컬 폴더 구조
+
+| 폴더 | 경로 | 레포 | 담당 |
+|------|------|------|------|
+| 폴더 1 | `05 Code/251123_NNHomepage/src/app/repair_insight_law/` | NNhomepage | 프론트엔드 소스 원본 |
+| 폴더 2 | `05_1_code/260501_Construction_Defect_Litigation/` | repair_insight_law | 데이터 + 백엔드 |
+
+### 7.3 서버 배포 구조
+
+프로덕션 서버(Naver Cloud)에는 두 개의 PM2 프로세스가 운영된다.
+
+| 프로세스 | 포트 | 소스 폴더 | 역할 |
+|---------|------|----------|------|
+| `ninetynine-hub` | 3000 | 폴더 1 → `/root/homepage/` | Next.js 프론트엔드 |
+| `repair-law-rag` | 8501 | 폴더 2 → `/root/repair_law/` | Python Hybrid RAG 백엔드 |
+
+### 7.4 보안 정책
+
+Git 커밋 시 다음 항목이 반드시 제외/마스킹되어야 한다:
+
+- `.env` (API 키) → `.gitignore`로 제외
+- `*.db`, `embeddings/`, `graph/` → `.gitignore`로 제외
+- 비밀번호 평문 → `[REDACTED]`로 마스킹
+- 서버 IP → `[SERVER_IP]`로 마스킹
+
+---
+
 > **부록**: 본 장에서 기술한 모든 스크립트 및 중간 산출물은 프로젝트 저장소의 `scratch/` 디렉토리에 보존되어 있으며, 정규화 매핑 테이블의 전체 명세는 `variable_normalization_plan.md`에 수록되어 있다.
