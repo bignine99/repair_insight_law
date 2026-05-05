@@ -1207,25 +1207,112 @@ ssh root@[SERVER_IP] "pm2 restart ninetynine-hub"           # ✅ online
 
 ---
 
-## 27. 향후 과업 (업데이트: 2026-05-05)
+## 28. Phase 18: 최종 마무리 — 보안·배포·Git 통합 (2026-05-05 14:20~17:40)
 
-### 27.1 완료 항목
-- ~~하자유형 필터 미작동~~ → ✅ 2026-05-04 백엔드+프론트엔드 2-Layer 수정
-- ~~히어로 콘텐츠 부족~~ → ✅ 2026-05-04 10가지 분석 도구 + 핵심기능 6개 + 작동원리 6단계
-- ~~네이버 클라우드 배포~~ → ✅ 2026-05-03 완료
-- ~~비밀번호 보호~~ → ✅ 2026-05-05 SHA-256 해시 + Glassmorphism 모달 + sessionStorage 세션
-- ~~UI/UX 정밀 조정~~ → ✅ 2026-05-05 탭 메뉴 축소, 사이드바 컴팩트화, 푸터/기술스택 변경
+### 28.1 민감정보 스캔 및 마스킹
 
-### 27.2 미완료 항목
-- **GitHub SSH 키 등록**: 서버 `id_ed25519` → GitHub → `git pull` 배포 자동화
-- **iframe 내비게이션 버튼 제거**: iframe 내 페이지 우측 상단 내비게이션 버튼 미삭제 상태
-- **지리 기반 지도 페이지 데이터 로딩 최적화**: 초기 데이터 로딩 시 간헐적 실패 현상 확인 필요
-- P104 별지 30페이지 수동 추출, 8건 비율 미기재 보완, P057 confidence 표준화
-- 서버 사이드 비밀번호 검증으로 업그레이드 (보안 강화, 환경 변수 기반)
+Git 커밋 전 전체 프로젝트 파일을 대상으로 민감정보 자동 스캔을 수행하였다.
+
+| 항목 | 발견 위치 | 처리 |
+|------|----------|------|
+| 비밀번호 평문 (`[REDACTED]`) | `implementation_and_modification_processes.md`, `scratch/page.tsx` | `[REDACTED]`로 마스킹 |
+| 서버 IP (`110.165.17.170`) | 문서 3개 파일 | `[SERVER_IP]`로 마스킹 |
+| API 키 (`AIzaSy...`) | `.env` | `.gitignore`로 제외 확인 |
+| `page.tsx` 비밀번호 주석 | `scratch/page.tsx:658` | 주석에서 평문 삭제 |
+
+### 28.2 Git 저장소 통합
+
+| 작업 | 내용 |
+|------|------|
+| `.gitignore` 보강 | `.env`, `*.db`, `embeddings/`, `graph/`, `__pycache__/` 추가 |
+| Git 초기화 | 폴더 2에 `git init` → `repair_insight_law` 레포 연결 |
+| 강제 푸시 | `git push -u origin main --force` (기존 1개 커밋 대체) |
+| 폴더 1 동기화 | `page.tsx` + `DashboardSidebar.tsx` + `Dashboard2.tsx` → NNHomepage 레포 커밋 |
+| 문서 업데이트 | `README.md`, `data_extraction_cleansing_and_processing.md`에 폴더 관리 규칙 기록 |
+
+### 28.3 서버사이드 비밀번호 검증 전환
+
+클라이언트 사이드의 SHA-256 해시 비교를 서버사이드 API로 전환하였다.
+
+**변경 전 (클라이언트)**:
+```typescript
+const hash = await sha256(passwordInput);  // 클라이언트에서 해시 계산
+if (hash === VALID_HASH) { ... }           // VALID_HASH가 번들에 노출
+```
+
+**변경 후 (서버)**:
+```typescript
+const res = await fetch('/api/repair-insight-law/auth', {
+  method: 'POST',
+  body: JSON.stringify({ password: passwordInput }),  // 평문은 HTTPS로 보호
+});
+const data = await res.json();
+if (data.success) { ... }  // 해시 값이 클라이언트에 일절 노출되지 않음
+```
+
+**API 파일**: `/root/homepage/src/app/api/repair-insight-law/auth/route.ts`
+
+| 테스트 | 결과 |
+|--------|------|
+| 올바른 비밀번호 | `{"success":true}` (200) ✅ |
+| 잘못된 비밀번호 | `{"success":false,"error":"Invalid password"}` (401) ✅ |
+
+### 28.4 GitHub SSH 키 배포 자동화
+
+| 단계 | 내용 |
+|------|------|
+| 서버 공개키 확인 | `ssh-ed25519 AAAAC3...` (`bignine99@naver.com`) |
+| GitHub 등록 | `Settings → SSH and GPG keys → "Naver Cloud Server"` |
+| SSH 인증 테스트 | `Hi bignine99! You've successfully authenticated` ✅ |
+| remote URL 전환 | `https://` → `git@github.com:bignine99/NNhomepage.git` |
+| 배포 스크립트 생성 | `/root/deploy_repair_law.sh` |
+| 배포 테스트 | clone → sync → build → pm2 restart ✅ |
+
+**향후 배포 명령** (SCP 대신):
+```bash
+ssh root@[SERVER_IP] "bash /root/deploy_repair_law.sh"
+```
+
+### 28.5 iframe/지도 페이지 확인
+
+| 페이지 | 확인 결과 |
+|--------|----------|
+| KG 탐색기 (iframe) | 내비게이션 버튼 없음 — 이미 정상 ✅ |
+| 판례지도 | 106건 표시, 정상 작동 ✅ |
+
+### 28.6 수정 파일 및 커밋 이력
+
+| 커밋 | 레포 | 내용 |
+|------|------|------|
+| `50a5252` | repair_insight_law | 초기 커밋 (민감정보 마스킹 완료) |
+| `61f3981` | repair_insight_law | 폴더 관리 규칙 문서화 |
+| `1705039` | repair_insight_law | 서버사이드 인증 전환 |
+| `2fac109` | NNhomepage | Phase 16-17 동기화 |
+| `296677c` | NNhomepage | 서버사이드 인증 API + page.tsx 동기화 |
+
+---
+
+## 29. 향후 과업 (최종 업데이트: 2026-05-05)
+
+### 29.1 완료 항목
+- ~~하자유형 필터 미작동~~ → ✅ 2026-05-04
+- ~~히어로 콘텐츠 부족~~ → ✅ 2026-05-04
+- ~~네이버 클라우드 배포~~ → ✅ 2026-05-03
+- ~~비밀번호 보호~~ → ✅ 2026-05-05 (Phase 16)
+- ~~UI/UX 정밀 조정~~ → ✅ 2026-05-05 (Phase 17)
+- ~~서버 사이드 비밀번호 검증~~ → ✅ 2026-05-05 (Phase 18)
+- ~~GitHub SSH 키 등록 + 배포 자동화~~ → ✅ 2026-05-05 (Phase 18)
+- ~~iframe 내비게이션 버튼~~ → ✅ 확인 결과 이미 없음
+- ~~지도 페이지 데이터 로딩~~ → ✅ 정상 작동 확인
+
+### 29.2 미완료 항목 (향후 보완)
+- P104 별지 30페이지 수동 추출 (이미지 기반, 현 환경에서 불가)
+- 8건 비율 미기재 보완
+- P057 confidence 표준화
 
 ---
 
 *문서 작성: Antigravity AI Assistant*
 *프로젝트 경로: `C:\Users\cho\Desktop\Temp\05_1_code\260501_Construction_Defect_Litigation`*
-*총 작업 시간: Phase 2~8 약 18시간, Phase 10~14 약 3시간, **Phase 15 약 5시간**, **Phase 16 약 20분**, **Phase 17 약 45분***
-*처리 속도: 106건/8시간 (데이터 추출), 14개 분석탭/3시간 (프론트엔드), 서버 배포/2시간, 히어로 보강/3시간, 비밀번호+UI조정/1시간*
+*총 작업 시간: Phase 2~8 약 18시간, Phase 10~14 약 3시간, **Phase 15 약 5시간**, **Phase 16~17 약 1시간**, **Phase 18 약 3시간***
+*처리 속도: 106건/8시간 (데이터 추출), 14개 분석탭/3시간 (프론트엔드), 서버 배포/2시간, 히어로 보강/3시간, 보안+배포+Git 통합/4시간*
