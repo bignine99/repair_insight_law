@@ -646,18 +646,7 @@ export default function RepairInsightLawPage() {
     }
   }, []);
 
-  // SHA-256 hash function
-  const sha256 = async (text: string): Promise<string> => {
-    const encoder = new TextEncoder();
-    const data = encoder.encode(text);
-    const hashBuffer = await crypto.subtle.digest('SHA-256', data);
-    const hashArray = Array.from(new Uint8Array(hashBuffer));
-    return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
-  };
-
-  // Password hash (SHA-256)
-  const VALID_HASH = '43940da5ef4fd87e998c1c5311a85ddcd5fd5a3985f52cb6606b98f93ac0a342';
-
+  // Server-side password validation
   const handleProtectedAccess = (tab: typeof activeTab = 'dashboard') => {
     if (isAuthenticated) {
       setView('app');
@@ -677,18 +666,27 @@ export default function RepairInsightLawPage() {
       setPasswordError('비밀번호를 입력해 주세요.');
       return;
     }
-    const hash = await sha256(passwordInput);
-    if (hash === VALID_HASH) {
-      setIsAuthenticated(true);
-      sessionStorage.setItem('repair_insight_auth', 'authenticated');
-      setShowPasswordModal(false);
-      setPasswordInput('');
-      setPasswordError('');
-      setView('app');
-      setActiveTab(pendingTab);
-    } else {
-      setPasswordError('비밀번호가 일치하지 않습니다.');
-      setPasswordInput('');
+    try {
+      const res = await fetch('/api/repair-insight-law/auth', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ password: passwordInput }),
+      });
+      const data = await res.json();
+      if (data.success) {
+        setIsAuthenticated(true);
+        sessionStorage.setItem('repair_insight_auth', 'authenticated');
+        setShowPasswordModal(false);
+        setPasswordInput('');
+        setPasswordError('');
+        setView('app');
+        setActiveTab(pendingTab);
+      } else {
+        setPasswordError('비밀번호가 일치하지 않습니다.');
+        setPasswordInput('');
+      }
+    } catch {
+      setPasswordError('서버 연결에 실패했습니다.');
     }
   };
 
