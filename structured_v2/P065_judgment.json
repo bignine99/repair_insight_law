@@ -1,0 +1,190 @@
+{
+  "project": {
+    "project_id": "P065",
+    "case_no": "2020가합108770",
+    "case_name": "손해배상(기)",
+    "project_name": "첫마을1단지퍼스트프라임",
+    "location": "세종특별자치시 노을3로 14(한솔동)",
+    "total_units": 895,
+    "total_buildings": 11,
+    "use_approval_date": "2011-11-30",
+    "lawsuit_date": "2020-09-28",
+    "judgment_date": "2023-08-24",
+    "court_name": "대전지방법원",
+    "court_division": "제12민사부"
+  },
+  "parties": [
+    {
+      "party_name": "첫마을1단지아파트입주자대표회의",
+      "party_role": "원고",
+      "representative": "구종덕(회장)",
+      "law_firm": "법무법인 중추(담당변호사 소준)",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.944506,
+      "firm_name": "중추"
+    },
+    {
+      "party_name": "한국토지주택공사",
+      "party_role": "피고_분양자",
+      "representative": "이한준(사장)",
+      "law_firm": "법무법인 공유(담당변호사 이창록)",
+      "construction_scope": "사업주체/분양자. 구 집합건물법§9①+민법§667~671 하자담보책임. 설계+분양 주체. 스프링클러 배관 설계상 하자(M형 동관 공식 취약→사용검사 전 하자). 사용검사 전 하자+10년차 하자만 청구(1~5년차 기 보수/합의)",
+      "liability_ratio": 0.5,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_분양자(LH)",
+      "developer_type": "LH",
+      "firm_name": "공유"
+    },
+    {
+      "party_name": "금호건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "서재환(대표이사)",
+      "law_firm": "법무법인 한샘(담당변호사 김한수, 옥종호)",
+      "construction_scope": "시공사(보조참가인). LH로부터 도급받아 시공. 소송비용 중 보조참가 부분 30% 원고, 70% 금호건설 부담",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고보조참가인(시공사)",
+      "contractor_group": "금호건설",
+      "firm_name": "한샘"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "스프링클러_배관_설계상하자",
+      "work_type_major": "소방",
+      "work_type_detail": "스프링클러 배관 누수(3,300,040,831원). M형 동관(구리)→공식 부식→누수. 피고: 3년차 소화설비 하자→제척기간 도과. 법원: (1)M형 동관=공식 취약 재질→설계상 하자(사용검사 전 하자), (2)호칭지름 25A뿐 아니라 전체 배관 교체 필요(부식 진행 중/안전장치), (3)스프링클러=공용부분(전유부분 내 설치분 포함: 공동주택관리법+하자판정기준§6의2②), (4)표본 조사 기반 전체 산정 허용, (5)보수비: 세대내 2,349M+공용부 950M=3,300M(원고 주장 3,534M 중 초과분 배척)",
+      "location_category": "공용+전유",
+      "location_sub": "기계/전기실",
+      "defect_type": "설계하자",
+      "warranty_year": "사용검사전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "M형 동관=공식 취약→설계상 하자(사용검사 전)",
+        "secondary_causes": [
+          "KAIST 연구보고서(2017)",
+          "공식=산소농도차전지→배관 부식",
+          "전체 배관 교체(안전)"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.5
+      },
+      "warranty_year_raw": "사용검사 전",
+      "location_category_raw": "공용부분(전유부분 포함)",
+      "location_sub_raw": "전동 스프링클러 배관",
+      "defect_type_raw": "설계상 하자",
+      "item_type": "법리",
+      "work_class": "소방공사",
+      "work_class_code": "6",
+      "work_type_standard": "소화설비공사",
+      "work_type_standard_code": "6-03",
+      "location_space": null
+    },
+    {
+      "defect_id": "방화문_세트별불합격률",
+      "work_type_major": "소방",
+      "work_type_detail": "공용부/현관문/대피공간 방화문 성능 불량. 피고: 개별 불합격률 기준+재시공비 5,054,470원 공제+고철 이익 공제. 법원: (1)세트별 불합격률 적용(KS F 2268-1: 2개 시험체→1세트 의제→어느 하나 부적합→전체 부적합), (2)재시공비 미공제(원고가 감정비로 지급), (3)고철 이익 공제 인정",
+      "location_category": "공용+전유",
+      "location_sub": "복도/계단실",
+      "defect_type": "시공불량",
+      "warranty_year": "사용검사전",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "세트별 불합격률 적용(KS F 2268-1)+고철 이익 공제",
+        "secondary_causes": [
+          "재시공비 미공제(원고 지급)"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.5
+      },
+      "judgment_result_raw": "PARTIALLY_ACCEPTED",
+      "work_type_major_raw": "소방/안전",
+      "warranty_year_raw": "사용검사 전",
+      "location_category_raw": "공용/전유",
+      "location_sub_raw": "계단실/현관문/대피공간",
+      "defect_type_raw": "부실시공",
+      "item_type": "하자",
+      "work_class": "소방공사",
+      "work_class_code": "6",
+      "work_type_standard": "소화설비공사",
+      "work_type_standard_code": "6-03",
+      "location_space": "계단실"
+    },
+    {
+      "defect_id": "타일뒤채움_100%_노무비포함",
+      "work_type_major": "건축",
+      "work_type_detail": "부대복리시설/세대 욕실 벽체 타일 뒤채움 부족(실제 48.27%/53.49%). 피고: 80% 기준+재료비 차액만. 법원: (1)시방서+표준시방서→빈틈없이 뒤채움 지시→100% 기준, (2)대한건축학회 지침 80%=최소 오차 발생률(목표 아님), (3)노무비 포함(모르타르 운반·배합·비빔·평활도 작업량 증가)",
+      "location_category": "공용+전유",
+      "location_sub": "세대내부",
+      "defect_type": "시공불량",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "뒤채움률 100% 기준+노무비 포함(시공비 차액)",
+        "secondary_causes": [
+          "80%=최소 오차율(목표 아님)",
+          "실제 48~53%→명백한 하자"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.5
+      },
+      "warranty_year_raw": "변경시공",
+      "location_category_raw": "공용/전유",
+      "location_sub_raw": "부대복리시설/세대 욕실",
+      "defect_type_raw": "부실시공",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "욕실"
+    },
+    {
+      "defect_id": "계단실방화문_유효너비_하자제외",
+      "work_type_major": "건축",
+      "work_type_detail": "계단실 방화문 유효너비 미달(문짝-문틀 870mm vs 기준 900mm). 법원: (1)건축물방화구조규칙→유효너비=문틀 안쪽 간(안목치수), (2)감정인: 최초→문틀간 920mm(하자 제외)→보완→문짝-문틀 870mm(하자 인정)=동일 규정 근거 상반 결론, (3)문짝-문틀 간격=유효너비 해석 부합 않음, (4)30mm 미달→대피 현실적 지장 없음→하자 제외",
+      "location_category": "공용부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "사용검사전",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "유효너비=안목치수(문틀 안쪽)→920mm≥900mm→하자 아님",
+        "secondary_causes": [
+          "감정인 상반 결론→합리적 근거 부족",
+          "30mm 미달→현실적 지장 없음"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year_raw": "사용검사 전",
+      "location_sub_raw": "계단실 방화문",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "세대내부"
+    }
+  ],
+  "warranty_bonds": [],
+  "liability_aggregation": [
+    {
+      "responsible_party": "한국토지주택공사(LH/분양자)",
+      "area_type": "채권양도 844세대(94.4506%)",
+      "warranty_year": "사용검사 전+10년차(1~5년차 기 보수/합의)",
+      "repair_cost_subtotal": 7203692789,
+      "repair_cost_adjusted": 6802931091,
+      "joint_liability_amount": null,
+      "final_liability_amount": 3401465545,
+      "notes": "공용4,907M+전유2,296M=7,203M→양도비율94.4506%→공용4,635M+전유2,167M=6,802M×50%=3,401,465,545원. 1차(675세대/76.00%): 2,733,728,186원 중 900M 선행+나머지 1,833M, 2~5차: 667,737,359원. 스프링클러 전체 교체 3,300M 포함. 소송비용: 원고 30%, 피고 70%. 민법 연5%→판결선고일 후 연12%"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 4,
+    "has_appendix_table": true,
+    "appendix_pages": "별지1(하자보수비 목록표), 별지2(채권양도세대별 하자보수비), 별지3(총괄표) - 7페이지 별지",
+    "extraction_confidence": "high",
+    "extraction_notes": "28/35페이지 추출(별지 7페이지). 주요 판시: (1)LH 단독 피고(금호건설=보조참가인), (2)스프링클러 M형 동관=설계상 하자(사용검사 전)→전체 배관 교체 3,300M, (3)방화문 세트별 불합격률(KS F 2268-1)+고철 공제, (4)타일 뒤채움 100% 기준(80%=최소 오차율), (5)계단실 방화문 유효너비 하자 제외(안목치수 해석), (6)보통인부 고소할증 적용(건설감정실무), (7)노무비 포함 시공비 차액, (8)책임제한 50%(높은 감액률: 사용검사 후 약 9.5년 경과+스프링클러 설계 하자 고려), (9)895세대 11동(세종시 첫마을1단지), (10)대전지방법원"
+  }
+}

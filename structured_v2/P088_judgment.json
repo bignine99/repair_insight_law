@@ -1,0 +1,256 @@
+{
+  "project": {
+    "project_id": "P088",
+    "case_no": "2021가합526253",
+    "case_name": "하자보수에 갈음하는 손해배상 등 청구",
+    "project_name": "오산센트럴푸르지오",
+    "location": "오산시 현충로 107-30(오산동)",
+    "total_units": 920,
+    "total_buildings": 10,
+    "use_approval_date": "2018-10-22",
+    "lawsuit_date": "2021-06-08",
+    "judgment_date": "2023-10-25",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제36민사부"
+  },
+  "parties": [
+    {
+      "party_name": "오산센트럴푸르지오 입주자대표회의",
+      "party_role": "원고",
+      "representative": "김지현(회장)",
+      "law_firm": "변호사 김남식,이명재,이호영,최연희",
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9923,
+      "firm_name": "개인변호사"
+    },
+    {
+      "party_name": "군인공제회",
+      "party_role": "피고_분양자",
+      "representative": "김유근(이사장)",
+      "law_firm": "법무법인 화인(담당변호사 이형규,황석현)",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_분양자(단독)",
+      "developer_type": "민간시행사",
+      "firm_name": "화인"
+    },
+    {
+      "party_name": "주식회사 대우건설",
+      "party_role": "피고_시공사",
+      "representative": "백정완(대표이사)",
+      "law_firm": "법무법인 화인",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_시공사(§9③ 불인정→분양자 유자력→청구기각)",
+      "contractor_group": "대우건설",
+      "firm_name": "화인"
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증사",
+      "representative": "이재광(사장)",
+      "law_firm": "법무법인 화인",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증",
+      "guarantor_group": "주택도시보증공사",
+      "firm_name": "화인"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "액체방수_4mm기준",
+      "work_type_major": "방수",
+      "work_type_detail": "[공용11-7,9,10,전유11-2,3] 2013표준시방서=4mm. 1994시방서 10/6mm 배척. 준공도면/시방서에 두께지시 없음→4mm 적용. 노무비 포함",
+      "location_category": "공용+전유",
+      "location_sub": "세대내부",
+      "warranty_year": "해당없음",
+      "judgment_result": "PARTIAL",
+      "judgment_result_raw": "PARTIAL(4mm기준)",
+      "warranty_year_raw": "변경시공",
+      "location_category_raw": "공용/전유",
+      "location_sub_raw": "방수",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "방수코킹공사",
+      "work_type_standard_code": "1-08",
+      "location_space": null
+    },
+    {
+      "defect_id": "층간균열_충전식",
+      "work_type_major": "건축",
+      "work_type_detail": "[공용1-01~02] 0.3mm미만 포함. 방수키 시공 주장→BUT 누수외 외기유입/결로/단열저하 미차단→충전식 인정",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "warranty_year": "10년차",
+      "judgment_result": "ACCEPTED",
+      "work_type_major_raw": "건축/구조",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "철근콘크리트공사",
+      "work_type_standard_code": "1-03",
+      "location_space": "외벽"
+    },
+    {
+      "defect_id": "타일_뒤채움_100%",
+      "work_type_major": "건축",
+      "work_type_detail": "[전유11-04] 표준시방서=100%. 공사시방서=70%(설계상하자 여지). 80%=최소기준. 분양자=설계하자 책임→100%기준 48,965,948원",
+      "location_category": "전유부분",
+      "location_sub": "마감상세",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "work_type_major_raw": "건축/타일",
+      "warranty_year_raw": "변경시공",
+      "location_sub_raw": "타일",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "타일공사",
+      "work_type_standard_code": "1-10",
+      "location_space": null
+    },
+    {
+      "defect_id": "조경수_고사_인정_추가식재_공제",
+      "work_type_major": "조경",
+      "work_type_detail": "[공용8-09] 고사=시공상하자(단기고사불가). [공용10-11] 추가식재비43M 공제→88,457,856원으로 제한",
+      "location_category": "공용부분",
+      "location_sub": "단지조경",
+      "warranty_year": "3년차",
+      "judgment_result": "PARTIAL",
+      "judgment_result_raw": "PARTIAL(일부공제)",
+      "location_sub_raw": "조경",
+      "item_type": "하자",
+      "work_class": "조경공사",
+      "work_class_code": "3",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "3-01",
+      "location_space": "외부단지"
+    },
+    {
+      "defect_id": "준공내역서_설계도서",
+      "work_type_major": "법리",
+      "work_type_detail": "[공용11-24] 지하주차장 뿜칠 10mm. 시설물안전법§17→준공내역서=수량산출서=설계도서. 준공도면 보충 기준",
+      "location_category": "공용부분",
+      "location_sub": "단열",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "변경시공",
+      "location_sub_raw": "단열",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "선보수비_제외",
+      "work_type_major": "법리",
+      "work_type_detail": "8,062,700원: 감정인 미검토(하자여부/담보기간내 발생/적정비용). 지출증빙 미확인→전액 제외",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "REJECTED",
+      "work_type_major_raw": "법리",
+      "location_sub_raw": "선보수",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "퇴직공제부금비_반영",
+      "work_type_major": "법리",
+      "work_type_detail": "건설산업기본법§87=의무가입 대상 아니라도 퇴직공제부금은 객관적 공사비 구성요소. 퇴직공제 가입업체 참여 확대 정책취지→하자보수비 포함",
+      "location_category": null,
+      "location_sub": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "공사비 구성",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "시공사_직접책임_불인정",
+      "work_type_major": "법리",
+      "work_type_detail": "군인공제회 유자력→대우건설 §9③ 불인정→청구기각",
+      "location_category": null,
+      "location_sub": "시공사직접책임",
+      "warranty_year": "해당없음",
+      "judgment_result": "REJECTED",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "시공사 직접책임",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 613923331,
+      "judgment_amount": 347235913,
+      "status": "85%적용",
+      "bond_type_raw": "하자보수보증(2년)",
+      "bond_year": 2
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1637128884,
+      "judgment_amount": 339366441,
+      "status": "85%적용",
+      "bond_type_raw": "하자보수보증(3년)",
+      "bond_year": 3
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1023205553,
+      "judgment_amount": 53214933,
+      "status": "85%적용",
+      "bond_type_raw": "하자보수보증(5년)",
+      "bond_year": 5
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 818564442,
+      "judgment_amount": 663634031,
+      "status": "85%적용",
+      "bond_type_raw": "하자보수보증(10년)",
+      "bond_year": 10
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "군인공제회(분양자, 단독)",
+      "area_type": "채권양도913세대(99.23%)",
+      "final_liability_amount": 2305205556,
+      "notes": "공용1,762M+전유949M=2,712M×85%=2,305M. 시공사(대우건설) §9③ 불인정→분양자 유자력. 3차 양도 47.5세대 2년차 제척기간 도과. 민법 연5%→판결선고일 후 연12%"
+    },
+    {
+      "responsible_party": "주택도시보증공사(보증, 공동+단독)",
+      "area_type": "사용검사 후 하자(2~10년)",
+      "final_liability_amount": 1403451318,
+      "notes": "공동1,376M+단독26.6M=1,403M. 85%적용. 상법 연6%→판결선고일 후 연12%"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 8,
+    "has_appendix_table": true,
+    "appendix_pages": "별지1~4(24페이지)",
+    "extraction_confidence": "high",
+    "extraction_notes": "62페이지(본문38+별지24) 추출. 서울중앙지방법원. 군인공제회(분양)+대우건설(시공,유자력→기각)+주택도시보증공사. 주요 판시: (1)85%책임제한, (2)액체방수 4mm, (3)층간균열 충전식, (4)타일100%(공사시방서70%=설계하자), (5)조경수 추가식재비 공제, (6)준공내역서=설계도서, (7)선보수비 제외, (8)퇴직공제부금비 반영"
+  }
+}

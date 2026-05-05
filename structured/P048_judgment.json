@@ -1,0 +1,205 @@
+{
+  "project": {
+    "project_id": "P048",
+    "case_no": "2018가합588107",
+    "case_name": "하자보수금 등 청구의 소",
+    "project_name": "꿈의숲롯데캐슬아파트",
+    "location": "서울 강북구 오현로 56 (미아동)",
+    "total_units": 615,
+    "total_buildings": 11,
+    "use_approval_date": "2017-02-27",
+    "lawsuit_date": "2018-10-11",
+    "judgment_date": "2021-11-24",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제24민사부"
+  },
+  "parties": [
+    {
+      "party_name": "꿈의숲롯데캐슬아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "윤서준",
+      "law_firm": "법무법인 산하",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.970606
+    },
+    {
+      "party_name": "미아제4구역주택재개발정비사업조합",
+      "party_role": "피고_발주자",
+      "representative": "김대웅",
+      "law_firm": "변호사 유정우",
+      "construction_scope": null,
+      "liability_ratio": 0.9,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "하석주",
+      "law_firm": "법무법인 민주",
+      "construction_scope": "이 사건 아파트 신축공사 전체",
+      "liability_ratio": 0.9,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "이재광",
+      "law_firm": "법무법인 민주",
+      "construction_scope": null,
+      "liability_ratio": 0.9,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용001-16",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "외벽 층간균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "location_detail": "각 동 외벽 층이음 부위",
+      "building_no": null,
+      "defect_description": "폭 0.3mm 미만의 미세한 층간균열 발생",
+      "defect_type": "균열",
+      "defect_severity": [
+        "기능상",
+        "안전상",
+        "미관상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.9,
+        "cause_note": "미세균열이라도 방치 시 내구력 감소 우려가 있어 충전식 보수공법 적용이 타당함"
+      }
+    },
+    {
+      "defect_id": "전유31",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실 벽체 타일",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "각 세대 욕실",
+      "building_no": null,
+      "defect_description": "욕실 벽체 타일 뒷채움 부족(조사결과 22.22%)",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.9,
+        "cause_note": "시방서상 뒷면에 빈틈이 없어야 하나 현저히 부족하여 하자로 판정함"
+      }
+    },
+    {
+      "defect_id": "공용041",
+      "work_type_major": "마감",
+      "work_type_detail": "시멘트 몰탈",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "location_detail": "각 동 지하층/지상 1층 EV홀 벽체",
+      "building_no": null,
+      "defect_description": "벽체 바탕용 시멘트 몰탈 미시공",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.9,
+        "cause_note": "설계도면상 지시된 시멘트 몰탈 시공이 누락되었으므로 하자로 인정함"
+      }
+    },
+    {
+      "defect_id": "전유28",
+      "work_type_major": "기타",
+      "work_type_detail": "피난용 발판",
+      "location_category": "전유부분",
+      "location_sub": "발코니",
+      "location_detail": "지상 3~10층 대피공간 창호 주변",
+      "building_no": null,
+      "defect_description": "법규상 높이 기준 미달 및 피난용 발판 미시공",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "안전상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "exclusion_reason": "피난기구(완강기)가 설치된 특정 층 세대에만 적용하도록 수정",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.9,
+        "cause_note": "화재안전기준에 따른 안전시설 미비로 하자로 인정함"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "강북구청장 (이후 원고 승계)",
+      "warranty_year": "2년차",
+      "bond_period_start": "2017-02-27",
+      "bond_period_end": "2019-02-26",
+      "bond_amount": 552689925,
+      "work_scope": "사용검사 후 2년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "강북구청장 (이후 원고 승계)",
+      "warranty_year": "10년차",
+      "bond_period_start": "2017-02-27",
+      "bond_period_end": "2027-02-26",
+      "bond_amount": 736919899,
+      "work_scope": "사용검사 후 10년차 하자"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "미아제4구역주택재개발정비사업조합, 롯데건설 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1090769471,
+      "repair_cost_adjusted": 981692521,
+      "joint_liability_amount": 981692521,
+      "final_liability_amount": 981692521
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 662059398,
+      "repair_cost_adjusted": 595853456,
+      "joint_liability_amount": 579097138,
+      "final_liability_amount": 595853456
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 4,
+    "has_appendix_table": true,
+    "appendix_pages": "26-30",
+    "extraction_confidence": "high",
+    "extraction_notes": "P048 신규: 꿈의숲롯데캐슬. 재개발(미아제4구역), 조합 해산으로 롯데건설 연대책임. 욕실 타일 뒷채움 22.22%(극저). 채권양도비율 97.06%, 책임제한 90%. project_id P046→P048 보정."
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "project": {
+    "project_id": "P003",
+    "case_no": "2014가합3312",
+    "case_name": "손해배상(기) 등",
+    "project_name": "장산1차롯데낙천대아파트",
+    "location": "부산 해운대구 반여로 133(반여동, 장산1차롯데낙천대아파트)",
+    "total_units": 1198,
+    "total_buildings": null,
+    "use_approval_date": "2004-10-27",
+    "lawsuit_date": "2014-10-17",
+    "judgment_date": "2017-11-10",
+    "court_name": "부산지방법원",
+    "court_division": "제2민사부",
+    "court_name_raw": "부산지방법원 동부지원"
+  },
+  "parties": [
+    {
+      "party_name": "장산1차롯데낙천대아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "조영진",
+      "law_firm": "법무법인 청률",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.828,
+      "firm_name": "청률"
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공겸분양",
+      "representative": "김치현",
+      "law_firm": "법무법인 정인",
+      "construction_scope": "시행 및 시공 전체",
+      "liability_ratio": 0.4,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_시행사겸시공사",
+      "contractor_group": "롯데건설",
+      "developer_type": "민간시행사",
+      "firm_name": "정인"
+    },
+    {
+      "party_name": "서울보증보험 주식회사",
+      "party_role": "피고_보증사",
+      "representative": "김병기",
+      "law_firm": "법무법인 정인",
+      "construction_scope": "롯데건설 하자보수 보증",
+      "liability_ratio": 0.4,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증기관",
+      "guarantor_group": "서울보증보험",
+      "firm_name": "정인"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용1-1/1-7/1-27/1-29",
+      "work_type_major": "마감",
+      "work_type_detail": "지하주차장 천정 균열 보수 후 도장마감 불량, 경사로 천정 마감재 상이시공, 천정 균열/누수/백화",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "도장마감 단가 과다",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "지하주차장",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "지하층",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "공용1-6/1-12",
+      "work_type_major": "마감",
+      "work_type_detail": "지하주차장 바닥 에폭시 박리/박락 및 바탕면 요철",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "차량통행 마찰"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "지하주차장",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "지하층",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "공용1-109",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "외벽 층간 시공 이음부 균열 및 보수 후 재균열",
+      "location_category": "공용부분",
+      "defect_type": "균열",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "공법한계",
+          "환경요인"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      },
+      "warranty_year": "2년차",
+      "location_sub": "외벽",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "철근콘크리트공사",
+      "work_type_standard_code": "1-03",
+      "location_space": "외벽"
+    },
+    {
+      "defect_id": "공용1-221",
+      "work_type_major": "토목",
+      "work_type_detail": "지상 옥외주차장 아스콘 포장 시공불량",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      },
+      "warranty_year": "2년차",
+      "location_sub": "지하주차장",
+      "item_type": "하자",
+      "work_class": "토목공사",
+      "work_class_code": "2",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "2-01",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "공용1-224",
+      "work_type_major": "토목",
+      "work_type_detail": "과속방지턱 설치 높이 과다(10cm 초과)",
+      "location_category": "공용부분",
+      "defect_type": "규격불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "규격 위반",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      },
+      "warranty_year": "2년차",
+      "location_sub": "기타",
+      "item_type": "하자",
+      "work_class": "토목공사",
+      "work_class_code": "2",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "2-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "공용1-241",
+      "work_type_major": "조경",
+      "work_type_detail": "단지 내 식재된 수목의 고사",
+      "location_category": "공용부분",
+      "defect_type": "고사",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "부실시공",
+        "secondary_causes": [
+          "유지관리 잘못"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      },
+      "warranty_year": "2년차",
+      "location_sub": "단지조경",
+      "location_sub_raw": "단지내",
+      "item_type": "하자",
+      "work_class": "조경공사",
+      "work_class_code": "3",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "3-01",
+      "location_space": "외부단지"
+    },
+    {
+      "defect_id": "공용1-247",
+      "work_type_major": "마감",
+      "work_type_detail": "종합안내표지판 미설치 및 위치 변경",
+      "location_category": "공용부분",
+      "defect_type": "변경시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "변경시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "공용1-278/1-279/1-280",
+      "work_type_major": "기계설비",
+      "work_type_detail": "변전실 환기불량, 방재센터 에어컨 미설치, 노인정 난방열량 부족",
+      "location_category": "공용부분",
+      "defect_type": "설계하자",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "설계도서와 동일 시공, 기능상 문제 미인정",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "기계설비공사",
+      "work_class_code": "5",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "5-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "전유2-26",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실 천정판 오염 및 곰팡이 발생",
+      "location_category": "전유부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "세대내부",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "세대내부"
+    },
+    {
+      "defect_id": "전유2-28",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실 거울 및 수건장 거울 변색",
+      "location_category": "전유부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "유지관리 잘못"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "세대내부",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "세대내부"
+    },
+    {
+      "defect_id": "전유2-75/2-86",
+      "work_type_major": "마감",
+      "work_type_detail": "전면발코니 바닥 타일 균열/표면 탈락 및 구배 불량",
+      "location_category": "전유부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "발코니",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "발코니"
+    },
+    {
+      "defect_id": "공용 공통(도색공사)",
+      "work_type_major": "마감",
+      "work_type_detail": "재도장 바탕만들기 관련 페인트 긁어내기 공정 포함 여부",
+      "location_category": "공용부분",
+      "defect_type": "보수비산정",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "보수 공정 인정",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": null
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "1년차",
+      "bond_period_start": "2004-10-30",
+      "bond_period_end": "2005-10-29",
+      "bond_amount": 423916280,
+      "work_scope": "1년차 하자",
+      "bond_type_raw": "공동주택하자보증금"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "2년차",
+      "bond_period_start": "2004-10-30",
+      "bond_period_end": "2006-10-29",
+      "bond_amount": 423916280,
+      "work_scope": "2년차 하자",
+      "bond_type_raw": "공동주택하자보증금"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "3년차",
+      "bond_period_start": "2004-10-30",
+      "bond_period_end": "2007-10-29",
+      "bond_amount": 635874440,
+      "work_scope": "3년차 하자",
+      "bond_type_raw": "공동주택하자보증금"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "5년차",
+      "bond_period_start": "2004-10-30",
+      "bond_period_end": "2009-10-29",
+      "bond_amount": 317937210,
+      "work_scope": "5년차 하자",
+      "bond_type_raw": "공동주택하자보증금"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "10년차",
+      "bond_period_start": "2004-10-30",
+      "bond_period_end": "2014-10-29",
+      "bond_amount": 317937210,
+      "work_scope": "10년차 하자",
+      "bond_type_raw": "공동주택하자보증금"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "롯데건설 주식회사",
+      "area_type": "공용부분+전유부분(채권양도세대)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 657498591,
+      "repair_cost_adjusted": 262999436,
+      "joint_liability_amount": 207243893,
+      "final_liability_amount": 262999436
+    },
+    {
+      "responsible_party": "서울보증보험 주식회사",
+      "area_type": "사용검사 후 하자 보증",
+      "warranty_year": null,
+      "repair_cost_subtotal": 518109734,
+      "repair_cost_adjusted": 207243893,
+      "joint_liability_amount": 207243893,
+      "final_liability_amount": 207243893
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 12,
+    "has_appendix_table": true,
+    "appendix_pages": "22-32",
+    "extraction_confidence": "high",
+    "extraction_notes": "OCR 품질 보통(일부 깨진 문자 존재). 책임제한비율 40%로 매우 낮음(사용검사일로부터 11년 경과, 기존 보수 약 80% 이행). 하자보수종결합의(제1합의/제2합의) 존재하나 하자보수 미완료로 합의 효력 불발생. 상호변경(롯데캐슬) 관련 부당이득 상계 항변 기각. 지연손해금 연 15% 적용(소촉법 개정 반영)."
+  }
+}

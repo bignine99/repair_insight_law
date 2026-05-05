@@ -1,0 +1,268 @@
+{
+  "project": {
+    "project_id": "P047",
+    "case_no": "2018가합571376",
+    "case_name": "하자보수에 갈음하는 손해배상 등 청구",
+    "project_name": "센트라스아파트",
+    "location": "서울 성동구 왕십리로 410(하왕십리동)",
+    "total_units": 2529,
+    "total_buildings": 30,
+    "use_approval_date": "2016-11-29",
+    "lawsuit_date": "2018-10-11",
+    "judgment_date": "2022-05-18",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제19민사부"
+  },
+  "parties": [
+    {
+      "party_name": "센트라스아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "류효정",
+      "law_firm": "변호사 추효정",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.614347
+    },
+    {
+      "party_name": "왕십리뉴타운제3구역주택재개발정비사업조합",
+      "party_role": "피고_발주자",
+      "representative": "나진균",
+      "law_firm": "법무법인 로원",
+      "construction_scope": null,
+      "liability_ratio": 0.83,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "현대건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "윤영준",
+      "law_firm": "법무법인 (유한) 율촌",
+      "construction_scope": "1공구",
+      "liability_ratio": 0.83,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "에스케이에코플랜트 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "박경일",
+      "law_firm": "법무법인 (유한) 율촌",
+      "construction_scope": "2공구",
+      "liability_ratio": 0.83,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주식회사 포스코건설",
+      "party_role": "피고_시공사",
+      "representative": "한성희",
+      "law_firm": "법무법인 (유한) 율촌",
+      "construction_scope": "3공구",
+      "liability_ratio": 0.83,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "이재광",
+      "law_firm": "법무법인 (유한) 율촌",
+      "construction_scope": null,
+      "liability_ratio": 0.83,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "전유 1-3",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실 벽 타일 뒷채움",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "욕실 벽체",
+      "building_no": null,
+      "defect_description": "세대 욕실 벽 타일 뒷채움 부족",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "exclusion_reason": "욕실 벽 타일 부착강도 부족 항목 보수비와 중복됨",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.83,
+        "cause_note": "별도의 부착강도 부족 항목에서 접착재료 주입 비용이 산정되었으므로 중복을 피하기 위해 본 항목 비용은 제외함"
+      }
+    },
+    {
+      "defect_id": "전유 1-10",
+      "work_type_major": "설비",
+      "work_type_detail": "드레인 배관 소제구",
+      "location_category": "전유부분",
+      "location_sub": "기타",
+      "location_detail": "욕실, 주방, 발코니 천장 배관",
+      "building_no": null,
+      "defect_description": "천장 내 드레인 배관 소제구 미시공",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.83,
+        "cause_note": "엘보관 해체만으로는 소제구의 기능을 완전히 대체할 수 없고 위생상 지장을 초래함"
+      }
+    },
+    {
+      "defect_id": "공용 1-1",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "외벽 균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "location_detail": null,
+      "building_no": null,
+      "defect_description": "콘크리트 분리타설로 인한 층간균열",
+      "defect_type": "균열",
+      "defect_severity": [
+        "기능상",
+        "안전상",
+        "미관상"
+      ],
+      "warranty_year": null,
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.83,
+        "cause_note": "폭 0.3mm 미만 미세균열이라도 내구성 저하를 방지하기 위해 충전식 보수방법 적용이 타당함"
+      }
+    },
+    {
+      "defect_id": "공용 11-10",
+      "work_type_major": "방수",
+      "work_type_detail": "보호 모르타르",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "location_detail": "지하 PIT 벽체",
+      "building_no": null,
+      "defect_description": "액체방수 위 보호 모르타르 두께 부족",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": null,
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.83,
+        "cause_note": "방수층 파단 방지를 위해 통상적으로 시공되어야 할 보호층이 부족하게 시공됨"
+      }
+    },
+    {
+      "defect_id": "전유 10-6",
+      "work_type_major": "창호",
+      "work_type_detail": "방화문 도어체크",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "대피공간",
+      "building_no": null,
+      "defect_description": "세대 대피공간 방화문 도어체크 미시공",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "기능상",
+        "안전상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.83,
+        "cause_note": "방화구획의 기능을 위해 자동으로 닫히는 구조가 필수적이므로 도어체크 미시공은 하자에 해당함"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "현대건설, 에스케이에코플랜트, 포스코건설",
+      "warranty_year": "2년차",
+      "bond_period_start": "2016-11-29",
+      "bond_period_end": "2018-11-28",
+      "bond_amount": 2188454270,
+      "work_scope": "이 사건 아파트의 하자보수의무 보증"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "현대건설, 에스케이에코플랜트, 포스코건설",
+      "warranty_year": "3년차",
+      "bond_period_start": "2016-11-29",
+      "bond_period_end": "2019-11-28",
+      "bond_amount": 5835878053,
+      "work_scope": "이 사건 아파트의 하자보수의무 보증"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "현대건설, 에스케이에코플랜트, 포스코건설",
+      "warranty_year": "5년차",
+      "bond_period_start": "2016-11-29",
+      "bond_period_end": "2021-11-28",
+      "bond_amount": 3647423784,
+      "work_scope": "이 사건 아파트의 하자보수의무 보증"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "현대건설, 에스케이에코플랜트, 포스코건설",
+      "warranty_year": "10년차",
+      "bond_period_start": "2016-11-29",
+      "bond_period_end": "2026-11-28",
+      "bond_amount": 2917939025,
+      "work_scope": "이 사건 아파트의 하자보수의무 보증"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "왕십리뉴타운제3구역주택재개발정비사업조합, 피고 시공사들",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 3173195684,
+      "repair_cost_adjusted": 2633752417,
+      "joint_liability_amount": 2633752417,
+      "final_liability_amount": 2633752417
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 2345155700,
+      "repair_cost_adjusted": 1946517289,
+      "joint_liability_amount": 1148480120,
+      "final_liability_amount": 1946517289
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 5,
+    "has_appendix_table": true,
+    "appendix_pages": "34-63",
+    "extraction_confidence": "high",
+    "extraction_notes": "P047 신규: 센트라스(왕십리뉴타운). 2529세대 30동 대규모 재개발. 3개 공구 분리(현대건설/SK에코/포스코). 채권양도비율 61.43%(DB최저). 책임제한 83%. case_no P045(불광롯데캐슬)과 동일 — 원본 확인 필요. project_id P045→P047 보정."
+  }
+}

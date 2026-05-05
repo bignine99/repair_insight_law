@@ -1,0 +1,183 @@
+{
+  "project": {
+    "project_id": "P071",
+    "case_no": "2020가합534226",
+    "case_name": "손해배상(기)",
+    "project_name": "공덕자이아파트",
+    "location": "서울 마포구 마포대로24길 16(아현동)",
+    "total_units": 963,
+    "total_buildings": 16,
+    "use_approval_date": "2015-04-24",
+    "lawsuit_date": "2020-05-12",
+    "judgment_date": "2023-09-13",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제45민사부"
+  },
+  "parties": [
+    {
+      "party_name": "공덕자이아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "박길순(회장)",
+      "law_firm": "법무법인 황해(담당변호사 이나윤)",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9294,
+      "firm_name": "황해"
+    },
+    {
+      "party_name": "아현제4구역주택재개발정비사업조합",
+      "party_role": "피고_분양자",
+      "representative": "김진규(전문조합관리인)",
+      "law_firm": null,
+      "construction_scope": "분양자(사업주체). 재개발정비사업조합. 일부 조합원 아파트 공급의무 불이행→소유권보존등기 미마무. 구 집합건물법§9+민법§667~671. 시공사와 공동책임",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_분양자(조합)",
+      "developer_type": "재개발조합"
+    },
+    {
+      "party_name": "지에스건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "허창수,임병용(대표이사)",
+      "law_firm": "법무법인(유한) 바른(담당변호사 강주헌)",
+      "construction_scope": "시공사. 조합과 공동 손해배상책임. GS건설 시공사 중복청구 부분(2,387M) 소각하→유효 청구 범위 한정",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null,
+      "contractor_group": "GS건설",
+      "firm_name": "바른"
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증사",
+      "representative": "이재광(사장)",
+      "law_firm": "법무법인(유한) 바른(담당변호사 강주헌)",
+      "construction_scope": "하자보수보증(1~10년). 보증채권자: 마포구청장→원고 변경. 책임제한85%",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증",
+      "guarantor_group": "주택도시보증공사",
+      "firm_name": "바른"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "P071_본문미추출_별지40p",
+      "work_type_major": "건축",
+      "work_type_detail": "판결문 46페이지 중 본문 7페이지(1~6,32)만 추출, 별지 40페이지(7~31,33~46) 미추출. 공용부분 하자보수비 3,402,858,831원+전유부분 3,885,193,193원+산안비 5,349,000원=총 7,293,401,024원 청구. 최종 인용: 조합+시공사 공동 3,374,075,965원",
+      "location_category": "공용+전유",
+      "location_sub": "전체",
+      "defect_type": "해당없음",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "본문 미추출로 개별 하자 분석 불가",
+        "secondary_causes": [
+          "별지 40페이지 미추출"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85
+      },
+      "work_type_major_raw": "건축/설비",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "공용/전유",
+      "defect_type_raw": "종합",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "전체"
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 623315054,
+      "coverage_period": "2015.04.24~2016.04.23",
+      "judgment_amount": null,
+      "status": "보증금액 확인(인용 상세 미추출)",
+      "bond_type_raw": "하자보수보증(1년)",
+      "bond_year": 1
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1558287635,
+      "coverage_period": "2015.04.24~2017.04.23",
+      "judgment_amount": null,
+      "status": "보증금액 확인",
+      "bond_type_raw": "하자보수보증(2년)",
+      "bond_year": 2
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1246630108,
+      "coverage_period": "2015.04.24~2018.04.23",
+      "judgment_amount": null,
+      "status": "보증금액 확인",
+      "bond_type_raw": "하자보수보증(3년)",
+      "bond_year": 3
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 934972581,
+      "coverage_period": "2015.04.24~2019.04.23",
+      "judgment_amount": null,
+      "status": "보증금액 확인",
+      "bond_type_raw": "하자보수보증(4년)",
+      "bond_year": 4
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 934972581,
+      "coverage_period": "2015.04.24~2020.04.23",
+      "judgment_amount": null,
+      "status": "보증금액 확인",
+      "bond_type_raw": "하자보수보증(5년)",
+      "bond_year": 5
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 934972581,
+      "coverage_period": "2015.04.24~2025.04.23",
+      "judgment_amount": null,
+      "status": "보증금액 확인",
+      "bond_type_raw": "하자보수보증(10년)",
+      "bond_year": 10
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "조합+GS건설(공동)",
+      "area_type": "채권양도(92.94%)",
+      "warranty_year": "전체",
+      "repair_cost_subtotal": 7293401024,
+      "repair_cost_adjusted": 6778298353,
+      "joint_liability_amount": null,
+      "final_liability_amount": 3374075965,
+      "notes": "주문: 조합+GS건설 공동 3,374,075,965원. 그중 3,080,538,909원@2020.5.12+293,537,056원@2023.5.27/31. 민법 연5%→판결선고일 후 연12%. GS건설 중복청구(2,387M) 소각하. 책임제한85% 적용"
+    },
+    {
+      "responsible_party": "주택도시보증공사(보증)",
+      "area_type": "사용검사 후 하자",
+      "warranty_year": "1~10년차",
+      "repair_cost_subtotal": null,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": 1171881568,
+      "final_liability_amount": 1255310954,
+      "notes": "공동1,171,881,568원(조합+GS건설과)+단독83,429,386원. 합계1,255,310,954원. @2020.5.12. 상법 연6%→판결선고일 후 연12%. 보증금총액6,233,150,540원"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 1,
+    "has_appendix_table": true,
+    "appendix_pages": "별지 40페이지(미추출: 7~31,33~46페이지). 본문 7페이지만 추출",
+    "extraction_confidence": "low",
+    "extraction_notes": "7/46페이지만 추출(별지 40p 미추출). 재개발정비사업조합 사례(서울 마포 공덕). 963세대 16동 대형 단지. 구 집합건물법(2012.12.18 개정 전) 적용. 주요 판시: (1)GS건설 중복청구 2,387M 소각하, (2)조합+시공사 공동책임, (3)보증공사 공동1,171M+단독83M, (4)책임제한85%, (5)보증총액6,233M. 하자 상세=별지 미추출으로 분석 불가→재OCR 필요"
+  }
+}

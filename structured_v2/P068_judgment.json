@@ -1,0 +1,244 @@
+{
+  "project": {
+    "project_id": "P068",
+    "case_no": "2020가합504003",
+    "case_name": "하자보수금 등",
+    "project_name": "베로니스",
+    "location": "서울 은평구 연서로17길 9(갈현동)",
+    "total_units": 56,
+    "total_buildings": 1,
+    "use_approval_date": "2017-01-19",
+    "lawsuit_date": "2020-01-17",
+    "judgment_date": "2023-08-30",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제45민사부"
+  },
+  "parties": [
+    {
+      "party_name": "베로니스 관리단",
+      "party_role": "원고",
+      "representative": "봉두표(관리인)",
+      "law_firm": "법무법인 태성(담당변호사 박영은)",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.8444,
+      "firm_name": "태성"
+    },
+    {
+      "party_name": "장준혁, 김영환, 최명오, 박소원",
+      "party_role": "피고_분양자",
+      "representative": null,
+      "law_firm": "법무법인(유한) 동인(담당변호사 김혜린)",
+      "construction_scope": "분양자. 코리아신탁 관리형토지신탁→신탁사업종료합의(2017.2.21)→분양자 권리의무 포괄승계. 집합건물법§9①+민법§667",
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null,
+      "developer_type": "민간시행사",
+      "firm_name": "동인"
+    },
+    {
+      "party_name": "미모아건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "정병조(대표이사)",
+      "law_firm": null,
+      "construction_scope": "시공사. 자백간주(민소법§150③①: 답변서 미제출+기일 불출석). 집합건물법§9①③+민법§667. 분양자와 공동책임",
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_시공사(자백간주)"
+    },
+    {
+      "party_name": "서울보증보험 주식회사",
+      "party_role": "피고_보증사",
+      "representative": "김상택(대표이사)",
+      "law_firm": "법무법인 자유라이프(담당변호사 김도연,박기혁)",
+      "construction_scope": "하자보수보증(2/3/5/10년). 보험계약자=코리아신탁→계약자변경절차 미이행→보증사고 미발생→소 기각",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증(소기각)",
+      "guarantor_group": "서울보증보험",
+      "firm_name": "자유라이프"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "관리단_당사자표시정정",
+      "work_type_major": "법리",
+      "work_type_detail": "관리단 vs 입주자대표회의. 원고 고유번호증 '입주자대표회의'→'관리단' 정정(2023.4.20). 집합건물법§23①: 관리단=구분소유관계 성립 시 당연 설립. 존립형식/명칭 불구 관리단 역할 수행 가능(2013다4985). 서면합의 결의 유효(2003다4969). 당사자표시정정 허용(98다19950)",
+      "location_category": null,
+      "location_sub": "법리/비용",
+      "defect_type": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "관리단=당연설립→당사자표시정정 허용",
+        "secondary_causes": [
+          "서면합의 결의(§41)",
+          "명칭 불구 관리단 역할"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "당사자적격",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "선시공후분양_하자기준",
+      "work_type_major": "법리",
+      "work_type_detail": "사용승인 후 분양(403호,601호,1103호,1302호). 피고: 실물확인 후 계약→사용승인도면 기준 불가. 법원: (1)집합건물법§9=법정책임(분양계약 아님), (2)사용검사전 하자=일반인 육안 확인 불가, (3)실물확인 특약≠하자 인식·수인, (4)완공건물 도면=사용승인도면(2012다18762)",
+      "location_category": null,
+      "location_sub": "부대시설",
+      "defect_type": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "법정책임→사용승인도면 기준 유지+실물확인≠하자수인",
+        "secondary_causes": [
+          "2012다18762",
+          "2012다29601 구분"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "선시공후분양",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "허가도면_기계전기_하자기준",
+      "work_type_major": "기계설비",
+      "work_type_detail": "기계설비·전기설비 사용승인도면 없음→허가도면 기준 하자 판단. 법원: (1)건축법시행규칙§16①②: 사용승인 시 설계변경 반영 도서 제출, (2)허가도면→사용승인도면 변경/삭제 주장→적법 설계변경 증명 필요(2019다278228), (3)피고 설계변경 증명 없음→허가도면=하자 판정 기준",
+      "location_category": "공용+전유",
+      "location_sub": "기계/전기실",
+      "defect_type": "변경시공",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "허가도면=하자판정기준(사용승인도면 미존재+설계변경 미증명)",
+        "secondary_causes": [
+          "2019다278228",
+          "건축법시행규칙§16"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8
+      },
+      "work_type_major_raw": "기계/전기",
+      "warranty_year_raw": "변경시공",
+      "location_category_raw": "공용/전유",
+      "location_sub_raw": "기계·전기설비",
+      "item_type": "하자",
+      "work_class": "기계설비공사",
+      "work_class_code": "5",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "5-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "보증보험_보증사고_미발생",
+      "work_type_major": "법리",
+      "work_type_detail": "서울보증보험 소 기각. 보험계약자=코리아신탁→신탁사업종료합의로 분양자 포괄승계했으나, 보증약관§18①② 계약자 변경절차(피보험자 서면동의+보험회사 승낙) 미이행→보험계약자 지위 미승계→코리아신탁에 하자보수 청구 미이행→보증사고 미발생→청구 기각",
+      "location_category": null,
+      "location_sub": "법리/비용",
+      "defect_type": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "보험계약자 변경절차 미이행→보증사고 미발생",
+        "secondary_causes": [
+          "보통약관§1+§18",
+          "2002다55199"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "보증사고",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "서울보증보험",
+      "bond_amount": 17135740,
+      "coverage_period": "2017.01.31~2019.01.30",
+      "judgment_amount": 0,
+      "status": "소기각(보증사고 미발생)",
+      "bond_type_raw": "하자보수보증(2년)",
+      "bond_year": 2
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "서울보증보험",
+      "bond_amount": 45695290,
+      "coverage_period": "2017.01.31~2020.01.30",
+      "judgment_amount": 0,
+      "status": "소기각",
+      "bond_type_raw": "하자보수보증(3년)",
+      "bond_year": 3
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "서울보증보험",
+      "bond_amount": 28559560,
+      "coverage_period": "2017.01.31~2022.01.30",
+      "judgment_amount": 0,
+      "status": "소기각",
+      "bond_type_raw": "하자보수보증(5년)",
+      "bond_year": 5
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "서울보증보험",
+      "bond_amount": 22847650,
+      "coverage_period": "2017.01.31~2027.01.30",
+      "judgment_amount": 0,
+      "status": "소기각",
+      "bond_type_raw": "하자보수보증(10년)",
+      "bond_year": 10
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "분양자4인+미모아건설(공동)",
+      "area_type": "채권양도 48세대(84.44%)",
+      "warranty_year": "전체",
+      "repair_cost_subtotal": 411787090,
+      "repair_cost_adjusted": 354576382,
+      "joint_liability_amount": null,
+      "final_liability_amount": 283661104,
+      "notes": "공용274M+전유137M=411M→양도비율84.44%→공용231M+전유123M=354M×80%=283,661,104원. 미모아건설 단독=301,854,652원(377,318,316×80%). 1차47세대277M@2019.1.11+2차1세대5.8M@2022.9.28. 민법 연5%→판결선고일 후 연12%"
+    },
+    {
+      "responsible_party": "서울보증보험(소기각)",
+      "area_type": "보증사고 미발생",
+      "warranty_year": "2~10년차",
+      "repair_cost_subtotal": null,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": 0,
+      "notes": "보험계약자=코리아신탁→계약자변경절차 미이행→보증사고 미발생→전액 기각. 보증금액 합계114,238,240원 전부 미인용"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 4,
+    "has_appendix_table": true,
+    "appendix_pages": "별지1(채권양도세대 목록), 별지2(하자 목록별 하자보수비 집계표), 별지3(채권양도세대 전유부분) - 7페이지",
+    "extraction_confidence": "medium",
+    "extraction_notes": "43/43페이지(OCR 품질 중간, 바코드 노이즈 다수). 소규모 아파트+오피스텔 복합(1동 56세대). 주요 판시: (1)관리단 당사자표시정정 허용(§23①), (2)선시공후분양→사용승인도면 기준 유지, (3)허가도면→사용승인도면 없으면 하자판정 기준, (4)서울보증보험 소 기각(보험계약자 변경절차 미이행→보증사고 미발생), (5)자백간주(미모아건설), (6)코리아신탁 관리형토지신탁→신탁사업 종료합의, (7)책임제한 80%"
+  }
+}

@@ -1,0 +1,514 @@
+{
+  "project": {
+    "project_id": "P010",
+    "case_no": "2015가합534611",
+    "case_name": "손해배상(기)",
+    "project_name": "산곡푸르지오아파트",
+    "location": "인천 부평구 안남로 269(산곡동)",
+    "total_units": 717,
+    "total_buildings": 7,
+    "use_approval_date": "2011-10-25",
+    "lawsuit_date": "2015-05-28",
+    "judgment_date": "2017-07-06",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제47민사부"
+  },
+  "parties": [
+    {
+      "party_name": "산곡푸르지오 입주자대표회의",
+      "party_role": "원고",
+      "representative": "황철호",
+      "law_firm": "법무법인 메리트",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9296,
+      "firm_name": "메리트"
+    },
+    {
+      "party_name": "주식회사 대우건설",
+      "party_role": "피고_시공사",
+      "representative": "박영식",
+      "law_firm": "법무법인 덕수",
+      "construction_scope": "시공 전체",
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null,
+      "contractor_group": "대우건설",
+      "firm_name": "덕수"
+    },
+    {
+      "party_name": "대한주택보증 주식회사",
+      "party_role": "피고_보증사",
+      "representative": "김선덕",
+      "law_firm": "법무법인 덕수",
+      "construction_scope": "대우건설 하자보수 보증",
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증기관",
+      "guarantor_group": "주택도시보증공사",
+      "firm_name": "덕수"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "전유16",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실 천정내부 타일 여장 감아올림 변경시공",
+      "location_category": "전유부분",
+      "defect_type": "변경시공",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "두 공법 모두 적합, 도면 해석 여지 존재, 기능/미관/안전 지장 없음",
+        "secondary_causes": [
+          "모델하우스와 동일 시공"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "세대내부",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "세대내부"
+    },
+    {
+      "defect_id": "공용17",
+      "work_type_major": "건축",
+      "work_type_detail": "옥상 조형구조물 벽체 부분적 미시공",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "집계 오류 수정, 7,097,648원 인정(기존 14,195,196원→감액)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "옥상",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "옥탑",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "옥상"
+    },
+    {
+      "defect_id": "공용18",
+      "work_type_major": "방수",
+      "work_type_detail": "옥상 지붕 벽체(무동력 휀 포함)/난간벽체 방수턱 미시공",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "착공도면 기준 불인정(준공도면 기준 판단), 기능상 문제 없음",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "옥상",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "옥탑",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "방수코킹공사",
+      "work_type_standard_code": "1-08",
+      "location_space": "옥상"
+    },
+    {
+      "defect_id": "공용32",
+      "work_type_major": "마감",
+      "work_type_detail": "각 동 계단실 기준층 EV홀 승강구 프레인(Jamb, Head) 미시공",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "실제 시공 두께 1.2T 기준 80,126,847원 인정",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "복도/계단실",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "계단실",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "계단실"
+    },
+    {
+      "defect_id": "공용65",
+      "work_type_major": "토목",
+      "work_type_detail": "단지 내 보도 턱 낮춤 부위 장애인 점자블록 미시공",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "장애인등편의법 시행령상 권장사항(의무 아님), 도면에 지시 없음",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "단지조경",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "단지내",
+      "item_type": "하자",
+      "work_class": "토목공사",
+      "work_class_code": "2",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "2-01",
+      "location_space": "외부단지"
+    },
+    {
+      "defect_id": "공용1-6-1",
+      "work_type_major": "건축",
+      "work_type_detail": "외벽체 층간 균열(0.3mm 미만 충전식 공법)",
+      "location_category": "공용부분",
+      "defect_type": "균열",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공 관리 미흡, 충전식 공법 타당(서울중앙지법 건설감정기준)",
+        "secondary_causes": [
+          "자연적 노화/확대 가능성 → 책임제한 참작"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8
+      },
+      "warranty_year": "2년차",
+      "location_sub": "외벽",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "외벽"
+    },
+    {
+      "defect_id": "공용33",
+      "work_type_major": "건축",
+      "work_type_detail": "각 동 계단실 1층 램프 손스침 일면 미시공",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "장애인등편의법 위반(기능/안전상 지장)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "복도/계단실",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "계단실",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "계단실"
+    },
+    {
+      "defect_id": "공용53/83/128",
+      "work_type_major": "기계설비",
+      "work_type_detail": "정화조 벽체 결로/동 지하 PIT 결로/커뮤니티센터 환기시설 미흡",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "환기/단열 기능 불충분 설계·시공(시공사 보완시공 의무 위반)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "지하주차장",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "지하층",
+      "item_type": "하자",
+      "work_class": "기계설비공사",
+      "work_class_code": "5",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "5-01",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "공용63",
+      "work_type_major": "건축",
+      "work_type_detail": "지하주차장 채광창 설치 불량(높이 낮음, 정문 위치 추락위험)",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "추락 방지 난간 필요(정문 위치, 높이 낮음)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "지하주차장",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "지하층",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "공용91",
+      "work_type_major": "전기",
+      "work_type_detail": "지하주차장 주행로구간 전기판넬 돌출(주행로폭 5.8m, 기준 6.0m 미달)",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "주차장법 시행규칙 제11조 위반(직각주차 차로폭 6.0m 미만)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "지하주차장",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "지하층",
+      "item_type": "하자",
+      "work_class": "전기공사",
+      "work_class_code": "4",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "4-01",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "전유19",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실 벽체 타일 뒷채움 부족(52.04%, 기준 80%)",
+      "location_category": "전유부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공비 차액 기준 210,420,313원 인정(27.96% 부족률)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "세대내부",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "세대내부"
+    },
+    {
+      "defect_id": "전유57/58",
+      "work_type_major": "전기",
+      "work_type_detail": "단자함 내 전선관 메꿈 미시공/비상 조명등 배전선 메꿈 미시공",
+      "location_category": "전유부분",
+      "defect_type": "미시공",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "사용승인도면에 설치 지시 없음",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "세대내부",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "전기공사",
+      "work_class_code": "4",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "4-01",
+      "location_space": "세대내부"
+    },
+    {
+      "defect_id": "전유60/66",
+      "work_type_major": "소방",
+      "work_type_detail": "확장형 세대 발코니 난간 방화판 누락/스프링클러 살수반경 제한",
+      "location_category": "전유부분",
+      "defect_type": "미시공",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "R2.6 헤드 살수범위 실측 3.7m(기준 3.2m 이하 충족)",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "발코니",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "소방공사",
+      "work_class_code": "6",
+      "work_type_standard": "소화설비공사",
+      "work_type_standard_code": "6-03",
+      "location_space": "발코니"
+    },
+    {
+      "defect_id": "전유87",
+      "work_type_major": "마감",
+      "work_type_detail": "발코니 창틀 물끊기 홈 시공 불량(우수 유입)",
+      "location_category": "전유부분",
+      "defect_type": "미시공",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "발코니 확장형으로 물끊기 홈 지시 없음",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "발코니",
+      "work_type_major_raw": "창호",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "창호공사",
+      "work_type_standard_code": "1-12",
+      "location_space": "발코니"
+    },
+    {
+      "defect_id": "전유50",
+      "work_type_major": "기계설비",
+      "work_type_detail": "온수분배기 보온재 누락",
+      "location_category": "전유부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "싱크대 하부 확인 결과 미시공 확인(피고 반증 없음)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "세대내부",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "기계설비공사",
+      "work_class_code": "5",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "5-01",
+      "location_space": "세대내부"
+    },
+    {
+      "defect_id": "제척기간 도과(1,2,3년차)",
+      "work_type_major": "기타",
+      "work_type_detail": "1년차/2년차/3년차 하자(제척기간 도과로 피고 대우건설 책임 소멸)",
+      "location_category": null,
+      "defect_type": "법리/비용",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "원고 소제기 2015.5.28(사용승인 2011.10.25 후 3년 경과), 대위권 행사 불인정",
+        "secondary_causes": [
+          "하자보수요청 공문은 주택법상 행사, 도급계약상 대위 아님"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "해당없음",
+      "location_sub": "기타",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "전체",
+      "defect_type_raw": "제척기간",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "대한주택보증 주식회사",
+      "beneficiary": "대우건설 주식회사",
+      "warranty_year": "1년차",
+      "bond_period_start": "2011-10-25",
+      "bond_period_end": "2012-10-24",
+      "bond_amount": 740267400,
+      "work_scope": "1년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "대한주택보증 주식회사",
+      "beneficiary": "대우건설 주식회사",
+      "warranty_year": "2년차",
+      "bond_period_start": "2011-10-25",
+      "bond_period_end": "2013-10-24",
+      "bond_amount": 740267400,
+      "work_scope": "2년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "대한주택보증 주식회사",
+      "beneficiary": "대우건설 주식회사",
+      "warranty_year": "3년차",
+      "bond_period_start": "2011-10-25",
+      "bond_period_end": "2014-10-24",
+      "bond_amount": 1110401100,
+      "work_scope": "3년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "대한주택보증 주식회사",
+      "beneficiary": "대우건설 주식회사",
+      "warranty_year": "5년차",
+      "bond_period_start": "2011-10-25",
+      "bond_period_end": "2016-10-24",
+      "bond_amount": 555200550,
+      "work_scope": "5년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "대한주택보증 주식회사",
+      "beneficiary": "대우건설 주식회사",
+      "warranty_year": "10년차",
+      "bond_period_start": "2011-10-25",
+      "bond_period_end": "2021-10-24",
+      "bond_amount": 555200550,
+      "work_scope": "10년차 하자"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "주식회사 대우건설",
+      "area_type": "사용검사전 + 5,10년차(제척기간 도과 제외)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 684291845,
+      "repair_cost_adjusted": 547433476,
+      "joint_liability_amount": 237329759,
+      "final_liability_amount": 536609222
+    },
+    {
+      "responsible_party": "대한주택보증 주식회사",
+      "area_type": "사용검사 후 전체(1~10년차 보증)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 596851379,
+      "repair_cost_adjusted": 477481100,
+      "joint_liability_amount": 237329759,
+      "final_liability_amount": 477481100
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 16,
+    "has_appendix_table": true,
+    "appendix_pages": "25-32",
+    "extraction_confidence": "high",
+    "extraction_notes": "채권자대위 구조(조합 해산·무자력→원고 대위). 책임제한 80%. 1/2/3년차 제척기간 도과 인정(대우건설 하자담보책임 소멸, 단 보증공사 책임은 유지). 부가가치세 면세/과세 분리계산: 국민주택(85㎡이하) 78.25% 면세, 21.75% 과세→과세부분 VAT 공제. 최종 대우건설 536,609,222원. 보증공사 477,481,100원(공동 237,329,759원 + 단독 240,151,341원)."
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "project": {
+    "project_id": "P049",
+    "case_no": "2018가합589001",
+    "case_name": "하자보수에 갈음하는 손해배상 등 청구",
+    "project_name": "복현푸르지오 아파트",
+    "location": "대구 북구 동북로 345(복현동)",
+    "total_units": 1199,
+    "total_buildings": 17,
+    "use_approval_date": "2013-12-30",
+    "lawsuit_date": "2018-12-10",
+    "judgment_date": "2021-02-05",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제27민사부"
+  },
+  "parties": [
+    {
+      "party_name": "복현푸르지오 입주자대표회의",
+      "party_role": "원고",
+      "representative": "채정수",
+      "law_firm": "변호사 김남식, 김민정",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9282
+    },
+    {
+      "party_name": "복현주공1단지아파트주택재건축정비사업조합",
+      "party_role": "피고_발주자",
+      "representative": "이상우",
+      "law_firm": null,
+      "construction_scope": null,
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주식회사 대우건설",
+      "party_role": "피고_시공사",
+      "representative": "김형",
+      "law_firm": "법무법인 화인",
+      "construction_scope": "이 사건 아파트 신축공사",
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "이재광",
+      "law_firm": "법무법인 화인",
+      "construction_scope": null,
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "액체방수 두께 부족",
+      "work_type_major": "방수",
+      "work_type_detail": "시멘트 액체방수",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "location_detail": "지하주차장, 지하PIT 벽체 및 바닥 등",
+      "building_no": null,
+      "defect_description": "액체방수층의 바름 두께가 기준치에 미달함",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "exclusion_reason": "4mm를 기준으로 하여 그 이하인 경우만 보수비 인정 (원고 주장 기준 9.47mm~16.48mm 배척)",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75,
+        "cause_note": "통상적인 방수성능 충족을 위해 최소 바름 두께가 지켜져야 함을 근거로 4mm 기준 적용"
+      }
+    },
+    {
+      "defect_id": "[공용 01.01-5/6]",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "외벽 층간균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "location_detail": "각동 외벽 층이음부",
+      "building_no": null,
+      "defect_description": "0.2mm 이하의 층간균열 발생",
+      "defect_type": "균열",
+      "defect_severity": [
+        "기능상",
+        "안전상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75,
+        "cause_note": "0.3mm 미만이라도 층간균열은 내구성 감소 우려가 있어 충전식 보수방법이 타당함"
+      }
+    },
+    {
+      "defect_id": "[전유 10.04]",
+      "work_type_major": "창호",
+      "work_type_detail": "방화문 도어체크",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "세대 대피공간",
+      "building_no": null,
+      "defect_description": "세대 대피공간 방화문 도어체크 미시공",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "기능상",
+        "안전상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75,
+        "cause_note": "방화구획 유지를 위해 갑종방화문은 자동 폐쇄 구조여야 하므로 도어체크 설치가 필수적임"
+      }
+    },
+    {
+      "defect_id": "[공용 08.10]",
+      "work_type_major": "조경",
+      "work_type_detail": "수목 식재",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "location_detail": null,
+      "building_no": null,
+      "defect_description": "단지 내 수목 고사",
+      "defect_type": "고사",
+      "defect_severity": [
+        "미관상"
+      ],
+      "warranty_year": "2년차",
+      "judgment_result": "PARTIAL",
+      "exclusion_reason": "하자보수 완료 확인서가 작성된 수목 중 재고사된 수목으로 범위 한정",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실",
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75,
+        "cause_note": "담보책임기간 경과 후 발생한 하자는 제외하고 재식재 후 다시 발생한 하자만 인정"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "대구광역시 북구청장",
+      "warranty_year": "1년차",
+      "bond_period_start": "2013-12-30",
+      "bond_period_end": "2014-12-29",
+      "bond_amount": 762717282,
+      "work_scope": "사용검사 후 하자의 보수의무 보증"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "대구광역시 북구청장",
+      "warranty_year": "10년차",
+      "bond_period_start": "2013-12-30",
+      "bond_period_end": "2023-12-29",
+      "bond_amount": 572037961,
+      "work_scope": "사용검사 후 하자의 보수의무 보증"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "복현주공1단지아파트주택재건축정비사업조합, 주식회사 대우건설",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 2083946281,
+      "repair_cost_adjusted": 1549177248,
+      "joint_liability_amount": 1549177248,
+      "final_liability_amount": 1549177248
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1458749600,
+      "repair_cost_adjusted": 1094062199,
+      "joint_liability_amount": 1011574833,
+      "final_liability_amount": 1094062199
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 4,
+    "has_appendix_table": true,
+    "appendix_pages": "26-33",
+    "extraction_confidence": "high",
+    "extraction_notes": "P049 신규: 복현푸르지오(대구). 재건축(복현주공1단지), 조합 무자력, 대우건설 시공. 방수 4mm 기준 적용. 채권양도비율 92.82%, 책임제한 75%. project_id P048→P049 보정."
+  }
+}

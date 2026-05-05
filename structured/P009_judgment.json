@@ -1,0 +1,222 @@
+{
+  "project": {
+    "project_id": "P009",
+    "case_no": "2021나2030854",
+    "case_name": "손해배상(기)",
+    "project_name": "청주푸르지오캐슬아파트",
+    "location": "청주시 서원구 예체로 68",
+    "total_units": 3599,
+    "total_buildings": 41,
+    "use_approval_date": "2010-11-19",
+    "lawsuit_date": null,
+    "judgment_date": "2021-12-10",
+    "court_name": "서울고등법원",
+    "court_division": "제27민사부"
+  },
+  "parties": [
+    {
+      "party_name": "청주푸르지오 캐슬아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "김태순",
+      "law_firm": "법무법인 메리트, 법무법인 상승",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9229
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "하석주",
+      "law_firm": "법무법인 민주",
+      "construction_scope": "4, 5단지",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주식회사 대우건설",
+      "party_role": "피고_시공사",
+      "representative": "김형",
+      "law_firm": "법무법인 화인",
+      "construction_scope": "1 내지 3단지",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "대우[공용176],롯데[공용50]",
+      "work_type_major": "도장",
+      "work_type_detail": "무늬코트 상도",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화",
+          "환경요인"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "정상 시공 확인, 계절적 요인에 의한 자연 탈락"
+      }
+    },
+    {
+      "defect_id": "대우[공용34],롯데[공용41]",
+      "work_type_major": "방수",
+      "work_type_detail": "우레탄 방수",
+      "location_category": "공용부분",
+      "location_sub": "지붕",
+      "defect_type": "변경시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "바닥3mm 치켜올림2mm 기준 부족분 하자 인정"
+      }
+    },
+    {
+      "defect_id": "전유85",
+      "work_type_major": "설비",
+      "work_type_detail": "스프링클러",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "대피공간 내 설치 지시 미확인"
+      }
+    },
+    {
+      "defect_id": "대우[공용186],롯데[공용180]",
+      "work_type_major": "설비",
+      "work_type_detail": "배수배관",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "도면대로 시공, 점검구 지시 없음"
+      }
+    },
+    {
+      "defect_id": "대우[전유40]",
+      "work_type_major": "마감",
+      "work_type_detail": "보온재",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "1심 감정결과 채택하여 금액 인정"
+      }
+    },
+    {
+      "defect_id": "대우[공용111]",
+      "work_type_major": "조경",
+      "work_type_detail": "조경수 변경식재",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "변경시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "변경시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "당심 감정결과 수종변경 재료비 차액 인정"
+      }
+    },
+    {
+      "defect_id": "대우[공용80]",
+      "work_type_major": "토목",
+      "work_type_detail": "보강토 옹벽",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "배부름 심화로 변론종결시 기준 하자면적 산정"
+      }
+    },
+    {
+      "defect_id": "롯데[전유40]",
+      "work_type_major": "마감",
+      "work_type_detail": "보온재",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "롯데 시공 세대는 정상 시공 확인"
+      }
+    },
+    {
+      "defect_id": "롯데[공용182]",
+      "work_type_major": "설비",
+      "work_type_detail": "배수시설(트렌치)",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "도면에 트렌치 설계 없음"
+      }
+    }
+  ],
+  "warranty_bonds": [],
+  "liability_aggregation": [
+    {
+      "responsible_party": "롯데건설 주식회사, 주식회사 대우건설",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 3804172197,
+      "repair_cost_adjusted": 2662920537,
+      "joint_liability_amount": null,
+      "final_liability_amount": 101811342
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 9,
+    "has_appendix_table": true,
+    "appendix_pages": "28-63",
+    "extraction_confidence": "high",
+    "extraction_notes": "환송후 파기환송심 최종판결. 101,811,342원은 기지급금 조정 후 추가 지급 명령액."
+  }
+}

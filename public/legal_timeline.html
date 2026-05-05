@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>법리 타임라인 — Construction Defect Analysis</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3"></script>
+    <script>
+        tailwind.config = { theme: { extend: {
+            colors: { navy: '#061E4A', accent: '#3B82F6', emerald: '#10B981', warning: '#F97316' },
+            fontFamily: { sans: ['Pretendard','Noto Sans KR','sans-serif'], outfit: ['Outfit','sans-serif'] }
+        } } }
+    </script>
+    <style>
+        body { background-color: #FFFFFF; color: #1E293B; -webkit-font-smoothing: antialiased; }
+        .header-title { font-size: 26pt; color: #061E4A; font-weight: 700; letter-spacing: -0.02em; }
+        .kpi-card { border-bottom: 3px solid #E2E8F0; transition: all 0.3s ease; }
+        .kpi-card:hover { border-bottom-color: #061E4A; }
+        .method-card { border: 1px solid #F1F5F9; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .method-card:hover { border-color: #3B82F6; box-shadow: 0 15px 30px -5px rgba(0,0,0,0.05); }
+        .chip { border: 1px solid #E2E8F0; transition: all 0.2s ease; cursor: pointer; background: #fff; }
+        .chip:hover { border-color: #3B82F6; }
+        .chip.active { background: #061E4A; color: #fff; border-color: #061E4A; }
+        .div-marker { width: 8px; height: 8px; background: #EF4444; border-radius: 2px; flex-shrink: 0; }
+    </style>
+</head>
+<body class="p-6 md:p-10 lg:p-14">
+
+<nav class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 border-b border-slate-100 pb-8">
+    <div>
+        <h1 class="header-title">법리 타임라인</h1>
+        <p class="text-slate-500 font-medium mt-1 font-outfit uppercase tracking-tight text-xs">
+            Temporal Judgment Shift Analysis — Liability Ratio Trends
+        </p>
+    </div>
+</nav>
+
+<!-- FILTERS -->
+<div class="flex gap-4 flex-wrap items-end mb-6">
+    <div class="flex-1">
+        <label class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-1">하자유형 필터</label>
+        <div class="flex gap-2 flex-wrap" id="defectChips"></div>
+    </div>
+</div>
+
+<!-- KPI ROW -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-8" id="trendInfo"></section>
+
+<!-- CHART -->
+<div class="method-card bg-white p-8 rounded-sm mb-10">
+    <span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-6">
+        타임라인 (X: 판결일 / Y: 책임비율 / 버블 크기: 판결금액)
+    </span>
+    <canvas id="timelineChart" style="max-height:420px"></canvas>
+</div>
+
+<!-- DIVERGENCE -->
+<h2 class="text-xl font-bold text-navy font-outfit uppercase tracking-wider mb-6">Legal 법리 분기점</h2>
+<div id="divList" class="mb-12"></div>
+
+<footer class="mt-16 border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+    <a href="https://www.ninetynine99.co.kr/" target="_blank" rel="noopener noreferrer" style="color:#BFBFBF;font-size:11pt;text-decoration:none;font-family:'Outfit',sans-serif">https://www.ninetynine99.co.kr/</a>
+    <span style="color:#BFBFBF;font-size:11pt;font-family:'Outfit',sans-serif">2026 &copy; All Right Reserved by Ninetynine Inc.</span>
+</footer>
+
+<script>
+let projects=[],chart=null,activeDefect='';
+async function init(){
+ try{const r=await fetch('/repair-law/api/projects-list');if(r.ok)projects=await r.json()}catch(e){}
+ if(!projects.length){try{const r=await fetch('/repair-law/geocoded_projects.json');projects=await r.json()}catch(e){}}
+ // Normalize field names
+ projects.forEach(p=>{
+   if(!p.court_name&&p.법원_name)p.court_name=p.법원_name;
+   if(!p.contractor&&p.시공사)p.contractor=p.시공사;
+ });
+ const defects=new Set(['시공불량','미시공','균열','변경시공','누수','결로','고사','규격불량']);
+ const chips=document.getElementById('defectChips');
+ [...defects].forEach(d=>{const el=document.createElement('span');el.className='chip rounded-sm px-3 py-1 text-xs font-outfit font-bold';el.textContent=d;el.onclick=()=>{document.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));if(activeDefect===d){activeDefect=''}else{activeDefect=d;el.classList.add('active')}updateChart()};chips.appendChild(el)});
+ updateChart();
+}
+function updateChart(){
+ let filtered=projects.filter(p=>{if(!p.judgment_date||!p.liability_ratio)return false;if(activeDefect&&p.defect_types&&!p.defect_types.includes(activeDefect))return false;if(activeDefect&&!p.defect_types)return false;return true}).sort((a,b)=>a.judgment_date.localeCompare(b.judgment_date));
+ const lrs=filtered.map(p=>p.liability_ratio),avgLR=lrs.length?(lrs.reduce((a,b)=>a+b,0)/lrs.length*100).toFixed(1):'--';
+ const half=Math.floor(lrs.length/2),earlyAvg=lrs.length>=4?(lrs.slice(0,half).reduce((a,b)=>a+b,0)/half*100).toFixed(1):'--',lateAvg=lrs.length>=4?(lrs.slice(half).reduce((a,b)=>a+b,0)/(lrs.length-half)*100).toFixed(1):'--';
+ const dir=parseFloat(lateAvg)>parseFloat(earlyAvg)?'상승':parseFloat(lateAvg)<parseFloat(earlyAvg)?'하락':'안정';
+ const totalAmt=(filtered.reduce((s,p)=>s+(p.total_judgment||0),0)/1e8).toFixed(0);
+ document.getElementById('trendInfo').innerHTML=`
+  <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">표시 판례</p><span class="text-4xl font-outfit font-bold text-navy">${filtered.length}</span></div>
+  <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">평균 책임비율</p><div class="flex items-baseline gap-2"><span class="text-4xl font-outfit font-bold text-navy">${avgLR}</span><span class="text-xs text-slate-400 font-outfit">%</span></div></div>
+  <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">추세 방향</p><span class="text-2xl font-outfit font-bold ${dir==='상승'?'text-emerald':dir==='하락'?'text-red-500':'text-warning'}">${dir}</span><p class="text-[10px] text-slate-400 mt-1">${earlyAvg}% -> ${lateAvg}%</p></div>
+  <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">총 판결금액</p><div class="flex items-baseline gap-2"><span class="text-4xl font-outfit font-bold text-navy">${totalAmt}</span><span class="text-xs text-slate-400 font-outfit">억원</span></div></div>`;
+ const data=filtered.map(p=>({x:p.judgment_date,y:(p.liability_ratio||0)*100,r:Math.max(4,Math.min(18,Math.sqrt((p.total_judgment||0)/1e8)*3)),pid:p.project_id,name:p.project_name||'',court:p.court_name||'',contractor:p.contractor||'',amt:((p.total_judgment||0)/1e8).toFixed(1)}));
+ if(chart)chart.destroy();
+ chart=new Chart(document.getElementById('timelineChart'),{type:'bubble',data:{datasets:[{label:'Cases',data:data,backgroundColor:data.map(d=>d.y>=80?'rgba(16,185,129,0.5)':d.y>=70?'rgba(249,115,22,0.5)':'rgba(239,68,68,0.5)'),borderColor:data.map(d=>d.y>=80?'#10B981':d.y>=70?'#F97316':'#EF4444'),borderWidth:1}]},options:{responsive:true,plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>{const d=ctx.raw;return[`${d.pid}: ${d.name}`,`LR: ${d.y}%`,`Amount: ${d.amt}억원`,`법원: ${d.court}`,`시공사: ${d.contractor}`]}},backgroundColor:'rgba(255,255,255,0.95)',titleColor:'#061E4A',bodyColor:'#475569',borderColor:'#E2E8F0',borderWidth:1,padding:10}},scales:{x:{type:'category',ticks:{color:'#94A3B8',font:{size:9},maxRotation:45},grid:{color:'#F8FAFC'}},y:{min:50,max:95,title:{display:true,text:'책임비율 (%)',color:'#94A3B8',font:{size:11,family:'Outfit'}},ticks:{color:'#94A3B8'},grid:{color:'#F1F5F9'}}}}});
+ detectDivergences(filtered);
+}
+function detectDivergences(filtered){
+ const divs=[];
+ for(let i=1;i<filtered.length;i++){const prev=filtered[i-1],curr=filtered[i];const diff=Math.abs((curr.liability_ratio||0)-(prev.liability_ratio||0))*100;if(diff>=10)divs.push({date:curr.judgment_date,title:`LR Shift: ${(prev.liability_ratio*100).toFixed(0)}% -> ${(curr.liability_ratio*100).toFixed(0)}%`,desc:`${prev.project_id}(${prev.court_name||''}) vs ${curr.project_id}(${curr.court_name||''}) / ${diff.toFixed(0)}%p difference`})}
+ const byCon={};filtered.forEach(p=>{if(!p.contractor)return;if(!byCon[p.contractor])byCon[p.contractor]=[];byCon[p.contractor].push(p)});
+ Object.entries(byCon).forEach(([c,ps])=>{if(ps.length<2)return;const lrs=ps.map(p=>(p.liability_ratio||0)*100);const range=Math.max(...lrs)-Math.min(...lrs);if(range>=10)divs.push({date:ps[ps.length-1].judgment_date,title:`${c}: Same 시공사 variance ${range.toFixed(0)}%p`,desc:`${Math.min(...lrs).toFixed(0)}% ~ ${Math.max(...lrs).toFixed(0)}% across ${ps.length} cases`})});
+ const list=document.getElementById('divList');
+ if(!divs.length){list.innerHTML='<p class="text-sm text-slate-400 text-center py-8">No significant 법리 분기점 detected in current filter.</p>';return}
+ list.innerHTML=divs.slice(0,8).map(d=>`<div class="method-card bg-white p-5 rounded-sm mb-3 flex gap-3 items-center"><div class="div-marker"></div><div class="flex-1"><div class="text-sm font-bold text-navy">${d.title}</div><div class="text-xs text-slate-400 mt-1">${d.desc}</div></div><span class="font-outfit text-xs text-accent">${d.date}</span></div>`).join('');
+}
+init();
+</script>
+</body>
+</html>

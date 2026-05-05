@@ -1,0 +1,240 @@
+{
+  "project": {
+    "project_id": "P043",
+    "case_no": "2018가합543432",
+    "case_name": "하자보수금 등",
+    "project_name": "부천아이파크아파트",
+    "location": "부천시 평천로 679(약대동)",
+    "total_units": 1613,
+    "total_buildings": 23,
+    "use_approval_date": "2017-07-31",
+    "lawsuit_date": "2018-06-28",
+    "judgment_date": "2022-01-13",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제28민사부"
+  },
+  "parties": [
+    {
+      "party_name": "부천아이파크아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "안향숙",
+      "law_firm": "법무법인 산하, 법무법인 황해",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.948
+    },
+    {
+      "party_name": "약대주공아파트주택재건축정비사업조합",
+      "party_role": "피고_발주자",
+      "representative": "이동혁",
+      "law_firm": null,
+      "construction_scope": null,
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "에이치디씨현대산업개발 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "김대철, 권순호",
+      "law_firm": "법무법인(유한) 한별",
+      "construction_scope": "이 사건 아파트 신축공사 수급",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "이재광",
+      "law_firm": "법무법인(유한) 한별",
+      "construction_scope": null,
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "[공용 12]",
+      "work_type_major": "마감",
+      "work_type_detail": "에폭시 바닥재",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "location_detail": "지하주차장 지하2층 바닥",
+      "building_no": null,
+      "defect_description": "차량 통과 시 소음 발생",
+      "defect_type": "기타",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "2년차",
+      "judgment_result": "PARTIAL",
+      "exclusion_reason": "근본적 해결 위해 철거 후 재시공이 필요하다는 원고 주장 배척, 혼화재 주입공법 적용",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "구조적 영향이 없으므로 들뜬 부위를 부착시키는 혼화재 주입공법이 타당함"
+      }
+    },
+    {
+      "defect_id": "[전유미시공 2]",
+      "work_type_major": "마감",
+      "work_type_detail": "벽타일",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "욕실 벽체",
+      "building_no": null,
+      "defect_description": "벽타일 뒤채움 부족 (평균 86.68% 시공)",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "exclusion_reason": "건축기술지침상 80% 이상 충전 시 합격이며 떠붙임 공법 특성상 100% 충전은 어려움",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "품질 관리 기준인 80%를 상회하므로 하자로 인정하지 않음"
+      }
+    },
+    {
+      "defect_id": "[공용추가 7]",
+      "work_type_major": "마감",
+      "work_type_detail": "바닥타일",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "location_detail": "각 동 승강기홀/계단실 바닥",
+      "building_no": null,
+      "defect_description": "타일 부착 강도 부족시공 (평균 1.6625kgf/㎠, 기준 4kgf/㎠)",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "안전상",
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "exclusion_reason": "재시공 대신 에폭시 주입공법에 따른 보수비용 산정",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "기준치에 현저히 미달하여 시공 당시부터 하자가 있었던 것으로 판단함"
+      }
+    },
+    {
+      "defect_id": "[전유미시공 6]",
+      "work_type_major": "창호",
+      "work_type_detail": "방화문 도어체크",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "대피공간",
+      "building_no": null,
+      "defect_description": "대피공간 도어체크 미시공",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "기능상",
+        "안전상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "방화구획 유지를 위해 도어체크 설치가 필수적이며 관련 법령 및 지침상 하자에 해당함"
+      }
+    },
+    {
+      "defect_id": "[공용추가 27, 28]",
+      "work_type_major": "방수",
+      "work_type_detail": "액체방수 및 보호몰탈",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "location_detail": "지하주차장 지하2층 바닥",
+      "building_no": null,
+      "defect_description": "지하2층 바닥 액체방수 두께 부족 및 보호몰탈 미시공",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "재료마감표의 시공 지시가 단면상세도보다 우선하므로 미시공은 하자에 해당함"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "부천시장 (이후 원고)",
+      "warranty_year": "1년차",
+      "bond_period_start": "2014-06-30",
+      "bond_period_end": "2015-06-29",
+      "bond_amount": 914148454,
+      "work_scope": "사용검사 후 하자의 보수보증"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "부천시장 (이후 원고)",
+      "warranty_year": "10년차",
+      "bond_period_start": "2014-06-30",
+      "bond_period_end": "2024-06-29",
+      "bond_amount": 1371222679,
+      "work_scope": "사용검사 후 하자의 보수보증"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "약대주공아파트주택재건축정비사업조합",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 12675155424,
+      "repair_cost_adjusted": 8872608796,
+      "joint_liability_amount": null,
+      "final_liability_amount": 8872608796
+    },
+    {
+      "responsible_party": "에이치디씨현대산업개발 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 7401884432,
+      "repair_cost_adjusted": 5181319102,
+      "joint_liability_amount": 5181319102,
+      "final_liability_amount": 5181319102
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 3160817046,
+      "repair_cost_adjusted": 2212571932,
+      "joint_liability_amount": 2108647669,
+      "final_liability_amount": 2212571932
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 5,
+    "has_appendix_table": true,
+    "appendix_pages": "83-93",
+    "extraction_confidence": "high",
+    "extraction_notes": "P043 신규: 부천아이파크. 재건축정비사업(약대주공). HDC현대산업개발 시공. 보수비 ~126억원(대형). 보증 2건만(1년/10년차, 시작일 2014년 — 재건축 특수). 채권양도비율 94.8%, 책임제한 70%. project_id P042→P043 보정."
+  }
+}

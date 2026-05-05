@@ -1,0 +1,81 @@
+{
+  "project": {
+    "project_id": "P054",
+    "case_no": "2019가합206029",
+    "case_name": "손해배상(기)",
+    "project_name": "지엘리베라움아파트",
+    "location": "대구 수성구 2910(범물동)",
+    "total_units": 277,
+    "total_buildings": 4,
+    "use_approval_date": null,
+    "lawsuit_date": "2019-07-02",
+    "judgment_date": "2021-01-15",
+    "court_name": "대구지방법원",
+    "court_division": "제13민사부"
+  },
+  "parties": [
+    {
+      "party_name": "지엘리베라움아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": null,
+      "law_firm": "법무법인 해광(담당변호사 외)",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "firm_name": "해광"
+    },
+    {
+      "party_name": "지엘건설 주식회사(+아쓰시건설 흡수합병)",
+      "party_role": "피고_시공사",
+      "representative": null,
+      "law_firm": "법무법인 우리하나(담당변호사 외)",
+      "construction_scope": "시공사. 아쓰시건설→지엘건설 합병(피고 승계)",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "firm_name": "우리하나"
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증사",
+      "representative": "이재광",
+      "law_firm": "법무법인 우리하나",
+      "construction_scope": "하자보수보증",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증",
+      "guarantor_group": "주택도시보증공사",
+      "firm_name": "우리하나"
+    }
+  ],
+  "defect_items": [],
+  "warranty_bonds": [],
+  "liability_aggregation": [
+    {
+      "responsible_party": "지엘건설(시공사)",
+      "area_type": "전체",
+      "warranty_year": "전체",
+      "repair_cost_subtotal": null,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": 769524459,
+      "final_liability_amount": 769524459,
+      "notes": "인용 769,524,459원. 청구 1,059,357,418원(인용률 약73%). 소송비용 원고1/4"
+    },
+    {
+      "responsible_party": "주택도시보증공사(보증)",
+      "area_type": "사용검사 후",
+      "warranty_year": "보증기간별",
+      "repair_cost_subtotal": null,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": 263997759,
+      "final_liability_amount": 264737564,
+      "notes": "공동 263,997,759원 + 단독 739,805원. 지연이자 연6%(상법)"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 0,
+    "has_appendix_table": true,
+    "appendix_pages": "별지",
+    "extraction_confidence": "medium",
+    "extraction_notes": "OCR 부분 깨짐. 4개동 277세대 소규모. 아쓰시→지엘건설 합병. 지엘건설에 대한 청구 기각(피고 건설2사 중 하나)"
+  }
+}

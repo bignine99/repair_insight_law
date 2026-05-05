@@ -1,0 +1,273 @@
+{
+  "project": {
+    "project_id": "P067",
+    "case_no": "2020가합503659",
+    "case_name": "손해배상(기)",
+    "project_name": "월배1차아이파크",
+    "location": "대구 달서구 조암남로 182(유천동)",
+    "total_units": 1296,
+    "total_buildings": 13,
+    "use_approval_date": "2015-01-28",
+    "lawsuit_date": "2020-01-16",
+    "judgment_date": "2022-06-23",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제28민사부"
+  },
+  "parties": [
+    {
+      "party_name": "월배1차 아이파크 입주자대표회의",
+      "party_role": "원고",
+      "representative": "김기정(회장)",
+      "law_firm": "법무법인(유한) 영진(담당변호사 강주성)",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9607,
+      "firm_name": "영진"
+    },
+    {
+      "party_name": "에이치디씨현대산업개발 주식회사",
+      "party_role": "피고_분양자",
+      "representative": "권순호,정경구,하원기(대표이사)",
+      "law_firm": "법무법인(유한) 한별(담당변호사 박현철)",
+      "construction_scope": "분양자. 구 집합건물법§9①+민법§667,671. 2012.9 분양→구법 적용(부칙§3). 민법§671①단서 10년 제척기간. 상법 연6%(분양자=상인)",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null,
+      "developer_type": "민간시행사",
+      "firm_name": "한별"
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증사",
+      "representative": "이재광(사장)",
+      "law_firm": "법무법인(유한) 한별(담당변호사 박현철)",
+      "construction_scope": "하자보수보증(1/2/3/5/10년). 4년차 보증서 미발급→4년차 청구 기각. 책임제한70%. 보증채권자: 달서구청장→원고",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증",
+      "guarantor_group": "주택도시보증공사",
+      "firm_name": "한별"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "준공내역서_설계도서_인정_에폭시_무늬코트",
+      "work_type_major": "건축",
+      "work_type_detail": "[공용5] EV기계실 바닥 에폭시 두께 부족(5,683,580원), [공용85] 지하주차장 바닥 에폭시 두께 부족(245,597,255원), [공용추가15] 계단실 벽체 무늬코트 변경시공(309,894,563원). 준공내역서=수량산출서=준공도서. 에폭시 0.3mm 기준(2007 표준품셈). 건축공사시방서: 계단실 무늬코트도료 1회 스프레이 도장 지시=특별시방서",
+      "location_category": "공용부분",
+      "location_sub": "지하주차장",
+      "defect_type": "변경시공",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "준공내역서=준공도서+에폭시0.3mm(표준품셈)+건축공사시방서(특별시방서)",
+        "secondary_causes": [
+          "설계도서 작성기준§10 해석순서"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year_raw": "변경시공",
+      "location_sub_raw": "EV기계실/지하주차장/계단실",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "액체방수_두께_1994표준시방서",
+      "work_type_major": "방수",
+      "work_type_detail": "17개 항목 액체방수 두께 부족. 법원: (1)준공도면 두께 미지정≠지시 없음→표준시방서 보충 해석 가능, (2)1994 표준시방서 벽체6mm/바닥10mm(2006 두께 삭제=현실적 이유, 성능 무관계 아님), (3)2013 표준시방서 4mm=부착강도 확인용 최소(≠적정 시공), (4)건축공사시방서 공정=1994/1999 표준시방서와 동일→1994 기준 적용 타당, (5)노무비 포함(재료증가→운반·배합·비빔 노무증가)",
+      "location_category": "공용+전유",
+      "location_sub": "지하주차장",
+      "defect_type": "시공불량",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "1994 표준시방서 벽6mm/바닥10mm 기준 적용",
+        "secondary_causes": [
+          "2006 두께 삭제=현실적 이유",
+          "노무비 포함"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year_raw": "변경시공",
+      "location_category_raw": "공용/전유",
+      "location_sub_raw": "계단실/EV PIT/지하주차장/욕실/발코니",
+      "defect_type_raw": "부실시공",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "방수코킹공사",
+      "work_type_standard_code": "1-08",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "타일부착강도_부족시공",
+      "work_type_major": "건축",
+      "work_type_detail": "[공용47] 계단실/EV홀 타일 부착강도 부족(552,728,047원), [전유추가1] 욕실/발코니/대피공간 타일 부착강도 부족(788,025,502원). 기준: 0.39N/mm²(표준시방서). 불합격 샘플 0.063~0.373→기준 대비 현저 미달. 법원: (1)합의된 표본수량→시험 결과 유효, (2)시일 경과만으로 부착강도 저하 근거 없음, (3)사용검사 1년 내 다수 들뜸·탈락 발생→시공시부터 하자, (4)시일 경과 가능성→책임제한 고려",
+      "location_category": "공용+전유",
+      "location_sub": "복도/계단실",
+      "defect_type": "시공불량",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "0.39N/mm² 기준 현저 미달+시공시부터 하자 인정",
+        "secondary_causes": [
+          "합의 표본수량 유효",
+          "1년 내 다수 탈락 발생"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year_raw": "변경시공",
+      "location_category_raw": "공용/전유",
+      "location_sub_raw": "계단실/EV홀/욕실/발코니",
+      "defect_type_raw": "부실시공",
+      "item_type": "법리",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "계단실"
+    },
+    {
+      "defect_id": "도어클로져_미시공",
+      "work_type_major": "소방",
+      "work_type_detail": "[전유80] 세대 대피공간 방화문 도어클로져 미시공(148,095,216원). 피고: 유권해석상 의무 아님. 법원: (1)피난방화구조규칙§14②①: 갑종방화문 '항시 닫힌 상태 유지'→도어클로져 필수, (2)준공도면 보강판 지시, (3)법제처 2018.1.22 법령해석(변경 아닌 확인), (4)국토부 유권해석=참고자료(구속력 없음), (5)연기 차단 기능→대피공간 안전",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "피난방화구조규칙§14→도어클로져 필수+준공도면 보강판 지시",
+        "secondary_causes": [
+          "법제처 법령해석(2018)",
+          "유권해석=비구속"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "work_type_major_raw": "소방/안전",
+      "warranty_year_raw": "변경시공",
+      "location_sub_raw": "대피공간 방화문",
+      "item_type": "하자",
+      "work_class": "소방공사",
+      "work_class_code": "6",
+      "work_type_standard": "소화설비공사",
+      "work_type_standard_code": "6-03",
+      "location_space": "세대내부"
+    },
+    {
+      "defect_id": "구집합건물법_10년제척기간",
+      "work_type_major": "법리",
+      "work_type_detail": "2012.9 분양→구 집합건물법 적용(부칙§3). 민법§671①단서: 석조·금속 등→10년 제척기간. 1~4년차 제척기간 도과 주장 배척. 다만 [공용추가41] 옥상 코킹 불량(1년차, 4,803,579원)→추가감정 시점 기준 하자발생 미증명→제외",
+      "location_category": null,
+      "location_sub": "법리/비용",
+      "defect_type": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "구 집합건물법→10년 제척기간→1~4년차 도과 주장 배척",
+        "secondary_causes": [
+          "공용추가41 1년차→하자발생 미증명→제외"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "judgment_result_raw": "PARTIALLY_ACCEPTED",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "제척기간",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1282162834,
+      "coverage_period": "2015.01.29~2016.01.28",
+      "judgment_amount": 126503504,
+      "status": "하자180M×70%=126M<보증금1,282M",
+      "bond_type_raw": "하자보수보증(1년)",
+      "bond_year": 1
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1282162834,
+      "coverage_period": "2015.01.29~2017.01.28",
+      "judgment_amount": 428850158,
+      "status": "하자612M×70%=428M<보증금1,282M",
+      "bond_type_raw": "하자보수보증(2년)",
+      "bond_year": 2
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1923244252,
+      "coverage_period": "2015.01.29~2018.01.28",
+      "judgment_amount": 11841388,
+      "status": "하자16M×70%=11M<보증금1,923M",
+      "bond_type_raw": "하자보수보증(3년)",
+      "bond_year": 3
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 961622125,
+      "coverage_period": "2015.01.29~2020.01.28",
+      "judgment_amount": 545479862,
+      "status": "하자779M×70%=545M<보증금961M",
+      "bond_type_raw": "하자보수보증(5년)",
+      "bond_year": 5
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 961622125,
+      "coverage_period": "2015.01.29~2025.01.28",
+      "judgment_amount": 393664196,
+      "status": "하자562M×70%=393M<보증금961M",
+      "bond_type_raw": "하자보수보증(10년)",
+      "bond_year": 10
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "HDC현대산업개발(분양자)",
+      "area_type": "채권양도 1244.5세대(96.07%)",
+      "warranty_year": "전체(구 집합건물법 10년 제척기간)",
+      "repair_cost_subtotal": 8774469915,
+      "repair_cost_adjusted": 8437142048,
+      "joint_liability_amount": null,
+      "final_liability_amount": 5905999433,
+      "notes": "공용6,128M+전유2,646M=8,774M→양도비율96.07%→공용5,886M+전유2,550M=8,437M×70%=5,905,999,433원. 1차1,069세대(82.90%): 5,095M, 2차52.5세대: 246M, 3차87세대: 403M, 4차36세대: 160M. 2,000M@2020.1.30+나머지3,905M@2022.3.23. 상법 연6%→판결선고일 후 연12%"
+    },
+    {
+      "responsible_party": "주택도시보증공사(보증)",
+      "area_type": "사용검사 후 하자(1/2/3/5/10년, 4년 제외)",
+      "warranty_year": "1~10년차(4년 제외)",
+      "repair_cost_subtotal": null,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": 1452865115,
+      "final_liability_amount": 1506339109,
+      "notes": "합계1,506M(1년126M+2년428M+3년11M+5년545M+10년393M). 공동1,452M(현대산업개발과)+단독53M. 4년차 보증서 미발급→4년차 청구 기각. 상법 연6%→판결선고일 후 연12%"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 5,
+    "has_appendix_table": true,
+    "appendix_pages": "별지1(공용부분 집계표), 별지2(전유부분 집계표), 별지3(채권양도세대 전유부분) - 18페이지",
+    "extraction_confidence": "high",
+    "extraction_notes": "52/52페이지 추출(별지 포함). 주요 판시: (1)준공내역서=설계도서(에폭시 0.3mm+무늬코트), (2)액체방수 1994 표준시방서 벽6mm/바닥10mm 적용, (3)타일 부착강도 0.39N/mm² 부족→하자(합의 표본수량), (4)도어클로져 미시공=하자(피난방화구조규칙§14), (5)구 집합건물법 적용(2012.9 분양→부칙§3), (6)민법§671①단서 10년 제척기간, (7)삼방틀 폭 300mm 미시공(설계사 확인), (8)옥상 출입구 계단 미시공(단차 40cm), (9)벽타일 뒤채움 100%+노무비 포함, (10)욕실 타일 중복산정 부정, (11)책임제한 70%, (12)1296세대 13동(대구 달서구), (13)서울중앙지방법원"
+  }
+}

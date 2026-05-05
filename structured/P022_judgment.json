@@ -1,0 +1,258 @@
+{
+  "project": {
+    "project_id": "P022",
+    "case_no": "2017가합12441",
+    "case_name": "하자보수금 등 청구",
+    "project_name": "호수마을이편한세상아파트",
+    "location": "김포시 김포한강5로 385 (구래동)",
+    "total_units": 1167,
+    "total_buildings": 12,
+    "use_approval_date": "2013-02-26",
+    "lawsuit_date": null,
+    "judgment_date": "2018-11-14",
+    "court_name": "수원지방법원",
+    "court_division": "제12민사부"
+  },
+  "parties": [
+    {
+      "party_name": "호수마을 이편한세상아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "이상호",
+      "law_firm": "법무법인 로원",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.874
+    },
+    {
+      "party_name": "경기도시공사",
+      "party_role": "피고_발주자",
+      "representative": "김용학",
+      "law_firm": "법무법인 화인",
+      "construction_scope": "분양",
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "대림산업 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "강영국, 김한기",
+      "law_firm": "법무법인 우면",
+      "construction_scope": "신축공사 시공",
+      "liability_ratio": null,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용2-6-1",
+      "work_type_major": "방수",
+      "work_type_detail": "보호몰탈",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "6mm 기준 보수비 감액 인정, 미시공 하자 인정"
+      }
+    },
+    {
+      "defect_id": "공용2-13-1",
+      "work_type_major": "설비",
+      "work_type_detail": "스프링클러 헤드",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "동파우려 배제 불가, 하향식 전제 감액 배척"
+      }
+    },
+    {
+      "defect_id": "공용3-3-10-1",
+      "work_type_major": "마감",
+      "work_type_detail": "몰탈 마감",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "시방서상 몰탈 시공 지시, 미관상 하자 인정"
+      }
+    },
+    {
+      "defect_id": "공용9-9-1",
+      "work_type_major": "조경",
+      "work_type_detail": "조경수 고사",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "고사",
+      "warranty_year": "2년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "사용검사 2년 이내 고사 입증, 담보기간 내 하자"
+      }
+    },
+    {
+      "defect_id": "공용11-10-3등",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "층간균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "defect_type": "균열",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "균열폭 무관, 빗물유입 철근부식 우려, 충전식 보수"
+      }
+    },
+    {
+      "defect_id": "전유1-6-1",
+      "work_type_major": "마감",
+      "work_type_detail": "도어체크",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "방화문 자동닫힘 규정 위반, 미설치 하자"
+      }
+    },
+    {
+      "defect_id": "전유3-1-1-1",
+      "work_type_major": "마감",
+      "work_type_detail": "목문 마구리",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "선행소송 중복 세대 제외, 나머지 인정"
+      }
+    },
+    {
+      "defect_id": "전유5-4-4-1,2",
+      "work_type_major": "마감",
+      "work_type_detail": "결로/곰팡이",
+      "location_category": "전유부분",
+      "location_sub": "발코니",
+      "defect_type": "결로",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "사용관리 잘못만으로 단정 불가, 하자 인정"
+      }
+    },
+    {
+      "defect_id": "전유5-6-5-1",
+      "work_type_major": "설비",
+      "work_type_detail": "수전/샤워기",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "사용관리 잘못 단정 불가, 전부교체 보수비 인정"
+      }
+    },
+    {
+      "defect_id": "전유5-6-7-1,2",
+      "work_type_major": "가구",
+      "work_type_detail": "거울",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "자재불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "몰딩 보수 배척, 5mm 거울 교체 감정결과 인정"
+      }
+    }
+  ],
+  "warranty_bonds": [],
+  "liability_aggregation": [
+    {
+      "responsible_party": "경기도시공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1003075074,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "경기도시공사",
+      "area_type": "전유부분",
+      "warranty_year": null,
+      "repair_cost_subtotal": 304716998,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "경기도시공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1307792072,
+      "repair_cost_adjusted": 980844054,
+      "joint_liability_amount": null,
+      "final_liability_amount": 980632788
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 10,
+    "has_appendix_table": true,
+    "appendix_pages": "12-46",
+    "extraction_confidence": "high",
+    "extraction_notes": "호수마을이편한세상 1심. 경기도시공사(발주자)+대림산업(시공사, 소 각하). 책임제한 75%, 채권양도비율 87.40%."
+  }
+}

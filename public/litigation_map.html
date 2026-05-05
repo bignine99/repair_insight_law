@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>판례 분포 지도 — Construction Defect Analysis</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"/>
+    <script>
+        tailwind.config = {
+            theme: { extend: {
+                colors: { navy: '#061E4A', accent: '#3B82F6', emerald: '#10B981', warning: '#F97316' },
+                fontFamily: { sans: ['Pretendard','Noto Sans KR','sans-serif'], outfit: ['Outfit','sans-serif'] }
+            } }
+        }
+    </script>
+    <style>
+        body { background-color: #FFFFFF; color: #1E293B; -webkit-font-smoothing: antialiased; }
+        .header-title { font-size: 26pt; color: #061E4A; font-weight: 700; letter-spacing: -0.02em; }
+        .kpi-card { border-bottom: 3px solid #E2E8F0; transition: all 0.3s ease; }
+        .kpi-card:hover { border-bottom-color: #061E4A; }
+        #map { border: 1px solid #F1F5F9; border-radius: 4px; }
+        .leaflet-popup-content-wrapper { border-radius: 4px !important; box-shadow: 0 2px 8px rgba(0,0,0,0.08) !important; }
+        .leaflet-popup-tip { background: #fff !important; }
+        .filter-panel { border: 1px solid #F1F5F9; transition: all 0.3s ease; }
+        .filter-panel:hover { border-color: #3B82F6; }
+    </style>
+</head>
+<body class="p-6 md:p-10 lg:p-14">
+
+<!-- TOP BAR -->
+<nav class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 border-b border-slate-100 pb-8">
+    <div>
+        <h1 class="header-title">판례 분포 지도</h1>
+        <p class="text-slate-500 font-medium mt-1 font-outfit uppercase tracking-tight text-xs">
+            Geospatial Case Distribution — 106 Projects Nationwide
+        </p>
+    </div>
+</nav>
+
+<!-- KPI ROW -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-8" id="kpiRow">
+    <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">표시 판례</p><div class="flex items-baseline gap-2"><span class="text-4xl font-outfit font-bold text-navy" id="kCount">0</span></div></div>
+    <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">지역 수</p><div class="flex items-baseline gap-2"><span class="text-4xl font-outfit font-bold text-navy" id="kRegion">0</span></div></div>
+    <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">평균 책임비율</p><div class="flex items-baseline gap-2"><span class="text-4xl font-outfit font-bold text-navy" id="kLR">--</span><span class="text-xs text-slate-400 font-outfit">%</span></div></div>
+    <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">총 판결금액</p><div class="flex items-baseline gap-2"><span class="text-4xl font-outfit font-bold text-navy" id="kAmt">0</span><span class="text-xs text-slate-400 font-outfit">억원</span></div></div>
+</section>
+
+<!-- MAP + FILTER -->
+<div class="grid grid-cols-1 lg:grid-cols-[1fr_280px] gap-6 mb-12">
+    <div id="map" style="height:540px;"></div>
+    <div class="filter-panel bg-white rounded-sm p-5">
+        <span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-4">필터</span>
+        <div class="mb-4">
+            <label class="text-[10px] text-slate-400 font-bold uppercase tracking-widest block mb-1">법원</label>
+            <select class="w-full border border-slate-200 rounded-sm px-3 py-2 text-sm focus:border-accent outline-none" id="법원Filter" onchange="apply필터()"><option value="">전체 법원</option></select>
+        </div>
+        <div class="mb-4">
+            <label class="text-[10px] text-slate-400 font-bold uppercase tracking-widest block mb-1">시공사</label>
+            <select class="w-full border border-slate-200 rounded-sm px-3 py-2 text-sm focus:border-accent outline-none" id="시공사Filter" onchange="apply필터()"><option value="">전체 시공사</option></select>
+        </div>
+        <div class="mb-4">
+            <label class="text-[10px] text-slate-400 font-bold uppercase tracking-widest block mb-1">판결금액 범위 (억)</label>
+            <div class="flex gap-2 items-center">
+                <input type="number" id="amtMin" class="w-1/2 border border-slate-200 rounded-sm px-3 py-2 text-sm outline-none" value="0" onchange="apply필터()">
+                <span class="text-slate-300">-</span>
+                <input type="number" id="amtMax" class="w-1/2 border border-slate-200 rounded-sm px-3 py-2 text-sm outline-none" value="999" onchange="apply필터()">
+            </div>
+        </div>
+        <div class="border-t border-slate-100 pt-4 mt-4">
+            <span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-3">범례: 책임비율</span>
+            <div class="space-y-2 text-xs">
+                <div class="flex items-center gap-2"><div class="w-3 h-3 rounded-full bg-red-500"></div>40~65% (낮음)</div>
+                <div class="flex items-center gap-2"><div class="w-3 h-3 rounded-full bg-orange-400"></div>70~75% (보통)</div>
+                <div class="flex items-center gap-2"><div class="w-3 h-3 rounded-full bg-emerald-500"></div>80~90% (높음)</div>
+                <div class="flex items-center gap-2"><div class="w-3 h-3 rounded-full bg-slate-400"></div>N/A</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="mt-16 border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+    <a href="https://www.ninetynine99.co.kr/" target="_blank" rel="noopener noreferrer" style="color:#BFBFBF;font-size:11pt;text-decoration:none;font-family:'Outfit',sans-serif">https://www.ninetynine99.co.kr/</a>
+    <span style="color:#BFBFBF;font-size:11pt;font-family:'Outfit',sans-serif">2026 &copy; All Right Reserved by Ninetynine Inc.</span>
+</footer>
+
+<script>
+let projects=[],map,markers;
+map=L.map('map',{zoomControl:true}).setView([36.5,127.5],7);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'OSM',maxZoom:18}).addTo(map);
+markers=L.markerClusterGroup({maxClusterRadius:40,iconCreateFunction:c=>{const n=c.getChildCount();return L.divIcon({html:`<div style="background:#061E4A;color:#fff;border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:Outfit;font-weight:600;font-size:12px;width:100%;height:100%;border:2px solid #3B82F6">${n}</div>`,className:'',iconSize:L.point(32,32)})}});
+
+function getColor(lr){if(!lr)return '#94A3B8';if(lr<0.65)return '#EF4444';if(lr<0.78)return '#F97316';return '#10B981'}
+function createMarker(p){
+ const c=getColor(p.liability_ratio),lr=p.liability_ratio?(p.liability_ratio*100).toFixed(0)+'%':'N/A',amt=((p.total_judgment||0)/1e8).toFixed(1);
+ const icon=L.divIcon({className:'',html:`<div style="width:12px;height:12px;background:${c};border-radius:2px;border:2px solid ${c}66;box-shadow:0 1px 3px rgba(0,0,0,.15)"></div>`,iconSize:[12,12],iconAnchor:[6,6]});
+ return L.marker([p.lat,p.lng],{icon}).bindPopup(`<div style="font-family:Pretendard;min-width:200px"><div style="font-family:Outfit;font-weight:700;color:#061E4A;font-size:13px;margin-bottom:4px">${p.project_id} ${p.project_name||''}</div><div style="font-size:11px;color:#475569;line-height:1.8"><div>법원: ${p.법원_name||'--'}</div><div>Date: ${p.judgment_date||'--'}</div><div>시공사: ${p.시공사||'--'}</div><div>LR: <strong style="color:${c}">${lr}</strong></div><div>Amount: <strong style="color:#F97316">${amt}B</strong></div></div></div>`,{maxWidth:260});
+}
+
+async function init(){
+ // Prioritize geocoded JSON (has lat/lng coordinates)
+ try{const r=await fetch('/repair-law/geocoded_projects.json');if(r.ok)projects=await r.json()}catch(e){}
+ if(!projects.length){try{const r=await fetch('/repair-law/api/projects-list');if(r.ok)projects=await r.json()}catch(e){}}
+ // Normalize field names (geocoded uses court_name/contractor, map uses 법원_name/시공사)
+ projects.forEach(p=>{
+   if(!p.법원_name&&p.court_name)p.법원_name=p.court_name;
+   if(!p.시공사&&p.contractor)p.시공사=p.contractor;
+ });
+ const 법원s=new Set(),cons=new Set();
+ projects.forEach(p=>{if(p.법원_name)법원s.add(p.법원_name);if(p.시공사)cons.add(p.시공사)});
+ const cf=document.getElementById('법원Filter');[...법원s].sort().forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;cf.appendChild(o)});
+ const ctf=document.getElementById('시공사Filter');[...cons].sort().forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;ctf.appendChild(o)});
+ apply필터();
+}
+function apply필터(){
+ const 법원=document.getElementById('법원Filter').value,con=document.getElementById('시공사Filter').value;
+ const mn=parseFloat(document.getElementById('amtMin').value)||0,mx=parseFloat(document.getElementById('amtMax').value)||9999;
+ markers.clearLayers();
+ const f=projects.filter(p=>{if(법원&&p.법원_name!==법원)return false;if(con&&p.시공사!==con)return false;const a=(p.total_judgment||0)/1e8;return a>=mn&&a<=mx});
+ f.forEach(p=>{if(p.lat&&p.lng)markers.addLayer(createMarker(p))});map.addLayer(markers);
+ const lrs=f.filter(p=>p.liability_ratio).map(p=>p.liability_ratio),avgLR=lrs.length?(lrs.reduce((a,b)=>a+b,0)/lrs.length*100).toFixed(1):'--';
+ const totalAmt=(f.reduce((s,p)=>s+(p.total_judgment||0),0)/1e8).toFixed(0);
+ const regionSet=new Set(f.map(p=>(p.location||'').split(' ')[0]));
+ document.getElementById('kCount').textContent=f.length;
+ document.getElementById('kRegion').textContent=regionSet.size;
+ document.getElementById('kLR').textContent=avgLR;
+ document.getElementById('kAmt').textContent=totalAmt;
+}
+init();
+</script>
+</body>
+</html>

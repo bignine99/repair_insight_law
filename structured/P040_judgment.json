@@ -1,0 +1,311 @@
+{
+  "project": {
+    "project_id": "P040",
+    "case_no": "2018가합506181",
+    "case_name": "손해배상(기)등",
+    "project_name": "안산레이크타운푸르지오",
+    "location": "안산시 단원구 광덕동로 25",
+    "total_units": 1569,
+    "total_buildings": 11,
+    "use_approval_date": "2016-02-01",
+    "lawsuit_date": "2018-01-22",
+    "judgment_date": "2021-01-21",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제47민사부"
+  },
+  "parties": [
+    {
+      "party_name": "레이크타운푸르지오아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "최종택",
+      "law_firm": "법무법인 일신",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9112
+    },
+    {
+      "party_name": "주식회사 안산레이크타운피에프브이",
+      "party_role": "피고_발주자",
+      "representative": "윤우규",
+      "law_firm": "법무법인 화인",
+      "construction_scope": null,
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주식회사 대우건설",
+      "party_role": "피고_시공사",
+      "representative": "송문선",
+      "law_firm": "법무법인 화인",
+      "construction_scope": "아파트 신축공사 전체",
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "서울보증보험 주식회사",
+      "party_role": "피고_보증기관",
+      "representative": "김상택",
+      "law_firm": "법무법인 화인",
+      "construction_scope": null,
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "[공용1-1]",
+      "work_type_major": "도장",
+      "work_type_detail": "무늬코트 상도",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "location_detail": "계단실 및 ELEV.홀",
+      "building_no": null,
+      "defect_description": "무늬코트 상도 미시공 (재료량 부족)",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "미관상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8,
+        "cause_note": "이론도포량 대비 부족하게 시공된 사실이 인정되어 노무비를 포함한 시공비 차액을 산정함"
+      }
+    },
+    {
+      "defect_id": "[공용1-9], [공용11-8]",
+      "work_type_major": "조경",
+      "work_type_detail": "조경수 식재",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "location_detail": "단지 내 조경구역",
+      "building_no": null,
+      "defect_description": "수목 미식재 변경시공 및 고사",
+      "defect_type": "고사",
+      "defect_severity": [
+        "미관상"
+      ],
+      "warranty_year": "2년차",
+      "judgment_result": "PARTIAL",
+      "exclusion_reason": "피고가 추가 식재한 수목 비용 18,607,264원 공제",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화",
+          "사용자과실",
+          "환경요인"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8,
+        "cause_note": "추가 식재된 수목 비용은 하자보수 비용으로 보아 공제하고 관리상 부주의 가능성을 책임제한으로 반영함"
+      }
+    },
+    {
+      "defect_id": "[공용1-16]",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "EPS/TPS실 구획벽체",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "location_detail": "ELEV.홀 EPS/TPS실",
+      "building_no": null,
+      "defect_description": "EPS/TPS실 구획벽체 일부 미시공",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8,
+        "cause_note": "설계도면 등 설계기준을 지켜 건축되는 것이 품질을 갖춘 것이므로 미시공은 하자에 해당함"
+      }
+    },
+    {
+      "defect_id": "[공용2-9]",
+      "work_type_major": "설비",
+      "work_type_detail": "저수조 설치",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "location_detail": "저수조실",
+      "building_no": null,
+      "defect_description": "저수조 탱크 이격거리 부족시공",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8,
+        "cause_note": "건축공사 표준시방서의 이격거리 기준(1m)에 미달하여 하자로 판정함"
+      }
+    },
+    {
+      "defect_id": "[공용4-1, 4-2, 4-3]",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "콘크리트 균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "location_detail": "외벽, 옥상, 옥탑, 계단실 등",
+      "building_no": null,
+      "defect_description": "0.3mm 미만 층간균열 및 외벽 균열",
+      "defect_type": "균열",
+      "defect_severity": [
+        "기능상",
+        "안전상",
+        "미관상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8,
+        "cause_note": "미세균열이라도 내구성 저하를 방지하기 위해 충전식 보수공법 적용이 타당함"
+      }
+    },
+    {
+      "defect_id": "[전유1-4]",
+      "work_type_major": "창호",
+      "work_type_detail": "방화문 도어체크",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "대피공간",
+      "building_no": null,
+      "defect_description": "대피공간 갑종방화문 도어체크 미시공",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "exclusion_reason": "설계도면 지시 부재 및 시공 당시 유권해석 기준 미달",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "사용승인도면상 시공 지시가 없었고 화재 시 폐쇄 상태 유지가 일반적이므로 하자로 보기 어려움"
+      }
+    },
+    {
+      "defect_id": "[전유2-1]",
+      "work_type_major": "마감",
+      "work_type_detail": "벽타일 뒤채움",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "욕실",
+      "building_no": null,
+      "defect_description": "욕실 벽체타일 뒤채움 부족시공",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": "공사시방서 기준(70%) 적용하여 보수비 산정",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8,
+        "cause_note": "중대하지 않은 하자의 경우 표준시방서보다 공사시방서의 시공기준(70%)을 우선 적용함"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "주식회사 대우건설",
+      "warranty_year": "1년차",
+      "bond_period_start": "2016-02-02",
+      "bond_period_end": "2017-02-01",
+      "bond_amount": 716051300,
+      "work_scope": "하자보수보증"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "주식회사 대우건설",
+      "warranty_year": "2년차",
+      "bond_period_start": "2016-02-02",
+      "bond_period_end": "2018-02-01",
+      "bond_amount": 1790128250,
+      "work_scope": "하자보수보증"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "주식회사 대우건설",
+      "warranty_year": "3년차",
+      "bond_period_start": "2016-02-02",
+      "bond_period_end": "2019-02-01",
+      "bond_amount": 1432102600,
+      "work_scope": "하자보수보증"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "주식회사 대우건설",
+      "warranty_year": "5년차",
+      "bond_period_start": "2016-02-02",
+      "bond_period_end": "2021-02-01",
+      "bond_amount": 1074076950,
+      "work_scope": "하자보수보증"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "주식회사 대우건설",
+      "warranty_year": "10년차",
+      "bond_period_start": "2016-02-02",
+      "bond_period_end": "2026-02-01",
+      "bond_amount": 1074076950,
+      "work_scope": "하자보수보증"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "주식회사 안산레이크타운피에프브이, 주식회사 대우건설",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 2594754163,
+      "repair_cost_adjusted": 2075803330,
+      "joint_liability_amount": 1194440419,
+      "final_liability_amount": 2075803330
+    },
+    {
+      "responsible_party": "서울보증보험 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1628116003,
+      "repair_cost_adjusted": 1302492802,
+      "joint_liability_amount": 1194440419,
+      "final_liability_amount": 1302492802
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 7,
+    "has_appendix_table": true,
+    "appendix_pages": "33-60",
+    "extraction_confidence": "high",
+    "extraction_notes": "P040 신규: 안산레이크타운푸르지오. PFV 구조, 대우건설 시공. 상계 항변 일부 각하. 채권양도비율 91.12%, 책임제한 80%. 보증 4년차 없음(5건). project_id P039→P040 보정."
+  }
+}

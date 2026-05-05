@@ -1,0 +1,146 @@
+{
+  "project": {
+    "project_id": "P091",
+    "case_no": "2021가합541771",
+    "case_name": "하자보수금 등 청구의 소",
+    "project_name": "롯데캐슬더퍼스트 1차아파트",
+    "location": "원주시 지정면 가곡로 50(가곡리)",
+    "total_units": 1243,
+    "total_buildings": 10,
+    "use_approval_date": "2018-06-26",
+    "lawsuit_date": "2021-07-01",
+    "judgment_date": "2024-12-11",
+    "court_name": "서울중앙지방법원",
+    "court_division": "민사부"
+  },
+  "parties": [
+    {
+      "party_name": "롯데캐슬더퍼스트1차 입주자대표회의",
+      "party_role": "원고",
+      "representative": "최윤태(회장)",
+      "law_firm": "법무법인 산하(담당변호사 이동현,장성학,홍경원)",
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9945,
+      "firm_name": "산하"
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공겸분양",
+      "representative": "하석주(대표이사)",
+      "law_firm": "법무법인(유한) 정률(담당변호사 강형석,송종호,이승원,전윤선)",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_분양자+시공사(겸업)",
+      "contractor_group": "롯데건설",
+      "developer_type": "민간시행사",
+      "firm_name": "정률"
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증사",
+      "representative": "권형택(사장)",
+      "law_firm": "법무법인(유한) 정률",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증",
+      "guarantor_group": "주택도시보증공사",
+      "firm_name": "정률"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "분양자겸시공사_단독책임",
+      "work_type_major": "법리",
+      "work_type_detail": "롯데건설=분양자+시공사 겸업→별도 §9③ 판단 불요. 분양자 지위로 직접 책임",
+      "location_category": null,
+      "location_sub": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "책임구조",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "보조참가인_6인",
+      "work_type_major": "법리",
+      "work_type_detail": "대한전선/코콤/드림월드/박준석/현대엘리베이터/골프존=보조참가인. 전기/통신/승강기/스크린골프 등 개별 하자항목 관련",
+      "location_category": null,
+      "location_sub": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "기타",
+      "judgment_result_raw": "참가",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "보조참가",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 842502435,
+      "judgment_amount": null,
+      "status": "적용",
+      "bond_type_raw": "하자보수보증(2년)",
+      "bond_year": 2
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 2246673160,
+      "judgment_amount": null,
+      "status": "적용",
+      "bond_type_raw": "하자보수보증(3년)",
+      "bond_year": 3
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1404170724,
+      "judgment_amount": null,
+      "status": "적용",
+      "bond_type_raw": "하자보수보증(5년)",
+      "bond_year": 5
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1123336580,
+      "judgment_amount": null,
+      "status": "적용",
+      "bond_type_raw": "하자보수보증(10년)",
+      "bond_year": 10
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "롯데건설(분양자+시공사, 겸업)",
+      "area_type": "채권양도1236세대(99.45%)",
+      "final_liability_amount": 2444022769,
+      "notes": "4차 양도(1,112→102→20→2세대). 청구금액6,020M→인용2,444M(40.6%). 민법 연5%→판결선고일(2024.12.11) 후 연12%"
+    },
+    {
+      "responsible_party": "주택도시보증공사(보증, 공동+단독)",
+      "area_type": "사용검사 후 하자(2~10년)",
+      "final_liability_amount": 907373668,
+      "notes": "공동903M+단독3.4M=907M. 상법 연6%→판결선고일 후 연12%"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 2,
+    "has_appendix_table": true,
+    "appendix_pages": "별지2~3(57페이지)",
+    "extraction_confidence": "medium",
+    "extraction_notes": "63페이지(본문7+별지57) 추출. OCR품질 낮음(글자 분리). 서울중앙지방법원. 롯데건설(분양자+시공사 겸업)+주택도시보증공사. 보조참가인6인(대한전선/코콤/드림월드/박준석/현대엘리베이터/골프존). 본문 7페이지만 추출→개별 하자항목 상세 미확인(별지에 포함). 인용금액=2,444,022,769원"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "project": {
+    "project_id": "P066",
+    "case_no": "2020가합111377",
+    "case_name": "손해배상(기)",
+    "project_name": "양우내안애퍼스트힐아파트",
+    "location": "충남 서산시 안견로 457(읍내동)",
+    "total_units": 943,
+    "total_buildings": 15,
+    "use_approval_date": "2018-09-21",
+    "lawsuit_date": "2020-08-12",
+    "judgment_date": "2023-08-24",
+    "court_name": "서울남부지방법원",
+    "court_division": "제15민사부"
+  },
+  "parties": [
+    {
+      "party_name": "양우내안애퍼스트힐아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "한상규(회장)",
+      "law_firm": "법무법인 중추(담당변호사 소준)",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.919393,
+      "firm_name": "중추"
+    },
+    {
+      "party_name": "광문개발 주식회사",
+      "party_role": "피고_분양자",
+      "representative": "고광정(사내이사)",
+      "law_firm": "법무법인 공유(담당변호사 이창록)",
+      "construction_scope": "분양자. 집합건물법§9①+민법§667. 무자력 부정→양우건설 소 기각",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_분양자(시행사)",
+      "developer_type": "민간시행사",
+      "firm_name": "공유"
+    },
+    {
+      "party_name": "양우건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "고삼상,고문철(대표이사)",
+      "law_firm": "법무법인 공유(담당변호사 이창록)",
+      "construction_scope": "시공사. 집합건물법§9③: 광문개발 무자력 미인정→시공사 책임 부정→소 기각",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_시공사(소기각)",
+      "firm_name": "공유"
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증사",
+      "representative": "이재광(사장)",
+      "law_firm": "법무법인 공유(담당변호사 이창록)",
+      "construction_scope": "하자보수보증(2/3/5/10년). 책임제한85%. 제척기간 독립(2009다23160)",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증",
+      "guarantor_group": "주택도시보증공사",
+      "firm_name": "공유"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "준공내역서_설계도서_인정",
+      "work_type_major": "건축",
+      "work_type_detail": "준공내역서=최종설계도서(준공도서). 시설물안전법§9+시행령§6 별표2. 준공도면 보충 해석 기준. 관련 항목: 저층부 외벽 몰딩, 지붕난간높이, 방수기구함 외함, 양수기함 외함, 1층E/V홀 벽체마감, 걸레받이, 천장뿜칠두께, 주차구획 라인마킹, 지하PIT벽체 보호몰탈, 전기실 출입문 콘크리트 인방, 센서등, 스프링클러 헤드, 욕실 벽체 타일면 몰탈두께 24mm 등. 합계 444,554,449원",
+      "location_category": "공용+전유",
+      "location_sub": "전체",
+      "defect_type": "미시공",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "준공내역서=설계도서→준공도면 보충 해석",
+        "secondary_causes": [
+          "주택 설계도서 작성기준§10",
+          "시설물안전법§9"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85
+      },
+      "warranty_year_raw": "혼합",
+      "location_category_raw": "공용/전유",
+      "defect_type_raw": "미시공/변경시공",
+      "item_type": "법리",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "전체"
+    },
+    {
+      "defect_id": "계단실내부_표면처리공법",
+      "work_type_major": "건축",
+      "work_type_detail": "[공용25-1] 각동 E/V홀 및 계단실 벽체 균열·누수. 원고: 충전식(내부 포함). 법원: 외벽=충전식, 계단실 내부=표면처리공법(누수위험 낮음). 건설감정실무: 외벽 한정. 변경후 18,118,654원(변경전 33,214,643원, △15,095,989원)",
+      "location_category": "공용부분",
+      "location_sub": "복도/계단실",
+      "defect_type": "시공불량",
+      "warranty_year": "10년차",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "외벽=충전식, 내부=표면처리(감정인 보완의견 수용)",
+        "secondary_causes": [
+          "건설감정실무: 외벽 한정"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85
+      },
+      "judgment_result_raw": "PARTIALLY_ACCEPTED",
+      "work_type_major_raw": "구조",
+      "location_sub_raw": "계단실/E/V홀",
+      "defect_type_raw": "부실시공",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "철근콘크리트공사",
+      "work_type_standard_code": "1-03",
+      "location_space": "계단실"
+    },
+    {
+      "defect_id": "벽타일뒤채움_100%_노무비포함",
+      "work_type_major": "건축",
+      "work_type_detail": "벽체 타일 뒤채움 부족시공(실제 평균 48~53%). 피고: 80%+재료비만. 법원: (1)표준시방서 '빈틈없이 붙인다'→100% 기준, (2)대한건축학회 건축기술지침 80%=최소 오차(목표 아님), (3)노무비 포함(운반·배합·비빔·평활도 작업량 증가). 117,471,663원",
+      "location_category": "전유부분",
+      "location_sub": "화장실/욕실",
+      "defect_type": "시공불량",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "뒤채움 100% 기준+노무비 포함",
+        "secondary_causes": [
+          "80%=최소 오차율"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85
+      },
+      "warranty_year_raw": "변경시공",
+      "location_sub_raw": "욕실 벽체",
+      "defect_type_raw": "부실시공",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "욕실"
+    },
+    {
+      "defect_id": "발코니_걸레받이_하자제외",
+      "work_type_major": "건축",
+      "work_type_detail": "[추가전유2] 세대 발코니 걸레받이 마감 미시공(34,845,618원). 피고: 설계도서 지시 없음. 법원: (1)사용승인도면에 걸레받이 마감 지시 없음, (2)감정인 근거=세대 민원뿐, (3)통상적 기능 미달 아님→하자 제외(0원 감액)",
+      "location_category": "전유부분",
+      "location_sub": "발코니",
+      "defect_type": "미시공",
+      "warranty_year": "해당없음",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "설계도서 지시 없음+통상 기능 미달 아님→하자 제외",
+        "secondary_causes": [
+          "민원=하자 근거 불충분"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year_raw": "변경시공",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "발코니"
+    },
+    {
+      "defect_id": "시공사_무자력_부정_소기각",
+      "work_type_major": "기타",
+      "work_type_detail": "양우건설(시공사) 소 기각. 집합건물법§9③: 광문개발 무자력 미인정→시공사 직접 책임 불가",
+      "location_category": null,
+      "location_sub": "기타",
+      "defect_type": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "광문개발 무자력 부정→시공사 직접 책임 불가",
+        "secondary_causes": [
+          "집합건물법§9③"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "시공사 책임",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 597932258,
+      "coverage_period": "2018.09.21~2020.09.20",
+      "judgment_amount": 170281336,
+      "status": "하자200M×85%=170M<보증금597M",
+      "bond_type_raw": "하자보수보증(2년)",
+      "bond_year": 2
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1594486020,
+      "coverage_period": "2018.09.21~2021.09.20",
+      "judgment_amount": 132873536,
+      "status": "하자156M×85%=132M<보증금1,594M",
+      "bond_type_raw": "하자보수보증(3년)",
+      "bond_year": 3
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 996553762,
+      "coverage_period": "2018.09.21~2023.09.20",
+      "judgment_amount": 109671634,
+      "status": "하자129M×85%=109M<보증금996M",
+      "bond_type_raw": "하자보수보증(5년)",
+      "bond_year": 5
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 797243010,
+      "coverage_period": "2018.09.21~2028.09.20",
+      "judgment_amount": 481818706,
+      "status": "하자566M×85%=481M<보증금797M",
+      "bond_type_raw": "하자보수보증(10년)",
+      "bond_year": 10
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "광문개발(분양자)",
+      "area_type": "채권양도 867세대(91.9393%)",
+      "warranty_year": "전체(9차 2년 제척기간 도과분 제외)",
+      "repair_cost_subtotal": 3927943289,
+      "repair_cost_adjusted": 3608711256,
+      "joint_liability_amount": null,
+      "final_liability_amount": 3067404567,
+      "notes": "공용2,393M+전유1,529M+산안비5M=3,927M→양도비율91.94%→공용2,200M+전유1,408M=3,608M×85%=3,067,404,567원. 900M@2020.8.13+나머지2,167M@2022.5.18. 민법 연5%→판결선고일 후 연12%"
+    },
+    {
+      "responsible_party": "주택도시보증공사(보증)",
+      "area_type": "사용검사 후 하자(2/3/5/10년)",
+      "warranty_year": "2~10년차",
+      "repair_cost_subtotal": null,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": 824583475,
+      "final_liability_amount": 894645212,
+      "notes": "합계894M(2년170M+3년132M+5년109M+10년481M). 공동824M(광문개발과)+단독70M. 상법 연6%→판결선고일 후 연12%"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 5,
+    "has_appendix_table": true,
+    "appendix_pages": "별지1(공용부분 집계표), 별지2(전유부분 집계표), 별지3(세대별 전유부분), 별지4(미양도세대) - 24페이지",
+    "extraction_confidence": "high",
+    "extraction_notes": "47/71페이지 추출. 주요 판시: (1)준공내역서=설계도서(P064와 동일 법리), (2)계단실 내부 균열→표면처리(외벽≠내벽), (3)벽타일 뒤채움 100%+노무비 포함, (4)발코니 걸레받이 하자 제외, (5)양우건설 소 기각(무자력 부정), (6)PE필름 노무비 포함(2020 표준품셈), (7)결로·곰팡이 하자 인정(책임제한 요소), (8)칼라쉬트 강판 변경시공=하자, (9)액체방수 두께 기준(1994 표준시방서 벽6mm/바닥10mm), (10)바닥 마감재 두께 10mm=지정바닥재 두께, (11)책임제한 85%, (12)943세대 15동(서산시), (13)서울남부지방법원"
+  }
+}

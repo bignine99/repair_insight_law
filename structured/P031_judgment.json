@@ -1,0 +1,362 @@
+{
+  "project": {
+    "project_id": "P031",
+    "case_no": "2017가합546649",
+    "case_name": "손해배상(기)등",
+    "project_name": "거제자이아파트",
+    "location": "거제시 해명로 52(수월동)",
+    "total_units": 1196,
+    "total_buildings": 15,
+    "use_approval_date": "2008-12-26",
+    "lawsuit_date": "2017-07-07",
+    "judgment_date": "2019-06-26",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제45민사부"
+  },
+  "parties": [
+    {
+      "party_name": "거제자이 입주자대표회의",
+      "party_role": "원고",
+      "representative": "김은실",
+      "law_firm": "법무법인 일신",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9008
+    },
+    {
+      "party_name": "대한토지신탁 주식회사",
+      "party_role": "피고_발주자",
+      "representative": "박성표",
+      "law_firm": "법무법인(유한) 원",
+      "construction_scope": "분양",
+      "liability_ratio": 0.55,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "지에스건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "허창수, 임병용",
+      "law_firm": "법무법인(유한) 원",
+      "construction_scope": "신축공사 시공",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "서울보증보험 주식회사",
+      "party_role": "피고_보증기관",
+      "representative": "김상택",
+      "law_firm": "법무법인 민주",
+      "construction_scope": "하자보수보증",
+      "liability_ratio": 0.55,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "전유 9.01.",
+      "work_type_major": "가구",
+      "work_type_detail": "거울",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "욕실",
+      "building_no": null,
+      "defect_description": "세대 욕실 거울 부식/변색",
+      "defect_type": "파손",
+      "defect_severity": [
+        "미관상"
+      ],
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "자재불량",
+        "secondary_causes": [
+          "환경요인",
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": null,
+        "cause_note": "상시 습윤 환경을 전제로 제작되어야 하므로 시공상 하자로 인정하되, 유지관리 소홀 가능성을 책임제한에서 참작함."
+      }
+    },
+    {
+      "defect_id": "전유 10.03.",
+      "work_type_major": "창호",
+      "work_type_detail": "도어체크",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "대피공간 방화문",
+      "building_no": null,
+      "defect_description": "대피공간 방화문 도어체크 미시공",
+      "defect_type": "미시공",
+      "defect_severity": [],
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "exclusion_reason": "설계도면 지시가 없으며 관련 법령 및 행정지침 상 대피공간 방화문에 자동닫힘 장치(도어체크) 설치가 필수적이지 않았음.",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "사용승인 당시 대피공간 출입문에 도어체크 의무 설치 지침이 없었으므로 하자가 아님."
+      }
+    },
+    {
+      "defect_id": "공용 11.07~12, 전유 11.01~08",
+      "work_type_major": "방수",
+      "work_type_detail": "액체방수",
+      "location_category": "기타",
+      "location_sub": "기타",
+      "location_detail": "지하주차장 외벽, 지하층 부속실 벽체, 각동 지하PIT 벽체/바닥, 관리동, 세대 욕실 등",
+      "building_no": null,
+      "defect_description": "액체방수 두께 부족시공 및 누락",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "표준시방서상 두께 기준이 삭제되었으나 통상적인 방수성능 확보를 위한 최소 두께 요건을 충족하지 못하였으므로 하자로 인정함(노무비 증가분 포함)."
+      }
+    },
+    {
+      "defect_id": "전유 11.04",
+      "work_type_major": "마감",
+      "work_type_detail": "타일 뒷채움",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "욕실",
+      "building_no": null,
+      "defect_description": "욕실 벽 타일 뒤채움 부족 (건축기술지침 80% 채움 기준 쟁점)",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "기능상",
+        "안전상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "평균 64% 뒤채움으로 들뜸, 탈락 등의 하자를 유발할 우려가 있어 100% 충전 기준 보수비 산정을 인정함."
+      }
+    },
+    {
+      "defect_id": "공용 1.01",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "층간균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "location_detail": "각동 외벽 층이음부",
+      "building_no": null,
+      "defect_description": "외벽 층간균열 (폭 0.3mm 미만 표면처리공법 적용 주장 배척)",
+      "defect_type": "균열",
+      "defect_severity": [
+        "기능상",
+        "안전상",
+        "미관상"
+      ],
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "0.3mm 미만이라도 내구성 저하 방지를 위해 충전식 균열보수공법 적용이 타당함."
+      }
+    },
+    {
+      "defect_id": "공용 8.10. 및 공용 10.09.",
+      "work_type_major": "조경",
+      "work_type_detail": "수목",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "location_detail": "단지 내 조경구역",
+      "building_no": null,
+      "defect_description": "단지내 수목고사 및 조경 미식재",
+      "defect_type": "기타",
+      "defect_severity": [
+        "미관상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "exclusion_reason": "미식재 부분은 전액 인정하나, 고사목 부분(57,491,253원)은 관리소홀 및 환경적 요인 경합을 고려하여 50%로 제한(28,745,627원)하여 인정함.",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실",
+          "환경요인"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.5,
+        "cause_note": "고사 원인의 복합성을 고려하여 고사목 하자보수비는 50%만 인정하되, 미식재는 100% 인정함."
+      }
+    },
+    {
+      "defect_id": "공용 10.01",
+      "work_type_major": "도장",
+      "work_type_detail": "다채무늬도료(무늬코트)",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "location_detail": "각동 계단실 및 E/V홀",
+      "building_no": null,
+      "defect_description": "다채무늬도료 상도코팅 미시공 (롤러칠 vs 뿜칠 공법 쟁점)",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "기능상",
+        "미관상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "exclusion_reason": "상도코팅 누락 하자는 인정하되, 보수 공법을 로울러칠에서 뿜칠 공법으로 변경하여 하자보수비용(65,741,953원)으로 감액 적용함.",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "품질 확보 및 비용 절감 측면에서 뿜칠 공법에 의한 보수비 산정이 타당함."
+      }
+    },
+    {
+      "defect_id": "공용 10.19",
+      "work_type_major": "도장",
+      "work_type_detail": "수성페인트",
+      "location_category": "공용부분",
+      "location_sub": "옥탑",
+      "location_detail": "옥상 및 각동 옥탑 조형물",
+      "building_no": null,
+      "defect_description": "옥상 및 옥탑 수성페인트 마감 일부 미시공",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "미관상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "사용승인도면에 옥상/옥탑 조형물 상부 바닥을 수성페인트로 시공하도록 지시되었음에도 미시공된 점이 인정됨."
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "거제자이 입주자대표회의",
+      "warranty_year": "1년차",
+      "bond_period_start": "2008-12-26",
+      "bond_period_end": "2009-12-25",
+      "bond_amount": 817114656,
+      "work_scope": "사용검사 후 1년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "거제자이 입주자대표회의",
+      "warranty_year": "2년차",
+      "bond_period_start": "2008-12-26",
+      "bond_period_end": "2010-12-25",
+      "bond_amount": 817114656,
+      "work_scope": "사용검사 후 2년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "거제자이 입주자대표회의",
+      "warranty_year": "3년차",
+      "bond_period_start": "2008-12-26",
+      "bond_period_end": "2011-12-25",
+      "bond_amount": 1225671984,
+      "work_scope": "사용검사 후 3년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "거제자이 입주자대표회의",
+      "warranty_year": "5년차",
+      "bond_period_start": "2008-12-26",
+      "bond_period_end": "2013-12-25",
+      "bond_amount": 612835992,
+      "work_scope": "사용검사 후 5년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "거제자이 입주자대표회의",
+      "warranty_year": "10년차",
+      "bond_period_start": "2008-12-26",
+      "bond_period_end": "2018-12-25",
+      "bond_amount": 612835992,
+      "work_scope": "사용검사 후 10년차 하자"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "대한토지신탁 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1558522554,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "대한토지신탁 주식회사",
+      "area_type": "전유부분",
+      "warranty_year": null,
+      "repair_cost_subtotal": 743284502,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "대한토지신탁 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 2301807056,
+      "repair_cost_adjusted": 1265993880,
+      "joint_liability_amount": null,
+      "final_liability_amount": 1265993880
+    },
+    {
+      "responsible_party": "지에스건설 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 2301807056,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "서울보증보험 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 940334899,
+      "repair_cost_adjusted": 577180980,
+      "joint_liability_amount": 524043151,
+      "final_liability_amount": 577180980
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 8,
+    "has_appendix_table": true,
+    "appendix_pages": "33-49",
+    "extraction_confidence": "high",
+    "extraction_notes": "총 채권양도비율 약 90.08%, 대한토지신탁 책임제한 55%, 지에스건설 청구는 제척기간 및 당사자적격 문제로 각하됨. 서울보증보험 연대/단독 채무 구분하여 산정됨. [보정] 보증서 수익자·날짜가 P029(다대푸르지오) 데이터로 혼입되어 거제자이 기준(사용승인일 2008-12-26)으로 보정. 보증기관을 서울보증보험(당사자 일치)으로 수정."
+  }
+}

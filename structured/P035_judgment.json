@@ -1,0 +1,512 @@
+{
+  "project": {
+    "project_id": "P035",
+    "case_no": "2017가합580083",
+    "case_name": "손해배상(기)",
+    "project_name": "내포롯데캐슬아파트",
+    "location": "충남 홍성군 홍북면 신대로 34",
+    "total_units": 1080,
+    "total_buildings": 19,
+    "use_approval_date": "2012-11-21",
+    "lawsuit_date": "2017-09-01",
+    "judgment_date": "2019-07-11",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제47민사부"
+  },
+  "parties": [
+    {
+      "party_name": "내포롯데캐슬아파트입주자대표회의",
+      "party_role": "원고",
+      "representative": "윤태호",
+      "law_firm": "법무법인 로원",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9588
+    },
+    {
+      "party_name": "충청남도개발공사",
+      "party_role": "피고_발주자",
+      "representative": "강익재",
+      "law_firm": "법무법인(유한) 로고스",
+      "construction_scope": "분양",
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "하석주",
+      "law_firm": "법무법인(유한) 로고스",
+      "construction_scope": "공동분양 및 시공",
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "이재광",
+      "law_firm": "법무법인(유한) 로고스",
+      "construction_scope": "하자보수보증",
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "스프링클러 배관 하자",
+      "work_type_major": "설비",
+      "work_type_detail": "스프링클러",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "스프링클러 배관",
+      "building_no": null,
+      "defect_description": "스프링클러 배관 공식 및 누수 발생 (전면 철거 후 재시공 쟁점)",
+      "defect_type": "누수",
+      "defect_severity": [
+        "안전상"
+      ],
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75,
+        "cause_note": "부식 및 누수가 진행되는 공통하자로 인정되며 전면 교체를 인정하되 유지관리상 개연성을 책임제한에서 참작함"
+      }
+    },
+    {
+      "defect_id": "공용 1-1",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "층간균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "location_detail": "층이음부",
+      "building_no": null,
+      "defect_description": "층이음 균열 0.3mm 미만에 대한 표면처리공법 적용 주장",
+      "defect_type": "균열",
+      "defect_severity": [
+        "기능상",
+        "안전상",
+        "미관상"
+      ],
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "미세균열도 방치 시 구조체 내구력 감소 우려가 있어 충전식 공법 적용이 타당함"
+      }
+    },
+    {
+      "defect_id": "공용 6-3, 공용 6-4, 공용 6-8",
+      "work_type_major": "마감",
+      "work_type_detail": "트렌치",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "location_detail": "지하주차장, 지하부속실, 각동 지하 PIT, 커뮤니티동 지하",
+      "building_no": null,
+      "defect_description": "바닥 및 트렌치 구배불량, 물고임",
+      "defect_type": "기타",
+      "defect_severity": [
+        "기능상",
+        "미관상"
+      ],
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "물고임으로 인한 위생상 미관상 문제가 발생하여 치핑 후 방수모르타르 시공이 필요함"
+      }
+    },
+    {
+      "defect_id": "공용 7-10",
+      "work_type_major": "조경",
+      "work_type_detail": "수목",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "location_detail": "조경구역",
+      "building_no": null,
+      "defect_description": "단지 내 조경수목 고사, 수형 불량 등",
+      "defect_type": "고사",
+      "defect_severity": [
+        "미관상"
+      ],
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [
+          "환경요인",
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": null,
+        "cause_note": "모든 수목 보수 완료 주장은 배척하나 고사 원인이 복합적임을 고려하여 책임제한에서 참작함"
+      }
+    },
+    {
+      "defect_id": "공용 8-25, 전유 8-4",
+      "work_type_major": "기타",
+      "work_type_detail": "선보수",
+      "location_category": "기타",
+      "location_sub": "기타",
+      "location_detail": "세대 및 공용부분",
+      "building_no": null,
+      "defect_description": "각종 긴급 선보수에 따른 하자사항",
+      "defect_type": "기타",
+      "defect_severity": [],
+      "warranty_year": "사용승인후",
+      "judgment_result": "REJECTED_USER",
+      "exclusion_reason": "하자 발생 시기 및 보수비용의 적정성 입증 부족, 타 항목과 중복 산정 우려로 배척",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "제척기간 도과 여부 불분명 및 스프링클러 하자 등과 이중 산정 우려가 있음"
+      }
+    },
+    {
+      "defect_id": "공용 9-12",
+      "work_type_major": "마감",
+      "work_type_detail": "수장 마감",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "location_detail": "EV기계실",
+      "building_no": null,
+      "defect_description": "EV기계실 벽체 바닥 및 걸레받이 마감 일부 미시공",
+      "defect_type": "미시공",
+      "defect_severity": [],
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "exclusion_reason": "벽체에 도면상 지시되지 않은 수성페인트를 추가 시공한 비용이 미시공분을 초과하므로 하자가 아님",
+      "cause_profile": {
+        "primary_cause": "설계변경",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "상향 시공 부분이 하향 시공분을 초과하여 전체적으로 하향 시공으로 볼 수 없음"
+      }
+    },
+    {
+      "defect_id": "공용 9-25",
+      "work_type_major": "조경",
+      "work_type_detail": "식재",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "location_detail": "조경구역",
+      "building_no": null,
+      "defect_description": "단지 내 조경수 미식재",
+      "defect_type": "미시공",
+      "defect_severity": [],
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "exclusion_reason": "피고가 추가·대체 식재한 비용이 미식재 하자보수비를 초과하여 하자에서 제외함",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "전체 조경 수준을 위한 추가·대체 식재를 보수로 인정하여 초과 비용을 공제함"
+      }
+    },
+    {
+      "defect_id": "공용 10-8, 전유 10-4",
+      "work_type_major": "방수",
+      "work_type_detail": "액체방수 두께",
+      "location_category": "기타",
+      "location_sub": "기타",
+      "location_detail": "각동 지하PIT 외벽, 세대 욕실 벽체 및 바닥",
+      "building_no": null,
+      "defect_description": "액체방수 두께 부족",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "최소 바름 두께 미달은 하자로 인정되며 노무비 증가분도 포함됨"
+      }
+    },
+    {
+      "defect_id": "공용 10-15, 공용 10-16",
+      "work_type_major": "토목",
+      "work_type_detail": "보강토 옹벽",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "location_detail": "단지 내 옹벽",
+      "building_no": null,
+      "defect_description": "보강토 및 자연석 옹벽 높이 및 연장 상이시공",
+      "defect_type": "변경시공",
+      "defect_severity": [],
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "exclusion_reason": "흙에 묻히는 근입부를 감안할 때 높이/면적이 축소되지 않았고 설계 변경 명시가 있음",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "기능/안전상 문제없고 근입부 포함 시 축소시공이 아님"
+      }
+    },
+    {
+      "defect_id": "전유 6-4, 전유 6-6, 전유 7-2, 전유 7-3",
+      "work_type_major": "가구",
+      "work_type_detail": "가구 및 창호/목문",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "세대",
+      "building_no": null,
+      "defect_description": "세대 내 수납장/싱크장 개폐 불량, 목문/가구 시트지 탈락 등",
+      "defect_type": "기타",
+      "defect_severity": [
+        "기능상",
+        "미관상"
+      ],
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "하자담보책임기간 내 발생으로 인정되어 시공상 하자로 판단함"
+      }
+    },
+    {
+      "defect_id": "전유 10-1",
+      "work_type_major": "방수",
+      "work_type_detail": "바닥 방수",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "욕실 및 발코니",
+      "building_no": null,
+      "defect_description": "욕실 및 발코니 바닥 구배불량",
+      "defect_type": "기타",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "타일 구배불량 보수 시 방수층 훼손을 고려하여 액체방수 재시공비를 포함하는 것이 타당함"
+      }
+    },
+    {
+      "defect_id": "전유 10-2",
+      "work_type_major": "마감",
+      "work_type_detail": "벽타일 뒤채움",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "욕실",
+      "building_no": null,
+      "defect_description": "세대 욕실 벽체 타일 뒷채움 및 붙임 모르타르 부족",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "안전상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "건축기술지침의 80%는 최소 기준이며 100% 충전을 기준으로 보수비를 산정함"
+      }
+    },
+    {
+      "defect_id": "전유 전기 및 설비 2-1, 2-2, 2-9",
+      "work_type_major": "전기",
+      "work_type_detail": "빌트인 기기",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "세대",
+      "building_no": null,
+      "defect_description": "홈오토, 초인종, 도어락, 주방가전 등 작동불량",
+      "defect_type": "기타",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인후",
+      "judgment_result": "REJECTED_USER",
+      "exclusion_reason": "빌트인 기기 하자가 다수 세대에서 공통적으로 발생했다고 보기 어렵고 사용자 과실 개연성이 높음",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [
+          "사용자과실",
+          "자연노화"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "세대수 대비 하자 발생 비율이 낮아 시공상 하자로 단정하기 어려움"
+      }
+    },
+    {
+      "defect_id": "전유 전기 및 설비 2-4",
+      "work_type_major": "설비",
+      "work_type_detail": "위생기구",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "욕실",
+      "building_no": null,
+      "defect_description": "욕실 세면기, 양변기, 욕조 균열 및 파손 등 (양변기 408개소 등 다수 발생)",
+      "defect_type": "파손",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "자재불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "다수 세대에서 공통적인 기능 불량이 발생하여 시공/자재상 하자로 인정함"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "홍성군수(이후 원고로 변경)",
+      "warranty_year": "1년차",
+      "bond_period_start": "2012-12-10",
+      "bond_period_end": "2013-12-09",
+      "bond_amount": 377854554,
+      "work_scope": "사용검사 후 1년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "홍성군수(이후 원고로 변경)",
+      "warranty_year": "2년차",
+      "bond_period_start": "2012-12-10",
+      "bond_period_end": "2014-12-09",
+      "bond_amount": 944636385,
+      "work_scope": "사용검사 후 2년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "홍성군수(이후 원고로 변경)",
+      "warranty_year": "3년차",
+      "bond_period_start": "2012-12-10",
+      "bond_period_end": "2015-12-09",
+      "bond_amount": 755709108,
+      "work_scope": "사용검사 후 3년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "홍성군수(이후 원고로 변경)",
+      "warranty_year": "4년차",
+      "bond_period_start": "2012-12-10",
+      "bond_period_end": "2016-12-09",
+      "bond_amount": 566781831,
+      "work_scope": "사용검사 후 4년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "홍성군수(이후 원고로 변경)",
+      "warranty_year": "5년차",
+      "bond_period_start": "2012-12-10",
+      "bond_period_end": "2017-12-09",
+      "bond_amount": 566781831,
+      "work_scope": "사용검사 후 5년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "홍성군수(이후 원고로 변경)",
+      "warranty_year": "10년차",
+      "bond_period_start": "2012-12-10",
+      "bond_period_end": "2022-12-09",
+      "bond_amount": 566781831,
+      "work_scope": "사용검사 후 10년차 하자"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "충청남도개발공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1315031206,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "충청남도개발공사",
+      "area_type": "전유부분",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1052878440,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "충청남도개발공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 2367909646,
+      "repair_cost_adjusted": 1706786596,
+      "joint_liability_amount": null,
+      "final_liability_amount": 1706786596
+    },
+    {
+      "responsible_party": "롯데건설 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 2367909646,
+      "repair_cost_adjusted": 1706786596,
+      "joint_liability_amount": null,
+      "final_liability_amount": 1706786596
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1559189814,
+      "repair_cost_adjusted": 1169392360,
+      "joint_liability_amount": 1081293287,
+      "final_liability_amount": 1169392360
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 14,
+    "has_appendix_table": true,
+    "appendix_pages": "33-54",
+    "extraction_confidence": "high",
+    "extraction_notes": "스프링클러 배관 전면 재시공 하자(59억원 규모) 별도 인정. 책임제한 75%. lawsuit_date 2017-09-00→09-01 보정. metadata 13→14 보정."
+  }
+}

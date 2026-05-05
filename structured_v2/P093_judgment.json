@@ -1,0 +1,216 @@
+{
+  "project": {
+    "project_id": "P093",
+    "case_no": "2021가합562495",
+    "case_name": "하자보수보증금 등 청구의 소",
+    "project_name": "롯데캐슬더퍼스트 2차아파트",
+    "location": "원주시 지정면 가곡로 70",
+    "total_units": 1116,
+    "total_buildings": 10,
+    "use_approval_date": "2018-08-27",
+    "lawsuit_date": "2021-09-15",
+    "judgment_date": "2025-08-12",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제18민사부"
+  },
+  "parties": [
+    {
+      "party_name": "롯데캐슬더퍼스트2차아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "이재성(회장)",
+      "law_firm": "법무법인 산하(담당변호사 윤정원,정연채,홍경원)",
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9824,
+      "firm_name": "산하"
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공겸분양",
+      "representative": "박현철(대표이사)",
+      "law_firm": "법무법인 민주(담당변호사 김형근)",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_분양자+시공사(겸업)",
+      "contractor_group": "롯데건설",
+      "developer_type": "민간시행사",
+      "firm_name": "민주"
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증사",
+      "representative": "권형택(사장)",
+      "law_firm": "법무법인 민주",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증",
+      "guarantor_group": "주택도시보증공사",
+      "firm_name": "민주"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "분양자겸시공사_단독책임",
+      "work_type_major": "법리",
+      "work_type_detail": "롯데건설=시행자겸시공자. 분양자 지위로 직접 책임",
+      "location_category": null,
+      "location_sub": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "책임구조",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "채권양도_다툼_해결",
+      "work_type_major": "법리",
+      "work_type_detail": "23세대 다툼→21세대(소유자변경/작성일 공란)+2세대(지분불일치). 구분소유자 양도후 제3자 양도시 채권제외(2009다9539)→전세대 인정",
+      "location_category": null,
+      "location_sub": "법리/비용",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "채권양도",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "보조참가인_5인",
+      "work_type_major": "법리",
+      "work_type_detail": "대한전선/박준석+드림월드/코콤/현대엘리베이터=보조참가인",
+      "location_category": null,
+      "location_sub": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "기타",
+      "judgment_result_raw": "참가",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "보조참가",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "4차양도_제척기간_도과",
+      "work_type_major": "법리",
+      "work_type_detail": "4차양도(182세대, 2023.4.7도달)→사용검사2018.8.27부터 2,3년차 제척기간 도과. 공용36M+전유106M=142M 소멸. 원고의 포괄적 하자보수 요청(2020.5.29)→공용부분만→세대별 권리행사 아님",
+      "location_category": null,
+      "location_sub": "법리/비용",
+      "warranty_year": "3년차",
+      "judgment_result": "PARTIAL",
+      "judgment_result_raw": "PARTIAL(도과)",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "2~3년차",
+      "location_category_raw": "법리",
+      "location_sub_raw": "제척기간",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "고소부위_위험할증_보통인부",
+      "work_type_major": "건축",
+      "work_type_detail": "[공용1] 보통인부도 고소할증 적용. 옥상에서 작업줄에 매달려 재료운반/공급→위험노출. 표준품셈=비계사용시 높이별 할증 규정",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "warranty_year": "10년차",
+      "judgment_result": "ACCEPTED",
+      "work_type_major_raw": "건축/균열",
+      "location_sub_raw": "외벽균열",
+      "item_type": "비용",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "철근콘크리트공사",
+      "work_type_standard_code": "1-03",
+      "location_space": "외벽"
+    },
+    {
+      "defect_id": "입주자대표회의_소제기_적법성",
+      "work_type_major": "법리",
+      "work_type_detail": "비법인사단→준총유→사원총회결의 필요. 2021.8.25 회의록=정원10명중7명출석, 전원찬성→적법",
+      "location_category": null,
+      "location_sub": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "REJECTED",
+      "judgment_result_raw": "REJECTED(항변기각)",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "본안전항변",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 764615132,
+      "judgment_amount": null,
+      "status": "85%적용",
+      "bond_type_raw": "하자보수보증(2년)",
+      "bond_year": 2
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 2038973684,
+      "judgment_amount": null,
+      "status": "85%적용",
+      "bond_type_raw": "하자보수보증(3년)",
+      "bond_year": 3
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1274358552,
+      "judgment_amount": null,
+      "status": "85%적용",
+      "bond_type_raw": "하자보수보증(5년)",
+      "bond_year": 5
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1019486841,
+      "judgment_amount": null,
+      "status": "85%적용",
+      "bond_type_raw": "하자보수보증(10년)",
+      "bond_year": 10
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "롯데건설(분양자+시공사, 겸업)",
+      "area_type": "채권양도1094세대(98.24%)",
+      "final_liability_amount": 3318521396,
+      "notes": "공용2,086M+전유1,817M=3,904M×85%=3,318M. 4차양도 2,3년차 제척기간 도과 142M 공제. 청구금액3,823M→인용3,318M(86.8%). 민법 연5%→판결선고일(2025.8.12) 후 연12%"
+    },
+    {
+      "responsible_party": "주택도시보증공사(보증, 공동+단독)",
+      "area_type": "사용검사 후 하자(2~10년)",
+      "final_liability_amount": 1809286308,
+      "notes": "공동1,785M+단독23.9M=1,809M. 85%적용. 상법 연6%→판결선고일 후 연12%"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 6,
+    "has_appendix_table": true,
+    "appendix_pages": "별지1~2(11페이지)",
+    "extraction_confidence": "high",
+    "extraction_notes": "57페이지(본문46+별지11) 추출. 서울중앙지방법원 제18민사부. 롯데건설(분양자+시공사 겸업)+주택도시보증공사. 보조참가인5인. 주요 판시: (1)85%책임제한(4년경과), (2)채권양도 23세대 다툼 해결(구분소유자 양도후 제3자양도→채권제외), (3)4차양도 2,3년차 제척기간 도과(공용하자보수요청=세대별 권리행사 아님), (4)보통인부 고소할증 적용, (5)입주자대표회의 소제기 적법(총정원과반수 찬성)"
+  }
+}

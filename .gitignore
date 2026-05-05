@@ -1,0 +1,20 @@
+# ──── Sensitive Files ────
+.env
+.env.*
+*.env
+
+# Agent configs with secrets
+.agent/.rule.md
+
+# Binary data (large files)
+*.db
+embeddings/
+graph/
+__pycache__/
+*.pyc
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp

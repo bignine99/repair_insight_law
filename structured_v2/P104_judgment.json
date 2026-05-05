@@ -1,0 +1,101 @@
+{
+  "project": {
+    "project_id": "P104",
+    "case_no": "2022가합568667",
+    "case_name": "손해배상(기)",
+    "project_name": "휘경SK뷰아파트",
+    "location": "서울 동대문구 휘경로 60(휘경동)",
+    "total_units": 900,
+    "total_buildings": 8,
+    "use_approval_date": "2019-06-18",
+    "lawsuit_date": "2022-05-31",
+    "judgment_date": "2025-05-21",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제24민사부"
+  },
+  "parties": [
+    {
+      "party_name": "휘경SK뷰아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "유준호(회장)",
+      "law_firm": "법무법인 해강(담당변호사 남대건)",
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.920703,
+      "firm_name": "해강"
+    },
+    {
+      "party_name": "에스케이에코플랜트 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "김형근(대표이사)",
+      "law_firm": "법무법인 민주(담당변호사 허반석)",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null,
+      "notes": "분양자=휘경2재정비촉진구역 주택재개발정비사업조합(해산추정)→§9③ 시공사 직접책임",
+      "party_role_raw": "피고_시공사(§9③)",
+      "firm_name": "민주"
+    },
+    {
+      "party_name": "건설공제조합",
+      "party_role": "피고_보증사",
+      "representative": "박영빈(이사장)",
+      "law_firm": "법무법인 민주(담당변호사 허반석)",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증",
+      "guarantor_group": "건설공제조합",
+      "firm_name": "민주"
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "건설공제조합",
+      "bond_amount": 753161109,
+      "status": "85%적용",
+      "bond_type_raw": "하자보수보증(2년)",
+      "bond_year": 2
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "건설공제조합",
+      "bond_amount": 2008429618,
+      "status": "85%적용",
+      "bond_type_raw": "하자보수보증(3년)",
+      "bond_year": 3
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "건설공제조합",
+      "bond_amount": 1255268511,
+      "status": "85%적용",
+      "bond_type_raw": "하자보수보증(5년)",
+      "bond_year": 5
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "건설공제조합",
+      "bond_amount": 1004214809,
+      "status": "85%적용",
+      "bond_type_raw": "하자보수보증(10년)",
+      "bond_year": 10
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "SK에코플랜트(시공사, 조합해산→§9③)",
+      "area_type": "채권양도833.5세대(92.0703%)",
+      "final_liability_amount": 1727643510,
+      "notes": "1차1,717M+2차10M. 민법 연5%→판결선고일(2025.5.21) 후 연12%"
+    },
+    {
+      "responsible_party": "건설공제조합(보증, 공동+단독)",
+      "area_type": "사용검사 후 하자(2~10년)",
+      "final_liability_amount": 893121600,
+      "notes": "공동804M+단독88M. 85%적용. 상법 연6%→판결선고일 후 연12%"
+    }
+  ],
+  "metadata": {
+    "extraction_confidence": "medium",
+    "extraction_notes": "53페이지(본문24p+별지30p). 본문 텍스트 5페이지만 추출(별지=하자목록). 보조참가인: 대림통상+현대엘리베이터(하도급). 85% 책임제한(주문금액 역산). 사용검사2019.6.18→감정까지 약5년."
+  }
+}

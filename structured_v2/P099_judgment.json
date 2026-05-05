@@ -1,0 +1,246 @@
+{
+  "project": {
+    "project_id": "P099",
+    "case_no": "2022가합515106",
+    "case_name": "하자보수금 등 청구",
+    "project_name": "새뜸마을4단지 아파트",
+    "location": "세종특별자치시 새롬북로 13(새롬동)",
+    "total_units": 1267,
+    "total_buildings": 19,
+    "use_approval_date": "2017-04-10",
+    "lawsuit_date": "2022-03-21",
+    "judgment_date": "2024-09-26",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제47민사부"
+  },
+  "parties": [
+    {
+      "party_name": "새뜸마을4단지 입주자대표회의",
+      "party_role": "원고",
+      "representative": "손정민(회장)",
+      "law_firm": "법무법인 태성(담당변호사 남덕호)",
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9608,
+      "firm_name": "태성"
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "박현철(대표이사)",
+      "law_firm": "법무법인 민주(담당변호사 김형근)",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_공동분양자/시공사",
+      "contractor_group": "롯데건설",
+      "firm_name": "민주"
+    },
+    {
+      "party_name": "신동아건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "김용선,우수영(대표이사)",
+      "law_firm": "법무법인 화인(담당변호사 정유리,민혁준)",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_공동분양자/시공사",
+      "firm_name": "화인"
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증사",
+      "representative": "권형택(사장)",
+      "law_firm": "법무법인 민주/화인",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증",
+      "guarantor_group": "주택도시보증공사",
+      "firm_name": "민주/화인"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공동분양자_시공사_겸업",
+      "work_type_major": "법리",
+      "work_type_detail": "롯데건설+신동아건설=공동분양자 겸 시공사→별도 §9③ 판단 불요→직접 공동 손해배상책임",
+      "location_category": null,
+      "location_sub": "부대시설",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "분양자/시공사 겸업",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "방화문_내화성능_부적합",
+      "work_type_major": "건축",
+      "work_type_detail": "롯데: 현관2세트중1세트 불합격+계단실1세트중1세트. 신동아: 현관2세트중1세트+계단실1세트중1세트. 양면(미는면+당기는면) 세트기준. 사용6년3월→내화성능 급격감소 불가→최초 불량. 대량발주 단가→세대별 산정 원칙→감액불가(책임제한에서 고려)",
+      "location_category": "공용+전유",
+      "location_sub": "세대내부",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "work_type_major_raw": "건축/방화",
+      "warranty_year_raw": "변경시공",
+      "location_category_raw": "공용/전유",
+      "location_sub_raw": "방화문",
+      "item_type": "법리",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "세대내부"
+    },
+    {
+      "defect_id": "액체방수_노무량_30%감액",
+      "work_type_major": "방수",
+      "work_type_detail": "[공용210~295,전유68~70] 감정인=노무량 m²당 70%감액→원고=부족두께비례 증액 주장→BUT 바탕정리 등 두께무관 공정 존재→두께비례 부정. 감정인 30% 적정→유지",
+      "location_category": "공용+전유",
+      "location_sub": "세대내부",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "warranty_year_raw": "변경시공",
+      "location_category_raw": "공용/전유",
+      "location_sub_raw": "방수",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "방수코킹공사",
+      "work_type_standard_code": "1-08",
+      "location_space": null
+    },
+    {
+      "defect_id": "어린이놀이터_고무칩_준공내역서",
+      "work_type_major": "조경",
+      "work_type_detail": "[공용237] 준공도면 누락→준공내역서=T75→보충기준 인정→신동아건설 하자 인정",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "judgment_result_raw": "ACCEPTED(신동아만)",
+      "warranty_year_raw": "변경시공",
+      "location_sub_raw": "놀이시설",
+      "item_type": "하자",
+      "work_class": "조경공사",
+      "work_class_code": "3",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "3-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "걸레받이_수지미장_준공도면_우선",
+      "work_type_major": "건축",
+      "work_type_detail": "[공용289] 준공도면=조적면 미장/골조면 견출→준공내역서=수지미장. 도면과 상충→도면 우선→하자 제외",
+      "location_category": "공용부분",
+      "location_sub": "마감상세",
+      "warranty_year": "해당없음",
+      "judgment_result": "REJECTED",
+      "work_type_major_raw": "건축/미장",
+      "warranty_year_raw": "변경시공",
+      "location_sub_raw": "미장",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "미장공사",
+      "work_type_standard_code": "1-07",
+      "location_space": null
+    },
+    {
+      "defect_id": "2_3년차_제척기간_도과",
+      "work_type_major": "법리",
+      "work_type_detail": "사용검사2017.4.10. 1차양도730세대(2022.3.21)+2차485.5세대(2022.4.6)+3차2세대(2022.5.26)+4차0.5세대(2024.5.28). 전체 2,3년차 제척기간 도과. 공용172M+전유368M=540M 소멸",
+      "location_category": null,
+      "location_sub": "법리/비용",
+      "warranty_year": "3년차",
+      "judgment_result": "PARTIAL",
+      "judgment_result_raw": "PARTIAL(도과)",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "2~3년차",
+      "location_category_raw": "법리",
+      "location_sub_raw": "제척기간",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "보조참가인_5인",
+      "work_type_major": "법리",
+      "work_type_detail": "롯데참가: 박준석(조경)/티케이엘리베이터(승강기)/대한전선(동파방지열선). 신동아참가: 우드피아(도배)/네스에프엔씨(온돌마루)",
+      "location_category": null,
+      "location_sub": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "기타",
+      "judgment_result_raw": "참가",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "보조참가",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1427464776,
+      "judgment_amount": null,
+      "status": "70%적용",
+      "bond_type_raw": "하자보수보증(2년)",
+      "bond_year": 2
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 3806572732,
+      "judgment_amount": null,
+      "status": "70%적용",
+      "bond_type_raw": "하자보수보증(3년)",
+      "bond_year": 3
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 2379107956,
+      "judgment_amount": null,
+      "status": "70%적용",
+      "bond_type_raw": "하자보수보증(5년)",
+      "bond_year": 5
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1903286366,
+      "judgment_amount": null,
+      "status": "70%적용",
+      "bond_type_raw": "하자보수보증(10년)",
+      "bond_year": 10
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "롯데건설+신동아건설(공동분양자/시공사, 공동)",
+      "area_type": "채권양도1218세대(96.08%)",
+      "final_liability_amount": 3374769885,
+      "notes": "공용2,991M+전유1,829M=4,821M×70%=3,374M. 공동분양+시공 겸업→직접 공동책임. 청구6,636M→인용3,374M(50.8%). 민법 연5%→판결선고일(2024.9.26) 후 연12%"
+    },
+    {
+      "responsible_party": "주택도시보증공사(보증, 공동+단독)",
+      "area_type": "사용검사 후 하자(2~10년)",
+      "final_liability_amount": 1430367041,
+      "notes": "공동1,001M+단독428M=1,430M. 70%적용. 상법 연6%→판결선고일 후 연12%"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 7,
+    "has_appendix_table": true,
+    "appendix_pages": "별지1~3(78페이지)",
+    "extraction_confidence": "medium",
+    "extraction_notes": "138페이지(본문60+별지78, OCR 텍스트 일부 깨짐). 서울중앙지방법원 제47민사부. 롯데건설+신동아건설(공동분양/시공)+주택도시보증공사+보조참가인5인. 주요 판시: (1)70%책임제한(약5년8월 경과), (2)공동분양자/시공사 겸업→직접책임, (3)방화문 내화성능 부적합→양면 세트기준, (4)액체방수 노무량30% 감액 유지, (5)어린이놀이터 고무칩 T75(준공내역서), (6)2,3년차 전체 제척기간 도과"
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "project": {
+    "project_id": "P020",
+    "case_no": "2016가합563722",
+    "case_name": "손해배상(기)",
+    "project_name": "송도롯데캐슬아파트(2차감정)",
+    "location": "인천 연수구 송도과학로27번길 70(송도동)",
+    "total_units": 643,
+    "total_buildings": 6,
+    "use_approval_date": "2012-10-25",
+    "lawsuit_date": "2016-10-24",
+    "judgment_date": "2022-04-29",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제34민사부"
+  },
+  "parties": [
+    {
+      "party_name": "송도롯데캐슬아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "김영진",
+      "law_firm": "법무법인 황해",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9501
+    },
+    {
+      "party_name": "송도국제화복합단지개발 주식회사",
+      "party_role": "피고_발주자",
+      "representative": "장현근",
+      "law_firm": "손동각",
+      "construction_scope": null,
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "하석주",
+      "law_firm": "법무법인 민주",
+      "construction_scope": null,
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "김선덕",
+      "law_firm": "법무법인 민주",
+      "construction_scope": null,
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용1.013,1.014",
+      "work_type_major": "마감",
+      "work_type_detail": "화강석 마감",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "defect_type": "기타",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "자재불량",
+        "secondary_causes": [
+          "환경요인",
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "흡수율 불량 재료적 현상, 시공하자 인정"
+      }
+    },
+    {
+      "defect_id": "공용1.018",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "지하주차장 바닥",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "균열",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "환경요인",
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8,
+        "cause_note": "시공하자 인정, 차량통행/유지관리 부족 참작"
+      }
+    },
+    {
+      "defect_id": "공용1.020",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "지하주차장 천장",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "균열",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "0.3mm 미만도 철근부식/내구력 감소 위험, 하자 인정"
+      }
+    },
+    {
+      "defect_id": "공용1.026,1.073",
+      "work_type_major": "조경",
+      "work_type_detail": "조경수 식재",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "고사",
+      "warranty_year": "사용승인후",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "환경요인",
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.5,
+        "cause_note": "고사원인 불분명, 환경요인 복합작용, 보수비 50% 제한"
+      }
+    },
+    {
+      "defect_id": "공용1.035",
+      "work_type_major": "마감",
+      "work_type_detail": "벽타일 코너비드",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "설계도면/시방서에 코너비드 지시 없음"
+      }
+    },
+    {
+      "defect_id": "공용1.038",
+      "work_type_major": "마감",
+      "work_type_detail": "옥상 출입구 단 높이",
+      "location_category": "공용부분",
+      "location_sub": "옥탑",
+      "defect_type": "변경시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "출입문 턱은 계단 아님, 법규위반 아님"
+      }
+    },
+    {
+      "defect_id": "전유1.02",
+      "work_type_major": "마감",
+      "work_type_detail": "온돌마루",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "에폭시 주입 재하자 우려, 원 감정 보수비 인정"
+      }
+    },
+    {
+      "defect_id": "전유1.25,공용1.076",
+      "work_type_major": "마감",
+      "work_type_detail": "타일 시공",
+      "location_category": "기타",
+      "location_sub": "기타",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "뒤채움 재료량 증가→노무비 포함 시공비 차액 타당"
+      }
+    },
+    {
+      "defect_id": "전유1.27",
+      "work_type_major": "가구",
+      "work_type_detail": "욕실 거울",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "기타",
+      "warranty_year": "사용승인후",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "자재불량",
+        "secondary_causes": [
+          "사용자과실",
+          "환경요인"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "테두리 변색 국한, 몰딩 보수비용 인정"
+      }
+    },
+    {
+      "defect_id": "추가전용1.32",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실 벽타일",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "다수세대 발생, 유지관리 소홀 증거 없음"
+      }
+    },
+    {
+      "defect_id": "추가전용1.34",
+      "work_type_major": "마감",
+      "work_type_detail": "바닥 및 벽체 마감",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "도면 표기 무관, 시멘트 노출 분진 발생, 에폭시 도장 인정"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설",
+      "warranty_year": "1년차",
+      "bond_period_start": "2012-10-30",
+      "bond_period_end": "2013-10-30",
+      "bond_amount": 573101978,
+      "work_scope": null
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설",
+      "warranty_year": "2년차",
+      "bond_period_start": "2012-10-30",
+      "bond_period_end": "2014-10-30",
+      "bond_amount": 1432754946,
+      "work_scope": null
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설",
+      "warranty_year": "3년차",
+      "bond_period_start": "2012-10-30",
+      "bond_period_end": "2015-10-30",
+      "bond_amount": 1146203959,
+      "work_scope": null
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설",
+      "warranty_year": "4년차",
+      "bond_period_start": "2012-10-30",
+      "bond_period_end": "2016-10-30",
+      "bond_amount": 859652967,
+      "work_scope": null
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설",
+      "warranty_year": "5년차",
+      "bond_period_start": "2012-10-30",
+      "bond_period_end": "2017-10-30",
+      "bond_amount": 859652967,
+      "work_scope": null
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설",
+      "warranty_year": "10년차",
+      "bond_period_start": "2012-10-30",
+      "bond_period_end": "2022-10-30",
+      "bond_amount": 859652967,
+      "work_scope": null
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "송도국제화복합단지개발 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 980805520,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "송도국제화복합단지개발 주식회사",
+      "area_type": "전유부분",
+      "warranty_year": null,
+      "repair_cost_subtotal": 150439095,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "송도국제화복합단지개발 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1134819615,
+      "repair_cost_adjusted": 907855692,
+      "joint_liability_amount": null,
+      "final_liability_amount": 907855692
+    },
+    {
+      "responsible_party": "롯데건설 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1134819615,
+      "repair_cost_adjusted": 907855692,
+      "joint_liability_amount": 833939733,
+      "final_liability_amount": 833939733
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 507795065,
+      "repair_cost_adjusted": 507795065,
+      "joint_liability_amount": 484881599,
+      "final_liability_amount": 507795065
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 11,
+    "has_appendix_table": true,
+    "appendix_pages": "36-67",
+    "extraction_confidence": "high",
+    "extraction_notes": "송도롯데캐슬 2차 감정분(P019와 동일 판결문). 조경수 하자에 50% 특별 책임제한 적용. 부가세 공제 반영."
+  }
+}

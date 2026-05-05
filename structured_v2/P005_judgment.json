@@ -1,0 +1,422 @@
+{
+  "project": {
+    "project_id": "P005",
+    "case_no": "2014가합5686",
+    "case_name": "손해배상(기)",
+    "project_name": "평리롯데캐슬아파트",
+    "location": "대구 서구 국채보상로 316(평리동)",
+    "total_units": 1281,
+    "total_buildings": 17,
+    "use_approval_date": "2009-12-24",
+    "lawsuit_date": "2014-12-22",
+    "judgment_date": "2018-11-01",
+    "court_name": "대구지방법원",
+    "court_division": "제1민사부",
+    "court_name_raw": "대구지방법원 서부지원"
+  },
+  "parties": [
+    {
+      "party_name": "평리롯데캐슬아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "이민철",
+      "law_firm": "법무법인 법여울",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.887095,
+      "firm_name": "법여울"
+    },
+    {
+      "party_name": "평리2동 주택재건축 정비사업조합",
+      "party_role": "피고_분양자",
+      "representative": null,
+      "law_firm": null,
+      "construction_scope": "사업시행",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "시행사(비소송당사자)",
+      "developer_type": "재개발조합"
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "하석주",
+      "law_firm": "법무법인 효현",
+      "construction_scope": "시공 전체",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null,
+      "contractor_group": "롯데건설",
+      "firm_name": "효현"
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증사",
+      "representative": "김선덕",
+      "law_firm": "법무법인 효현",
+      "construction_scope": "롯데건설 하자보수 보증",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증기관",
+      "guarantor_group": "주택도시보증공사",
+      "firm_name": "효현"
+    },
+    {
+      "party_name": "대구광역시 서구",
+      "party_role": "피고_분양자",
+      "representative": "류한국",
+      "law_firm": "법무법인 광무",
+      "construction_scope": "사업시행인가/사용승인",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_지자체",
+      "developer_type": "민간시행사",
+      "firm_name": "광무"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용2-17",
+      "work_type_major": "마감",
+      "work_type_detail": "각 동 PS실 벽체 단열재 이음부 테이프 미부착, 조적벽체 미장 미시공",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "설계도서에 지시 없음, 기능/미관/안전 하자 없음",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "공용2-22",
+      "work_type_major": "마감",
+      "work_type_detail": "지하주차장 천장 흡음단열 뿜칠 두께 부족(10mm 기준 5mm 부족)",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량(두께 부족)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "지하주차장",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "지하층",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "공용2-35",
+      "work_type_major": "전기",
+      "work_type_detail": "센서등 도면과 상이시공(조도조절/타임조절 기능 없는 센서등 시공)",
+      "location_category": "공용부분",
+      "defect_type": "변경시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "변경시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "전기공사",
+      "work_class_code": "4",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "4-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "공용2-41",
+      "work_type_major": "토목",
+      "work_type_detail": "인터로킹 재질 상이시공(점토블록→쇼트블록)",
+      "location_category": "공용부분",
+      "defect_type": "변경시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "적법한 설계변경 증거 부족",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "토목공사",
+      "work_class_code": "2",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "2-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "공용2-54",
+      "work_type_major": "토목",
+      "work_type_detail": "단지 외부 토목옹벽 다수 균열",
+      "location_category": "공용부분",
+      "defect_type": "균열",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량(감정인 보수비 재산정 반영)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "2년차",
+      "location_sub": "단지조경",
+      "location_sub_raw": "단지내",
+      "item_type": "하자",
+      "work_class": "토목공사",
+      "work_class_code": "2",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "2-01",
+      "location_space": "외부단지"
+    },
+    {
+      "defect_id": "공용2-1/2-1-1",
+      "work_type_major": "마감",
+      "work_type_detail": "각 동 벽체 균열, 박리, 백화현상 및 누수(부분도장 기준)",
+      "location_category": "공용부분",
+      "defect_type": "균열",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "2년차",
+      "location_sub": "기타",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "공용2-33",
+      "work_type_major": "토목",
+      "work_type_detail": "어린이 놀이터 바닥 두께 불량 시공",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "2년차",
+      "location_sub": "기타",
+      "item_type": "하자",
+      "work_class": "토목공사",
+      "work_class_code": "2",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "2-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "공용2-34",
+      "work_type_major": "건축",
+      "work_type_detail": "어린이집 법규위반 시공(영유아보육법 시행규칙 위반)",
+      "location_category": "공용부분",
+      "defect_type": "기타",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "사업시행계획대로 시공됨, 구조적/기능적 결함 없음",
+        "secondary_causes": [
+          "준공인가시 법규 변경으로 인한 문제"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "defect_type_raw": "법규위반",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "공용 균열(0.3mm 기준)",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "PIT층/주차장 바닥 균열 보수공법 쟁점(주입식 vs 충전식)",
+      "location_category": "공용부분",
+      "defect_type": "균열",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "감정인 주입식 보수공법 채택 인정",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "1년차",
+      "location_sub": "지하주차장",
+      "location_sub_raw": "지하층",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "철근콘크리트공사",
+      "work_type_standard_code": "1-03",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "1~3년차 하자 전체",
+      "work_type_major": "기타",
+      "work_type_detail": "하자담보책임기간 1~3년차 하자 제척기간 도과",
+      "location_category": null,
+      "defect_type": "법리/비용",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "제척기간 도과(사용검사일 2009.12.24, 소제기 2014.12.22 = 약 4년11개월)",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "judgment_result_raw": "REJECTED_EXPIRED",
+      "warranty_year_raw": "사용승인전",
+      "location_category_raw": "전체",
+      "defect_type_raw": "제척기간",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "어린이집 임대료 청구",
+      "work_type_major": "기타",
+      "work_type_detail": "어린이집 사용불가로 인한 임대료 손해(40년분, 피고 서구 및 롯데건설 대상)",
+      "location_category": "공용부분",
+      "defect_type": "기타",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "피고 서구: 사업시행인가 당시 법규 적합, 위법 아님. 피고 롯데건설: 설계대로 시공, 하자 아님",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "defect_type_raw": "임대료",
+      "item_type": "하자",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "1년차",
+      "bond_period_start": "2009-12-24",
+      "bond_period_end": "2014-12-23",
+      "bond_amount": 1179234450,
+      "work_scope": "1년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "2년차",
+      "bond_period_start": "2009-12-24",
+      "bond_period_end": "2014-12-23",
+      "bond_amount": 1179234450,
+      "work_scope": "2년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "3년차",
+      "bond_period_start": "2009-12-24",
+      "bond_period_end": "2014-12-23",
+      "bond_amount": 1768851676,
+      "work_scope": "3년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "5년차",
+      "bond_period_start": "2009-12-24",
+      "bond_period_end": "2014-12-23",
+      "bond_amount": 884425837,
+      "work_scope": "5년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "10년차",
+      "bond_period_start": "2009-12-24",
+      "bond_period_end": "2014-12-23",
+      "bond_amount": 884425837,
+      "work_scope": "10년차 하자"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "롯데건설 주식회사",
+      "area_type": "공용부분+전유부분(채권자대위)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1282719683,
+      "repair_cost_adjusted": 897903778,
+      "joint_liability_amount": 186292921,
+      "final_liability_amount": 897903778
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "사용검사 후 하자 보증",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1003855515,
+      "repair_cost_adjusted": 702698860,
+      "joint_liability_amount": 186292921,
+      "final_liability_amount": 702698860
+    },
+    {
+      "responsible_party": "대구광역시 서구",
+      "area_type": "어린이집 관련",
+      "warranty_year": null,
+      "repair_cost_subtotal": 0,
+      "repair_cost_adjusted": 0,
+      "joint_liability_amount": 0,
+      "final_liability_amount": 0
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 11,
+    "has_appendix_table": true,
+    "appendix_pages": "40-103",
+    "extraction_confidence": "high",
+    "extraction_notes": "매우 긴 판결문(103페이지). 재건축 사업 → 채권자대위 구조. 책임제한 70%. 부가가치세 공제(÷1.1) 적용. 1~3년차 하자 제척기간 도과(711,109,496원 소멸). 어린이집 영유아보육법 위반 쟁점 → 피고 서구 책임 전부 기각(사업시행인가시 적법). 피고 롯데건설 지연손해금 상법 연6% 적용. 채권양도 12세대 중 3세대 부적법(소유권 미취득 상태 양도)."
+  }
+}

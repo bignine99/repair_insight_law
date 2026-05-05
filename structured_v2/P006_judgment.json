@@ -1,0 +1,463 @@
+{
+  "project": {
+    "project_id": "P006",
+    "case_no": "2014가합7738",
+    "case_name": "하자보수금 등",
+    "project_name": "명지롯데캐슬아파트",
+    "location": "부산 강서구 명지오션시티11로 84(명지동, 롯데캐슬아파트)",
+    "total_units": 1122,
+    "total_buildings": null,
+    "use_approval_date": "2008-12-11",
+    "lawsuit_date": "2014-06-01",
+    "judgment_date": "2016-11-30",
+    "court_name": "부산지방법원",
+    "court_division": "제11민사부"
+  },
+  "parties": [
+    {
+      "party_name": "명지롯데캐슬아파트입주자대표회의",
+      "party_role": "원고",
+      "representative": "안무영",
+      "law_firm": "법무법인 하늘누리",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9844,
+      "firm_name": "하늘누리"
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공겸분양",
+      "representative": "김치현",
+      "law_firm": "법무법인 정인",
+      "construction_scope": "시행 및 시공 전체",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_시행사겸시공사",
+      "contractor_group": "롯데건설",
+      "developer_type": "민간시행사",
+      "firm_name": "정인"
+    },
+    {
+      "party_name": "대한주택보증 주식회사",
+      "party_role": "피고_보증사",
+      "representative": "김선규",
+      "law_firm": "법무법인 정인",
+      "construction_scope": "롯데건설 하자보수 보증",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증기관",
+      "guarantor_group": "주택도시보증공사",
+      "firm_name": "정인"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "착공도면 대비 변경시공",
+      "work_type_major": "기타",
+      "work_type_detail": "착공도면 대비 미시공/변경시공 항목(보수비 1,136,198,747원)",
+      "location_category": null,
+      "defect_type": "변경시공",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "준공도면 기준 판단(착공도면 불인정)",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "judgment_result_raw": "REJECTED_DESIGN",
+      "warranty_year_raw": "사용승인전",
+      "location_category_raw": "전체",
+      "item_type": "비용",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "공용2/8/58, 전유27",
+      "work_type_major": "마감",
+      "work_type_detail": "E/V 기계실/PIT 창호 사춤불량, 금속기와 수밀코킹, TR반 급기구 필터, 통신단자함 방음재",
+      "location_category": null,
+      "defect_type": "미시공",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "준공도면대로 시공, 기능/미관/안전 하자 없음",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "location_category_raw": "전체",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "공용37",
+      "work_type_major": "토목",
+      "work_type_detail": "지하주차장 장애인 주차표지판 미시공",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "인접 2면 중 1개 설치로 식별 가능",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "지하주차장",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "지하층",
+      "item_type": "하자",
+      "work_class": "토목공사",
+      "work_class_code": "2",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "2-01",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "공용53",
+      "work_type_major": "토목",
+      "work_type_detail": "단지 외곽 고무칩 포장도로 두께 부족",
+      "location_category": "공용부분",
+      "defect_type": "규격불량",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "도면 우선해석순위 기준(상세도 30mm 기준 적합)",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "2년차",
+      "location_sub": "단지조경",
+      "location_sub_raw": "단지내",
+      "item_type": "하자",
+      "work_class": "토목공사",
+      "work_class_code": "2",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "2-01",
+      "location_space": "외부단지"
+    },
+    {
+      "defect_id": "공용80-2",
+      "work_type_major": "마감",
+      "work_type_detail": "E/V 홀 벽체 타일 파손/들뜸/탈락/변색",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량(뒷채움 부족)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "공용20",
+      "work_type_major": "마감",
+      "work_type_detail": "지하 PIT 환기팬 주위 사춤 불량",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미관상 하자 인정(기능상은 아님)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "지하주차장",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "지하층",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "공용25",
+      "work_type_major": "마감",
+      "work_type_detail": "지하주차장 벽체 하부 안전페인트 미시공(수성페인트로 대체)",
+      "location_category": "공용부분",
+      "defect_type": "변경시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "안전페인트 대비 시인성 부족",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "지하주차장",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "지하층",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "공용59",
+      "work_type_major": "전기",
+      "work_type_detail": "전기실 배전반/분전반 MCCB BARRIER 미시공",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "전기설비기술기준 위반",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "전기공사",
+      "work_class_code": "4",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "4-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "공용61",
+      "work_type_major": "전기",
+      "work_type_detail": "기계실 부스터펌프 운전반/DCC-1 제어반 전선관 접지 미시공",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "전기설비기술기준 위반",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "전기공사",
+      "work_class_code": "4",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "4-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "공용85",
+      "work_type_major": "마감",
+      "work_type_detail": "지하주차장 벽/바닥/연석 도장 탈락 및 들뜸",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "차량 통행 마모"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "지하주차장",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "지하층",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "공용90-2",
+      "work_type_major": "토목",
+      "work_type_detail": "단지 외곽 고무칩 포장 균열 및 들뜸",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "담보책임기간 내 발생분만 인정(467.12㎡ 중 151.1㎡)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "2년차",
+      "location_sub": "단지조경",
+      "location_sub_raw": "단지내",
+      "item_type": "하자",
+      "work_class": "토목공사",
+      "work_class_code": "2",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "2-01",
+      "location_space": "외부단지"
+    },
+    {
+      "defect_id": "공용158",
+      "work_type_major": "기계설비",
+      "work_type_detail": "지반 침하로 인한 오수배관 파손 및 역구배",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "배관 역구배 시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "기계설비공사",
+      "work_class_code": "5",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "5-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "전유9",
+      "work_type_major": "마감",
+      "work_type_detail": "세대 내 욕실 거울 변색",
+      "location_category": "전유부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량(거울 절단면 습기 침투)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "세대내부",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "세대내부"
+    },
+    {
+      "defect_id": "전유28",
+      "work_type_major": "방수",
+      "work_type_detail": "욕실 벽체 액체방수 두께 부족 시공",
+      "location_category": "전유부분",
+      "defect_type": "규격불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시방서 기준 두께 부족(12mm 미달)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "세대내부",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "방수코킹공사",
+      "work_type_standard_code": "1-08",
+      "location_space": "세대내부"
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "대한주택보증 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "1년차",
+      "bond_period_start": "2008-12-18",
+      "bond_period_end": "2009-12-17",
+      "bond_amount": 1376560416,
+      "work_scope": "1년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "대한주택보증 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "2년차",
+      "bond_period_start": "2008-12-18",
+      "bond_period_end": "2010-12-17",
+      "bond_amount": 1376560416,
+      "work_scope": "2년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "대한주택보증 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "3년차",
+      "bond_period_start": "2008-12-18",
+      "bond_period_end": "2011-12-17",
+      "bond_amount": 2064840624,
+      "work_scope": "3년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "대한주택보증 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "5년차",
+      "bond_period_start": "2008-12-18",
+      "bond_period_end": "2013-12-17",
+      "bond_amount": 1032420312,
+      "work_scope": "5년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "대한주택보증 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "10년차",
+      "bond_period_start": "2008-12-18",
+      "bond_period_end": "2018-12-17",
+      "bond_amount": 1032420312,
+      "work_scope": "10년차 하자"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "롯데건설 주식회사",
+      "area_type": "공용부분+전유부분(채권양도세대)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1502556229,
+      "repair_cost_adjusted": 1051789359,
+      "joint_liability_amount": 750275537,
+      "final_liability_amount": 1051789359
+    },
+    {
+      "responsible_party": "대한주택보증 주식회사",
+      "area_type": "사용검사 후 하자 보증",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1093098707,
+      "repair_cost_adjusted": 765169094,
+      "joint_liability_amount": 750275537,
+      "final_liability_amount": 765169094
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 14,
+    "has_appendix_table": true,
+    "appendix_pages": "24-58",
+    "extraction_confidence": "high",
+    "extraction_notes": "OCR 품질 일부 저하(표 데이터 깨짐). 책임제한 70%. 착공도면 대비 변경시공 1,136,198,747원 전액 기각(준공도면 기준). 산업안전관리비 7,172,474원 별도 인정. 제2 채권양도세대(1세대) 별도 계산. 대한주택보증=주택도시보증공사 전신. 지연손해금 상법 연6% 적용."
+  }
+}

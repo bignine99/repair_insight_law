@@ -1,0 +1,498 @@
+{
+  "project": {
+    "project_id": "P002",
+    "case_no": "2013가합512846",
+    "case_name": "하자보수보증금 등",
+    "project_name": "월배힐스테이트아파트",
+    "location": "대구 달서구 대천동 413",
+    "total_units": 730,
+    "total_buildings": 6,
+    "use_approval_date": "2008-07-02",
+    "lawsuit_date": "2013-04-01",
+    "judgment_date": "2014-11-12",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제19민사부"
+  },
+  "parties": [
+    {
+      "party_name": "월배힐스테이트 아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "신호태",
+      "law_firm": "법무법인 마루",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9668
+    },
+    {
+      "party_name": "주식회사 우인스페이스",
+      "party_role": "피고_발주자",
+      "representative": "우종규",
+      "law_firm": null,
+      "construction_scope": null,
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "현대건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "정수현",
+      "law_firm": "법무법인 지평",
+      "construction_scope": null,
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "건설공제조합",
+      "party_role": "피고_보증기관",
+      "representative": "정완대",
+      "law_firm": null,
+      "construction_scope": null,
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용 4.1.11",
+      "work_type_major": "마감",
+      "work_type_detail": "천장 긴결철물",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용 4.1.15",
+      "work_type_major": "방수",
+      "work_type_detail": "지하주차장 액체방수",
+      "location_category": "공용부분",
+      "defect_type": "규격미달",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용 4.1.16",
+      "work_type_major": "방수",
+      "work_type_detail": "방수 치켜올림 누락",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용 4.1.22",
+      "work_type_major": "마감",
+      "work_type_detail": "주출입구 마감",
+      "location_category": "공용부분",
+      "defect_type": "부실시공",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용 4.1.24,4.1.95",
+      "work_type_major": "전기",
+      "work_type_detail": "천정 등기구 보강",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용 4.1.27",
+      "work_type_major": "마감",
+      "work_type_detail": "계단실 걸레받이",
+      "location_category": "공용부분",
+      "defect_type": "변경시공",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "변경시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용 4.1.30",
+      "work_type_major": "마감",
+      "work_type_detail": "엘리베이터 삼방틀",
+      "location_category": "공용부분",
+      "defect_type": "변경시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "변경시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용 4.1.48",
+      "work_type_major": "토목",
+      "work_type_detail": "램프 연석",
+      "location_category": "공용부분",
+      "defect_type": "규격미달",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용 4.1.53",
+      "work_type_major": "기타",
+      "work_type_detail": "공사 폐기물",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "부실시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용 4.1.55",
+      "work_type_major": "토목",
+      "work_type_detail": "주차 폭 미달",
+      "location_category": "공용부분",
+      "defect_type": "부실시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "설계변경",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용 4.1.75",
+      "work_type_major": "토목",
+      "work_type_detail": "L형 측구",
+      "location_category": "공용부분",
+      "defect_type": "균열",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용 4.1.79",
+      "work_type_major": "방수",
+      "work_type_detail": "빗물막이 턱",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용 4.1.80",
+      "work_type_major": "조경",
+      "work_type_detail": "수목 식재",
+      "location_category": "공용부분",
+      "defect_type": "고사",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8
+      }
+    },
+    {
+      "defect_id": "공용 4.1.87",
+      "work_type_major": "방수",
+      "work_type_detail": "화계 방수",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용 4.1.97",
+      "work_type_major": "마감",
+      "work_type_detail": "미끄럼 방지 타일",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "부실시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "추가공용3",
+      "work_type_major": "조경",
+      "work_type_detail": "조경수 미식재",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유 4.2.2",
+      "work_type_major": "소방",
+      "work_type_detail": "소방 설비",
+      "location_category": "전유부분",
+      "defect_type": "미시공",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유 4.2.4",
+      "work_type_major": "마감",
+      "work_type_detail": "발코니 결로",
+      "location_category": "전유부분",
+      "defect_type": "결로",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "사용자과실",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유 4.2.11",
+      "work_type_major": "마감",
+      "work_type_detail": "목문 마감",
+      "location_category": "전유부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유 4.2.16,4.2.31",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실/발코니 타일",
+      "location_category": "전유부분",
+      "defect_type": "들뜸",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유 4.2.20",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실 거울",
+      "location_category": "전유부분",
+      "defect_type": "파손",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유 4.2.28",
+      "work_type_major": "기타",
+      "work_type_detail": "가스스프링",
+      "location_category": "전유부분",
+      "defect_type": "변경시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "변경시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유 4.5.2-2",
+      "work_type_major": "기타",
+      "work_type_detail": "부부욕실 점검구",
+      "location_category": "전유부분",
+      "defect_type": "부실시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "설계변경",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유 4.6.2-3",
+      "work_type_major": "설비",
+      "work_type_detail": "화단 배수구",
+      "location_category": "전유부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유 4.2.17",
+      "work_type_major": "마감",
+      "work_type_detail": "PIT 천장",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "건설공제조합",
+      "beneficiary": "현대건설 주식회사",
+      "warranty_year": "10년차",
+      "bond_period_start": "2008-06-27",
+      "bond_period_end": "2018-06-26",
+      "bond_amount": 532841472,
+      "work_scope": "기둥,내력벽"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "건설공제조합",
+      "beneficiary": "현대건설 주식회사",
+      "warranty_year": "5년차",
+      "bond_period_start": "2008-06-27",
+      "bond_period_end": "2013-06-26",
+      "bond_amount": 532841472,
+      "work_scope": "보,바닥,지붕"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "건설공제조합",
+      "beneficiary": "현대건설 주식회사",
+      "warranty_year": "3년차",
+      "bond_period_start": "2008-06-27",
+      "bond_period_end": "2011-06-26",
+      "bond_amount": 1065682944,
+      "work_scope": "지정,기초 등"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "건설공제조합",
+      "beneficiary": "현대건설 주식회사",
+      "warranty_year": "1년차",
+      "bond_period_start": "2008-06-27",
+      "bond_period_end": "2009-06-26",
+      "bond_amount": 710455296,
+      "work_scope": "대지조성공사 등"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "건설공제조합",
+      "beneficiary": "현대건설 주식회사",
+      "warranty_year": "1년차",
+      "bond_period_start": "2008-06-27",
+      "bond_period_end": "2009-06-26",
+      "bond_amount": 710455296,
+      "work_scope": "마감공사 등"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "주식회사 우인스페이스",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1825949661,
+      "repair_cost_adjusted": 1460759728,
+      "joint_liability_amount": 1460759728,
+      "final_liability_amount": 1460759728
+    },
+    {
+      "responsible_party": "현대건설 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1223960572,
+      "repair_cost_adjusted": 979168457,
+      "joint_liability_amount": 979168457,
+      "final_liability_amount": 979168457
+    },
+    {
+      "responsible_party": "건설공제조합",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 997839489,
+      "repair_cost_adjusted": 798271589,
+      "joint_liability_amount": 773631003,
+      "final_liability_amount": 798271589
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 25,
+    "has_appendix_table": true,
+    "appendix_pages": "32-43",
+    "extraction_confidence": "high",
+    "extraction_notes": "판결문 본문 쟁점 25건 추출"
+  }
+}

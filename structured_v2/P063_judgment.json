@@ -1,0 +1,85 @@
+{
+  "project": {
+    "project_id": "P063",
+    "case_no": "2022다295540(대법원)",
+    "case_name": "손해배상(기)",
+    "project_name": "롯데캐슬캠퍼스타운",
+    "location": null,
+    "total_units": null,
+    "total_buildings": null,
+    "use_approval_date": null,
+    "lawsuit_date": null,
+    "judgment_date": "2023-02-02",
+    "court_name": "대법원",
+    "court_division": "제3부"
+  },
+  "parties": [
+    {
+      "party_name": "원고(상고인)",
+      "party_role": "원고",
+      "representative": null,
+      "law_firm": null,
+      "construction_scope": "롯데캐슬캠퍼스타운 입주자대표회의(추정). 상고이유 불비→기각",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "원고(상고인)"
+    },
+    {
+      "party_name": "피고(피상고인)",
+      "party_role": "피고_제조납품사",
+      "representative": null,
+      "law_firm": null,
+      "construction_scope": "롯데건설 등(추정). 원심 판결 확정",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고(피상고인)"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "상고기각_이유불비",
+      "work_type_major": "기타",
+      "work_type_detail": "대법원: '상고이유에 관한 주장은 상고심절차에 관한 특례법 제4조에 해당하여 이유 없음'→상고 기각. 원심 판결(2심) 확정. 1심/2심 본문 미확보→하자 세부 내역 확인 불가",
+      "location_category": null,
+      "location_sub": "기타",
+      "defect_type": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "상고심절차특례법§4→상고 기각(이유불비)",
+        "secondary_causes": [
+          "원심 판결 확정"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "상고심",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    }
+  ],
+  "warranty_bonds": [],
+  "liability_aggregation": [
+    {
+      "responsible_party": "피고(피상고인)",
+      "area_type": "원심 확정",
+      "warranty_year": "전체",
+      "repair_cost_subtotal": null,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null,
+      "notes": "대법원 상고기각→원심(2심) 확정. 1심/2심 판결문 미확보→구체적 인용액·당사자·하자항목 미상. 소송비용: 상고인(원고) 부담"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 1,
+    "has_appendix_table": false,
+    "appendix_pages": "없음(대법원 판결문 4페이지)",
+    "extraction_confidence": "low",
+    "extraction_notes": "대법원 상고기각 판결문 4페이지. 사건번호 2022다295540. 상고심절차특례법§4 적용→상고이유 불비→기각. 1심/2심 판결문 미확보로 하자 세부 내역(인용액, 당사자, 책임제한율, 하자보수비 등) 확인 불가. 향후 하급심 판결문 확보 시 데이터 보완 필요."
+  }
+}

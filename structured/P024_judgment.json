@@ -1,0 +1,375 @@
+{
+  "project": {
+    "project_id": "P024",
+    "case_no": "2017가합25874",
+    "case_name": "손해배상(기)",
+    "project_name": "광교자연앤힐스테이트",
+    "location": "수원시 영통구 도청로 65(이의동)",
+    "total_units": 1764,
+    "total_buildings": 18,
+    "use_approval_date": "2012-11-29",
+    "lawsuit_date": "2017-11-28",
+    "judgment_date": "2020-07-08",
+    "court_name": "수원지방법원",
+    "court_division": "제12민사부"
+  },
+  "parties": [
+    {
+      "party_name": "광교자연앤힐스테이트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "이오수",
+      "law_firm": "법무법인(유한) 영진",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.958
+    },
+    {
+      "party_name": "경기도시공사",
+      "party_role": "피고_발주자",
+      "representative": "이헌욱",
+      "law_firm": "법무법인(유한) 한결",
+      "construction_scope": null,
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "현대건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "박동욱",
+      "law_firm": "법무법인 우면",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "신동아종합건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "김장욱",
+      "law_firm": "법무법인 우면",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "이에스아이 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "황근순, 정명숙",
+      "law_firm": "법무법인 우면",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주식회사 태영건설",
+      "party_role": "피고_시공사",
+      "representative": "윤석민, 이재규",
+      "law_firm": "법무법인 우면",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "계룡건설산업 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "한승구",
+      "law_firm": "법무법인 우면",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용94,225",
+      "work_type_major": "조경",
+      "work_type_detail": "조경수 식재",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "고사",
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화",
+          "환경요인",
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "추가대체식재비 214,666,931원 공제, 환경/관리 복합원인"
+      }
+    },
+    {
+      "defect_id": "추가1",
+      "work_type_major": "마감",
+      "work_type_detail": "바닥 타일",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "시방서 접착강도 기준 없음, 시험샘플 부족"
+      }
+    },
+    {
+      "defect_id": "전유3",
+      "work_type_major": "방수",
+      "work_type_detail": "액체방수",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "도면 명시 두께 미달, 노무비 포함 산정 타당"
+      }
+    },
+    {
+      "defect_id": "공용48",
+      "work_type_major": "설비",
+      "work_type_detail": "배수 트렌치",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "트렌치 미설치 시 바닥오염 지속, 통상 품질 미달"
+      }
+    },
+    {
+      "defect_id": "공용59",
+      "work_type_major": "도장",
+      "work_type_detail": "에폭시 페인트",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "양당사자 참여 표본채취 결과 두께부족 인정"
+      }
+    },
+    {
+      "defect_id": "공용103",
+      "work_type_major": "마감",
+      "work_type_detail": "신축줄눈",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "캐노피 특성상 1,200mm 간격 신축줄눈 보수 타당"
+      }
+    },
+    {
+      "defect_id": "공용170,214",
+      "work_type_major": "마감",
+      "work_type_detail": "화강석 마감",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "기타",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "자재불량",
+        "secondary_causes": [
+          "환경요인"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "환경요인보다 자재문제, 시공하자 인정"
+      }
+    },
+    {
+      "defect_id": "전유2",
+      "work_type_major": "마감",
+      "work_type_detail": "온돌마루판",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "무늬목 0.5mm 기준 대비 0.35mm 측정, 서류만으로 반증 부족"
+      }
+    },
+    {
+      "defect_id": "전유12",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실 타일 뒷채움",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "뒷채움 부족→들뜸/탈락 원인, 노무비 반영 타당"
+      }
+    },
+    {
+      "defect_id": "전유23",
+      "work_type_major": "마감",
+      "work_type_detail": "온돌마루",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "공급안내문에 하부 마감재 미설치 고지, 약정 위반 아님"
+      }
+    },
+    {
+      "defect_id": "전유46,47,84,90,111",
+      "work_type_major": "기타",
+      "work_type_detail": "가구 및 설비 불량",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화",
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "시공잘못+자연마모+관리부실 경합, 책임제한 반영"
+      }
+    },
+    {
+      "defect_id": "전유61~66,81~83",
+      "work_type_major": "설비",
+      "work_type_detail": "빌트인 가전 및 전자기기",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "기타",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "자재불량",
+        "secondary_causes": [
+          "자연노화",
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "빌트인 분양계약 담보책임, 107세대 등 다수 공통발생"
+      }
+    },
+    {
+      "defect_id": "전유94",
+      "work_type_major": "가구",
+      "work_type_detail": "욕실 거울",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "기타",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "자재불량",
+        "secondary_causes": [
+          "사용자과실",
+          "환경요인"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "습기 노출 특성, 몰딩 보수 재발우려→전면교체 인정"
+      }
+    },
+    {
+      "defect_id": "전유114",
+      "work_type_major": "단열",
+      "work_type_detail": "결로/곰팡이",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "결로",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "도면 단열재 표기 무관, 결로방지 의무, 품질 미달"
+      }
+    }
+  ],
+  "warranty_bonds": [],
+  "liability_aggregation": [
+    {
+      "responsible_party": "경기도시공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 3016635303,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "경기도시공사",
+      "area_type": "전유부분",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1880924550,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "경기도시공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 4700736145,
+      "repair_cost_adjusted": 3290515301,
+      "joint_liability_amount": null,
+      "final_liability_amount": 3290515301
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 14,
+    "has_appendix_table": true,
+    "appendix_pages": "28-65",
+    "extraction_confidence": "high",
+    "extraction_notes": "광교자연앤힐스테이트 1764세대(최대규모). 시공사5개(보조참가인). 경기도시공사 70% 책임. 채권양도 95.80%."
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "project": {
+    "project_id": "P050",
+    "case_no": "2019가합10978",
+    "case_name": "손해배상(기)",
+    "project_name": "이편한세상남양산2차아파트",
+    "location": "양산시 동면 금오13길 71(석산리)",
+    "total_units": 998,
+    "total_buildings": 17,
+    "use_approval_date": "2013-05-08",
+    "lawsuit_date": "2019-03-09",
+    "judgment_date": "2021-09-15",
+    "court_name": "울산지방법원",
+    "court_division": "제12민사부"
+  },
+  "parties": [
+    {
+      "party_name": "이편한세상남양산2차아파트입주자대표회의",
+      "party_role": "원고",
+      "representative": "권혁준(회장)",
+      "law_firm": "법무법인 로앤케이(담당변호사 이상훈)",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "firm_name": "로앤케이"
+    },
+    {
+      "party_name": "디엘이앤씨 주식회사(구 대림산업)",
+      "party_role": "피고_시공겸분양",
+      "representative": "마창민",
+      "law_firm": "법무법인 김장리(담당변호사 김경준)",
+      "construction_scope": "시행사+시공사. 2021.1.4 건설사업 분할→디엘이앤씨 설립→소송수계",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_시공사/시행사",
+      "contractor_group": "대림산업",
+      "developer_type": "민간시행사",
+      "firm_name": "김장리"
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증사",
+      "representative": "이재광(사장)",
+      "law_firm": "법무법인 김장리(담당변호사 김경준)",
+      "construction_scope": "하자보수보증. 디엘이앤씨와 공동하여 부진정연대",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증",
+      "guarantor_group": "주택도시보증공사",
+      "firm_name": "김장리"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "전유_방수_상이시공",
+      "work_type_major": "방수",
+      "work_type_detail": "세대 욕실 벽/바닥 방수(두께 및 공정) 상이시공 211,589,459원, 발코니 방수 50,069,827원",
+      "location_category": "전유부분",
+      "location_sub": "발코니",
+      "defect_type": "시공불량",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "설계도면 대비 방수 두께·공정 상이",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": null
+      },
+      "warranty_year_raw": "미시공/변경시공",
+      "location_sub_raw": "욕실/발코니",
+      "defect_type_raw": "부실시공",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "방수코킹공사",
+      "work_type_standard_code": "1-08",
+      "location_space": "발코니"
+    },
+    {
+      "defect_id": "전유_아트월_뒷채움부족",
+      "work_type_major": "마감",
+      "work_type_detail": "전 세대 거실 아트월 대리석 타일 뒷채움 부족 220,442,517원",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "시공불량",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "대리석 타일 뒷채움 부족시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": null
+      },
+      "warranty_year_raw": "미시공/변경시공",
+      "location_sub_raw": "거실 아트월",
+      "defect_type_raw": "부실시공",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "세대내부"
+    },
+    {
+      "defect_id": "공용_지하주차장_방수",
+      "work_type_major": "방수",
+      "work_type_detail": "지하주차장 상부 비노출 우레탄방수 및 보호판깔기 상이시공 243,271,552원, 인공지반 방근시트 미시공",
+      "location_category": "공용부분",
+      "location_sub": "지하주차장",
+      "defect_type": "시공불량",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "지하주차장 방수 상이시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": null
+      },
+      "warranty_year_raw": "미시공/변경시공",
+      "defect_type_raw": "부실시공",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "방수코킹공사",
+      "work_type_standard_code": "1-08",
+      "location_space": "지하주차장"
+    },
+    {
+      "defect_id": "공용_외벽_균열_누수",
+      "work_type_major": "건축",
+      "work_type_detail": "공용12-1: 각 동 외벽 콘크리트 균열 누수 240,915,624원(부분도장 포함). 외벽 철근 노출 부식 84,771,882원",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "defect_type": "시공불량",
+      "warranty_year": "10년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "구조체 균열 및 철근 부식",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": null
+      },
+      "work_type_major_raw": "구조",
+      "location_sub_raw": "각 동 외벽",
+      "defect_type_raw": "부실시공",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "철근콘크리트공사",
+      "work_type_standard_code": "1-03",
+      "location_space": "외벽"
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": null,
+      "coverage_period": "사용검사일~보증기간별",
+      "judgment_amount": 590115182,
+      "status": "보증금 상세 미확인(본문 누락). 보증공사 인용액=590,115,182원",
+      "bond_type_raw": "하자보수보증(불명)"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "디엘이앤씨(단독)",
+      "area_type": "전체",
+      "warranty_year": "전체",
+      "repair_cost_subtotal": 2244237794,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": 1438228889,
+      "final_liability_amount": 1438228889,
+      "notes": "전유 1,085M+공용 1,158M=합계 2,244M→인용 1,438M. 청구 1,697M. 시행사+시공사 단독 책임"
+    },
+    {
+      "responsible_party": "주택도시보증공사(보증)",
+      "area_type": "사용검사 후 하자",
+      "warranty_year": "보증기간별",
+      "repair_cost_subtotal": null,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": 590115182,
+      "final_liability_amount": 590115182,
+      "notes": "디엘이앤씨와 공동하여 590,115,182원. 지연이자 연6%(상법)"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 4,
+    "has_appendix_table": true,
+    "appendix_pages": "별지(하자목록별 보수비 집계표 - 전유 41항목, 공용 108항목+)",
+    "extraction_confidence": "medium",
+    "extraction_notes": "OCR 본문 페이지 4~33(30페이지) 누락. 주문+별지에서 금액 확인. 특이사항: (1)대림산업→디엘이앤씨 분할(2021.1.4), (2)시행+시공 겸업→분양자 아닌 단독 시공사, (3)소송비용 원고15%(인용률 높음~85%), (4)보증공사 공동+단독 구분 미확인"
+  }
+}

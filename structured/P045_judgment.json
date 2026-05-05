@@ -1,0 +1,242 @@
+{
+  "project": {
+    "project_id": "P045",
+    "case_no": "2018가합546677",
+    "case_name": "하자보수보증금 등",
+    "project_name": "불광롯데캐슬 아파트",
+    "location": "서울 은평구 불광로 64",
+    "total_units": 488,
+    "total_buildings": 8,
+    "use_approval_date": "2013-09-30",
+    "lawsuit_date": "2018-06-29",
+    "judgment_date": "2022-07-08",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제34민사부"
+  },
+  "parties": [
+    {
+      "party_name": "불광롯데캐슬 아파트입주자대표회의",
+      "party_role": "원고",
+      "representative": "김양근",
+      "law_firm": "법무법인 청맥",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9766
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "하석주",
+      "law_firm": "법무법인 진명",
+      "construction_scope": "이 사건 아파트 신축공사",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "불광제4구역주택재개발정비사업조합",
+      "party_role": "피고_발주자",
+      "representative": "강혜성",
+      "law_firm": "법무법인(유한) 한별",
+      "construction_scope": null,
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "권형택",
+      "law_firm": "법무법인 진명",
+      "construction_scope": null,
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "전유 1-2",
+      "work_type_major": "마감",
+      "work_type_detail": "세대 욕실 천장 내 벽타일 여장 붙임면",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "욕실 천장",
+      "building_no": null,
+      "defect_description": "준공도면과 달리 자립식 SMC 천장재를 시공하여 여장 타일 미시공",
+      "defect_type": "변경시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "설계변경",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "임의로 공법을 변경하여 시공한 것이며 기능상 우수성을 인정할 근거 부족"
+      }
+    },
+    {
+      "defect_id": "전유 1-10",
+      "work_type_major": "설비",
+      "work_type_detail": "드레인 배관 소제구",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "욕실, 주방, 발코니 천장",
+      "building_no": null,
+      "defect_description": "배관 소제구 미시공",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "기능상",
+        "기타"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "엘보관이 소제구를 완전히 대체할 수 없으며 유지관리상 지장 초래"
+      }
+    },
+    {
+      "defect_id": "전유 추가 1",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실 타일 부착강도",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "욕실 벽 및 바닥",
+      "building_no": null,
+      "defect_description": "타일 부착강도 기준(0.39MPa) 미달",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "안전상",
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "바닥 타일도 부착강도 부족으로 들뜸 및 파손이 발생할 수 있으므로 하자로 인정"
+      }
+    },
+    {
+      "defect_id": "공용 1-1",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "외벽 층간균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "location_detail": "각 동 외벽",
+      "building_no": null,
+      "defect_description": "콘크리트 분리 타설로 인한 층간균열 발생",
+      "defect_type": "균열",
+      "defect_severity": [
+        "기능상",
+        "안전상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "미세균열이라도 내구성 저하 방지를 위해 충전식 균열보수공법 적용이 타당함"
+      }
+    },
+    {
+      "defect_id": "공용 2-115",
+      "work_type_major": "조경",
+      "work_type_detail": "조경수 식재",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "location_detail": "단지 내 조경구역",
+      "building_no": null,
+      "defect_description": "조경수 미식재 및 규격 부족",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "미관상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "exclusion_reason": "피고 롯데건설이 추가로 식재한 수목 비용(163,831,256원) 공제",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "추가 식재된 수목은 단지 전체 조경을 고려한 보수로 인정하여 비용 공제함"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "1년차",
+      "bond_period_start": "2013-09-30",
+      "bond_period_end": "2014-09-29",
+      "bond_amount": 361802589,
+      "work_scope": "사용검사 후 1년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "2년차",
+      "bond_period_start": "2013-09-30",
+      "bond_period_end": "2015-09-29",
+      "bond_amount": 904506474,
+      "work_scope": "사용검사 후 2년차 하자"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "10년차",
+      "bond_period_start": "2013-09-30",
+      "bond_period_end": "2023-09-29",
+      "bond_amount": 542703884,
+      "work_scope": "사용검사 후 10년차 하자"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "롯데건설 주식회사, 불광제4구역주택재개발정비사업조합",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1977386206,
+      "repair_cost_adjusted": 1384170344,
+      "joint_liability_amount": 1384170344,
+      "final_liability_amount": 1384170344
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 868408340,
+      "repair_cost_adjusted": 606812034,
+      "joint_liability_amount": 595361180,
+      "final_liability_amount": 606812034
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 5,
+    "has_appendix_table": true,
+    "appendix_pages": "27-41",
+    "extraction_confidence": "high",
+    "extraction_notes": "P045 신규: 불광롯데캐슬. 재개발정비사업(불광제4구역). 롯데건설 시공, 조합 무자력. 병합사건(방화문 포함). 채권양도비율 97.66%, 책임제한 70%. project_id P043→P045 보정."
+  }
+}

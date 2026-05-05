@@ -1,0 +1,207 @@
+{
+  "project": {
+    "project_id": "P052",
+    "case_no": "2019가합52228",
+    "case_name": "손해배상(기)",
+    "project_name": "창원더샵센트럴파크아파트",
+    "location": "창원시 성산구 원이대로863번길 19 (가음동)",
+    "total_units": 1458,
+    "total_buildings": 30,
+    "use_approval_date": "2017-04-26",
+    "lawsuit_date": "2019-04-24",
+    "judgment_date": "2022-02-10",
+    "court_name": "창원지방법원",
+    "court_division": "제4민사부"
+  },
+  "parties": [
+    {
+      "party_name": "창원더샵센트럴파크아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "진민호",
+      "law_firm": "법무법인 로앤케이",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.980077
+    },
+    {
+      "party_name": "주식회사 포스코건설",
+      "party_role": "피고_시공사",
+      "representative": "한성희",
+      "law_firm": "법무법인(유한) 율촌",
+      "construction_scope": "이 사건 아파트 신축공사 전체 수급",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "이재광",
+      "law_firm": "법무법인(유한) 율촌",
+      "construction_scope": null,
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "가음주공아파트주택재건축정비사업조합",
+      "party_role": "피고_발주자",
+      "representative": null,
+      "law_firm": null,
+      "construction_scope": null,
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용 157-2-1",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "외벽 균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "location_detail": "층 이음 부위",
+      "building_no": null,
+      "defect_description": "외벽 층간균열 발생",
+      "defect_type": "균열",
+      "defect_severity": [
+        "기능상",
+        "안전상",
+        "미관상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85,
+        "cause_note": "구조적 안전성 보완을 위해 균열 폭과 관계없이 충전식 균열보수공법 적용이 타당함"
+      }
+    },
+    {
+      "defect_id": "전유미변경 7-3",
+      "work_type_major": "마감",
+      "work_type_detail": "시멘트몰탈",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "욕실 벽체",
+      "building_no": null,
+      "defect_description": "욕실 벽체 시멘트몰탈(보호몰탈) 미시공 및 두께 부족",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85,
+        "cause_note": "실내외재료마감표에 지시된 보호몰탈이 미시공되었으며 표준시방서 기준인 7mm 적용이 적절함"
+      }
+    },
+    {
+      "defect_id": "공용하자 86-1, 86-3",
+      "work_type_major": "조경",
+      "work_type_detail": "조경수 식재",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "location_detail": "단지 내 조경구역",
+      "building_no": null,
+      "defect_description": "조경수목 고사 및 미식재",
+      "defect_type": "고사",
+      "defect_severity": [
+        "미관상"
+      ],
+      "warranty_year": "2년차",
+      "judgment_result": "PARTIAL",
+      "exclusion_reason": "피고가 도면보다 추가로 식재한 수목 비용(26,785,435원) 공제",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "환경요인"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85,
+        "cause_note": "고사 원인을 시공상 하자와 환경적 요인으로 명확히 구별하기 어려워 책임을 제한함"
+      }
+    },
+    {
+      "defect_id": "추가공용 12",
+      "work_type_major": "기타",
+      "work_type_detail": "장애인용 거울",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "location_detail": "엘리베이터 내부",
+      "building_no": null,
+      "defect_description": "엘리베이터 내 장애인용 거울 미설치",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "기타"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "exclusion_reason": "사업승인 당시 규정상 엘리베이터 면적이 기준치 이상인 경우 설치 의무 없음",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "개정 전 시행규칙이 적용되며 해당 엘리베이터는 유효바닥면적 기준을 충족함"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "창원시장",
+      "warranty_year": "2년차",
+      "bond_period_start": "2017-04-26",
+      "bond_period_end": "2019-04-25",
+      "bond_amount": 1560413700,
+      "work_scope": "사용검사 후 하자의 보수"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "창원시장",
+      "warranty_year": "10년차",
+      "bond_period_start": "2017-04-26",
+      "bond_period_end": "2027-04-25",
+      "bond_amount": 2080551596,
+      "work_scope": "사용검사 후 하자의 보수"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "주식회사 포스코건설",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 3488003089,
+      "repair_cost_adjusted": 2964802625,
+      "joint_liability_amount": 1587094757,
+      "final_liability_amount": 2964802625
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1901772204,
+      "repair_cost_adjusted": 1616506372,
+      "joint_liability_amount": 1587094757,
+      "final_liability_amount": 1616506372
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 4,
+    "has_appendix_table": true,
+    "appendix_pages": "39-101",
+    "extraction_confidence": "high",
+    "extraction_notes": "P052 신규: 창원더샵센트럴파크(첫 창원법원). 재건축(가음주공), 포스코건설 시공. 주위적 청구(직접책임) 배척 → 예비적 청구(채권자대위) 인용. 별지 63p(DB최다). 채권양도비율 98.01%, 책임제한 85%. project_id P051→P052 보정."
+  }
+}

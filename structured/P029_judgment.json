@@ -1,0 +1,286 @@
+{
+  "project": {
+    "project_id": "P029",
+    "case_no": "2017가합561969",
+    "case_name": "하자보수에 갈음하는 손해배상 등 청구",
+    "project_name": "다대푸르지오아파트",
+    "location": "부산 사하구 윤공단로 123",
+    "total_units": 972,
+    "total_buildings": 15,
+    "use_approval_date": "2012-09-28",
+    "lawsuit_date": "2017-09-22",
+    "judgment_date": "2019-07-10",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제23민사부"
+  },
+  "parties": [
+    {
+      "party_name": "다대푸르지오아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "강상문",
+      "law_firm": "김남식, 천수이, 신민경",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9335
+    },
+    {
+      "party_name": "주식회사 대우건설",
+      "party_role": "피고_시공사",
+      "representative": "송문선",
+      "law_firm": "법무법인 화인",
+      "construction_scope": "신축공사 시공",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "김선덕",
+      "law_firm": "법무법인 화인",
+      "construction_scope": "사용검사 후 하자보수보증",
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "전유9.01",
+      "work_type_major": "가구",
+      "work_type_detail": "거울",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "부실시공",
+      "warranty_year": "1년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "자재불량",
+        "secondary_causes": [
+          "사용자과실",
+          "환경요인"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "습윤환경 전제 제작 필요, 유지관리 소홀 책임제한 반영"
+      }
+    },
+    {
+      "defect_id": "전유10.03",
+      "work_type_major": "창호",
+      "work_type_detail": "도어체크",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "대피공간 도어체크 설치 법적 의무 없음"
+      }
+    },
+    {
+      "defect_id": "공용11.07~12,전유11.01~03",
+      "work_type_major": "방수",
+      "work_type_detail": "액체방수",
+      "location_category": "기타",
+      "location_sub": "기타",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "두께기준 삭제에도 통상적 방수성능 하자 인정"
+      }
+    },
+    {
+      "defect_id": "전유11.04",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실 벽 타일",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "평균64% 뒷채움, 들뜸/탈락 우려"
+      }
+    },
+    {
+      "defect_id": "공용1.01",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "층간균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "defect_type": "균열",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "0.3mm 미만도 충전식 보수 타당"
+      }
+    },
+    {
+      "defect_id": "공용8.10,10.09",
+      "work_type_major": "조경",
+      "work_type_detail": "수목",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "기타",
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실",
+          "환경요인"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "미식재 전액, 고사목 50% 감액"
+      }
+    },
+    {
+      "defect_id": "공용10.01",
+      "work_type_major": "도장",
+      "work_type_detail": "무늬코트",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "상도코팅 미시공 인정, 뿜칠 감액"
+      }
+    },
+    {
+      "defect_id": "공용10.19",
+      "work_type_major": "도장",
+      "work_type_detail": "수성페인트",
+      "location_category": "공용부분",
+      "location_sub": "옥탑",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "도면 지시 미시공 인정"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "다대1주공아파트 재건축정비사업조합",
+      "warranty_year": "1년차",
+      "bond_period_start": "2012-09-28",
+      "bond_period_end": "2013-09-27",
+      "bond_amount": 817114656,
+      "work_scope": "1년"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "다대1주공아파트 재건축정비사업조합",
+      "warranty_year": "2년차",
+      "bond_period_start": "2012-09-28",
+      "bond_period_end": "2014-09-27",
+      "bond_amount": 817114656,
+      "work_scope": "2년"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "다대1주공아파트 재건축정비사업조합",
+      "warranty_year": "3년차",
+      "bond_period_start": "2012-09-28",
+      "bond_period_end": "2015-09-27",
+      "bond_amount": 1225671984,
+      "work_scope": "3년"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "다대1주공아파트 재건축정비사업조합",
+      "warranty_year": "5년차",
+      "bond_period_start": "2012-09-28",
+      "bond_period_end": "2017-09-27",
+      "bond_amount": 612835992,
+      "work_scope": "5년"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "다대1주공아파트 재건축정비사업조합",
+      "warranty_year": "10년차",
+      "bond_period_start": "2012-09-28",
+      "bond_period_end": "2022-09-27",
+      "bond_amount": 612835992,
+      "work_scope": "10년"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "다대1주공아파트 재건축정비사업조합",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1284474261,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "다대1주공아파트 재건축정비사업조합",
+      "area_type": "전유부분",
+      "warranty_year": null,
+      "repair_cost_subtotal": 549580438,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "주식회사 대우건설",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1956753937,
+      "repair_cost_adjusted": 1245207050,
+      "joint_liability_amount": null,
+      "final_liability_amount": 1245207050
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 940334899,
+      "repair_cost_adjusted": 658234427,
+      "joint_liability_amount": 619713672,
+      "final_liability_amount": 658234427
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 8,
+    "has_appendix_table": true,
+    "appendix_pages": "26-49",
+    "extraction_confidence": "high",
+    "extraction_notes": "다대푸르지오 972세대. 대우건설+주택도시보증공사. 책임제한70%. 채권양도93.35%. 재건축조합 보증."
+  }
+}

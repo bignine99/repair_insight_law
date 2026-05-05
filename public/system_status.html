@@ -1,0 +1,104 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>시스템 상태 — Construction Defect AI</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: {
+            colors: { navy: '#061E4A', accent: '#3B82F6', emerald: '#10B981', warning: '#F97316' },
+            fontFamily: { sans: ['Pretendard','Noto Sans KR','sans-serif'], outfit: ['Outfit','sans-serif'] }
+        } } }
+    </script>
+    <style>
+        body { background-color: #FFFFFF; color: #1E293B; -webkit-font-smoothing: antialiased; }
+        .header-title { font-size: 26pt; color: #061E4A; font-weight: 700; letter-spacing: -0.02em; }
+        .kpi-card { border-bottom: 3px solid #E2E8F0; transition: all 0.3s ease; }
+        .kpi-card:hover { border-bottom-color: #061E4A; }
+        .method-card { border: 1px solid #F1F5F9; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .method-card:hover { border-color: #3B82F6; box-shadow: 0 15px 30px -5px rgba(0,0,0,0.05); }
+        .status-dot { width: 8px; height: 8px; border-radius: 2px; display: inline-block; }
+        .status-dot.online { background: #10B981; box-shadow: 0 0 6px rgba(16,185,129,.4); }
+        .status-dot.offline { background: #EF4444; box-shadow: 0 0 6px rgba(239,68,68,.4); }
+    </style>
+</head>
+<body class="p-6 md:p-10 lg:p-14">
+
+<nav class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 border-b border-slate-100 pb-8">
+    <div>
+        <h1 class="header-title">시스템 상태</h1>
+        <p class="text-slate-500 font-medium mt-1 font-outfit uppercase tracking-tight text-xs">HEALTH MONITOR — Infrastructure Dashboard</p>
+    </div>
+    <div class="mt-6 md:mt-0 flex gap-6 items-center">
+        <div class="flex flex-col items-end">
+            <span class="text-[10px] text-slate-400 font-outfit uppercase tracking-widest">Status</span>
+            <div class="flex items-center text-emerald font-bold font-outfit text-sm" id="globalStatus"><span class="status-dot online mr-2"></span>CHECKING...</div>
+        </div>
+        <div class="h-10 w-px bg-slate-200"></div>
+        <button onclick="checkHealth()" class="font-outfit text-sm text-slate-400 border border-slate-200 rounded-sm px-4 py-2 hover:border-accent hover:text-accent transition">Refresh</button>
+    </div>
+</nav>
+
+<!-- KPI ROW -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12" id="kpiRow">
+    <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">등록 프로젝트</p><span class="text-4xl font-outfit font-bold text-navy" id="kDB">--</span></div>
+    <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">FAISS 벡터</p><span class="text-4xl font-outfit font-bold text-navy" id="kFaiss">--</span></div>
+    <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">KG 노드</p><span class="text-4xl font-outfit font-bold text-navy" id="kKG">--</span></div>
+    <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">LLM 모델</p><span class="text-lg font-outfit font-bold text-navy" id="kLLM">--</span></div>
+</section>
+
+<!-- 서비스 페이지 -->
+<h2 class="text-xl font-bold text-navy font-outfit uppercase tracking-wider mb-6">서비스 페이지</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+    <a href="/" class="method-card bg-white p-6 rounded-sm block"><span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-3">01. Main</span><h3 class="text-lg font-bold text-navy mb-2">AI 법률자문 챗봇</h3><p class="text-xs text-slate-500">3-Way RAG (FAISS + SQL + KG) 기반 질의응답</p></a>
+    <a href="/compare" class="method-card bg-white p-6 rounded-sm block"><span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-3">02. Analysis</span><h3 class="text-lg font-bold text-navy mb-2">판례 비교 분석기</h3><p class="text-xs text-slate-500">판례 비교 분석</p></a>
+    <a href="/map" class="method-card bg-white p-6 rounded-sm block"><span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-3">03. Spatial</span><h3 class="text-lg font-bold text-navy mb-2">판례 분포 지도</h3><p class="text-xs text-slate-500">106건 지리 시각화</p></a>
+    <a href="/predict" class="method-card bg-white p-6 rounded-sm block"><span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-3">04. Prediction</span><h3 class="text-lg font-bold text-navy mb-2">판결 예측 시뮬레이터</h3><p class="text-xs text-slate-500">조건부 통계 예측</p></a>
+    <a href="/report" class="method-card bg-white p-6 rounded-sm block"><span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-3">05. Reporting</span><h3 class="text-lg font-bold text-navy mb-2">AI 리포트 생성기</h3><p class="text-xs text-slate-500">AI 기반 PDF 보고서 생성</p></a>
+    <a href="/timeline" class="method-card bg-white p-6 rounded-sm block"><span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-3">06. Temporal</span><h3 class="text-lg font-bold text-navy mb-2">법리 타임라인</h3><p class="text-xs text-slate-500">Temporal shift analysis &amp; divergence</p></a>
+</div>
+
+<!-- API 엔드포인트 -->
+<h2 class="text-xl font-bold text-navy font-outfit uppercase tracking-wider mb-6">API 엔드포인트</h2>
+<div class="overflow-x-auto mb-12">
+    <table class="w-full text-sm">
+        <thead><tr class="bg-[#F8FAFC] text-left"><th class="p-3 font-outfit font-bold text-[10px] text-slate-400 uppercase tracking-widest">Method</th><th class="p-3 font-outfit font-bold text-[10px] text-slate-400 uppercase tracking-widest">Path</th><th class="p-3 font-outfit font-bold text-[10px] text-slate-400 uppercase tracking-widest">Description</th><th class="p-3 font-outfit font-bold text-[10px] text-slate-400 uppercase tracking-widest">Status</th></tr></thead>
+        <tbody id="epTable">
+            <tr class="border-b border-slate-50"><td class="p-3"><span class="bg-emerald/10 text-emerald font-outfit font-bold text-[10px] px-2 py-0.5 rounded-sm uppercase">GET</span></td><td class="p-3 font-mono text-accent text-xs">/</td><td class="p-3">AI Chatbot UI</td><td class="p-3" id="ep-root">--</td></tr>
+            <tr class="border-b border-slate-50"><td class="p-3"><span class="bg-warning/10 text-warning font-outfit font-bold text-[10px] px-2 py-0.5 rounded-sm uppercase">POST</span></td><td class="p-3 font-mono text-accent text-xs">/api/ask</td><td class="p-3">RAG Query</td><td class="p-3" id="ep-ask">--</td></tr>
+            <tr class="border-b border-slate-50"><td class="p-3"><span class="bg-emerald/10 text-emerald font-outfit font-bold text-[10px] px-2 py-0.5 rounded-sm uppercase">GET</span></td><td class="p-3 font-mono text-accent text-xs">/api/projects-list</td><td class="p-3">Project List</td><td class="p-3" id="ep-proj">--</td></tr>
+            <tr class="border-b border-slate-50"><td class="p-3"><span class="bg-warning/10 text-warning font-outfit font-bold text-[10px] px-2 py-0.5 rounded-sm uppercase">POST</span></td><td class="p-3 font-mono text-accent text-xs">/api/predict</td><td class="p-3">Verdict Prediction</td><td class="p-3" id="ep-predict">--</td></tr>
+            <tr class="border-b border-slate-50"><td class="p-3"><span class="bg-emerald/10 text-emerald font-outfit font-bold text-[10px] px-2 py-0.5 rounded-sm uppercase">GET</span></td><td class="p-3 font-mono text-accent text-xs">/api/health</td><td class="p-3">Health Check</td><td class="p-3" id="ep-health">--</td></tr>
+        </tbody>
+    </table>
+</div>
+
+<footer class="mt-16 border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+    <a href="https://www.ninetynine99.co.kr/" target="_blank" rel="noopener noreferrer" style="color:#BFBFBF;font-size:11pt;text-decoration:none;font-family:'Outfit',sans-serif">https://www.ninetynine99.co.kr/</a>
+    <span style="color:#BFBFBF;font-size:11pt;font-family:'Outfit',sans-serif">2026 &copy; All Right Reserved by Ninetynine Inc.</span>
+</footer>
+
+<script>
+async function checkHealth(){
+ try{
+  const t0=performance.now();const r=await fetch('/repair-law/api/health');const ms=Math.round(performance.now()-t0);
+  if(!r.ok)throw new Error('HTTP '+r.status);const d=await r.json();
+  document.getElementById('globalStatus').innerHTML='<span class="status-dot online mr-2"></span>OPERATIONAL ('+ms+'ms)';
+  document.getElementById('kDB').textContent=d.db_projects||'--';
+  document.getElementById('kFaiss').textContent=(d.faiss_vectors||0).toLocaleString();
+  document.getElementById('kKG').textContent=(d.graph_nodes||0).toLocaleString();
+  document.getElementById('kLLM').textContent=d.llm_model||'--';
+  checkEndpoint('ep-root','/');checkEndpoint('ep-proj','/api/projects-list');checkEndpoint('ep-health','/api/health');
+ }catch(e){document.getElementById('globalStatus').innerHTML='<span class="status-dot offline mr-2"></span>OFFLINE'}
+}
+async function checkEndpoint(id,path){
+ try{const r=await fetch(path);document.getElementById(id).innerHTML=`<span class="status-dot online"></span> ${r.status}`}
+ catch(e){document.getElementById(id).innerHTML='<span class="status-dot offline"></span> Error'}
+}
+checkHealth();setInterval(checkHealth,30000);
+</script>
+</body>
+</html>

@@ -1,0 +1,456 @@
+{
+  "project": {
+    "project_id": "P005",
+    "case_no": "2014가합5686",
+    "case_name": "손해배상(기)",
+    "project_name": "평리롯데캐슬아파트",
+    "location": "대구 서구 국채보상로 316",
+    "total_units": 1281,
+    "total_buildings": 17,
+    "use_approval_date": "2009-12-24",
+    "lawsuit_date": "2014-12-22",
+    "judgment_date": "2018-11-01",
+    "court_name": "대구지방법원 서부지원",
+    "court_division": "제1민사부"
+  },
+  "parties": [
+    {
+      "party_name": "평리롯데캐슬아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "이민철",
+      "law_firm": "법무법인 법여울",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.887
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "하석주",
+      "law_firm": "법무법인 효현",
+      "construction_scope": null,
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "김선덕",
+      "law_firm": "법무법인 효현",
+      "construction_scope": null,
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용2-5-1,2-25,2-30-1,2-70-1",
+      "work_type_major": "기타",
+      "work_type_detail": "비구조부 바닥 균열",
+      "location_category": "공용부분",
+      "defect_type": "균열",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용2-17",
+      "work_type_major": "마감",
+      "work_type_detail": "PS실 미장",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용2-22",
+      "work_type_major": "마감",
+      "work_type_detail": "뿜칠 두께 부족",
+      "location_category": "공용부분",
+      "defect_type": "부실시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용2-35",
+      "work_type_major": "전기",
+      "work_type_detail": "센서등",
+      "location_category": "공용부분",
+      "defect_type": "변경시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "변경시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용2-41",
+      "work_type_major": "조경",
+      "work_type_detail": "인터로킹 포장",
+      "location_category": "공용부분",
+      "defect_type": "변경시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "변경시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용2-54",
+      "work_type_major": "토목",
+      "work_type_detail": "옹벽 균열",
+      "location_category": "공용부분",
+      "defect_type": "균열",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용2-74",
+      "work_type_major": "토목",
+      "work_type_detail": "아스콘 포장",
+      "location_category": "공용부분",
+      "defect_type": "침하",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용2-114-1",
+      "work_type_major": "조경",
+      "work_type_detail": "우레탄 포장",
+      "location_category": "공용부분",
+      "defect_type": "부실시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용2-117",
+      "work_type_major": "소방",
+      "work_type_detail": "옥상문 자동개폐",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "오판",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "조경3-1",
+      "work_type_major": "조경",
+      "work_type_detail": "수목 식재",
+      "location_category": "공용부분",
+      "defect_type": "변경시공",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "변경시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "조경3-2~3-10",
+      "work_type_major": "조경",
+      "work_type_detail": "수목 보식",
+      "location_category": "공용부분",
+      "defect_type": "고사",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "조경3-26,3-27",
+      "work_type_major": "조경",
+      "work_type_detail": "수목 식재",
+      "location_category": "공용부분",
+      "defect_type": "변경시공",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "설계변경",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "조경3-34",
+      "work_type_major": "조경",
+      "work_type_detail": "수목 보식",
+      "location_category": "공용부분",
+      "defect_type": "부실시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유4-1",
+      "work_type_major": "마감",
+      "work_type_detail": "현관 바닥",
+      "location_category": "전유부분",
+      "defect_type": "부실시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유4-9",
+      "work_type_major": "마감",
+      "work_type_detail": "타일",
+      "location_category": "전유부분",
+      "defect_type": "변경시공",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유4-12",
+      "work_type_major": "마감",
+      "work_type_detail": "타일 뒷채움",
+      "location_category": "전유부분",
+      "defect_type": "부실시공",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유4-18",
+      "work_type_major": "마감",
+      "work_type_detail": "타일 들뜸",
+      "location_category": "전유부분",
+      "defect_type": "들뜸",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유4-19",
+      "work_type_major": "마감",
+      "work_type_detail": "싱크대 상판",
+      "location_category": "전유부분",
+      "defect_type": "균열",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      }
+    },
+    {
+      "defect_id": "전유4-20",
+      "work_type_major": "마감",
+      "work_type_detail": "거울",
+      "location_category": "전유부분",
+      "defect_type": "변색",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "자재불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유4-22",
+      "work_type_major": "마감",
+      "work_type_detail": "온돌마루",
+      "location_category": "전유부분",
+      "defect_type": "들뜸",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7
+      }
+    },
+    {
+      "defect_id": "전유4-33",
+      "work_type_major": "마감",
+      "work_type_detail": "결로 방지 단열",
+      "location_category": "전유부분",
+      "defect_type": "결로",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유4-35",
+      "work_type_major": "전기",
+      "work_type_detail": "센서등",
+      "location_category": "전유부분",
+      "defect_type": "변경시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용6-3",
+      "work_type_major": "토목",
+      "work_type_detail": "바닥 포장 구조",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전용7-1,7-2",
+      "work_type_major": "창호",
+      "work_type_detail": "방화유리/실리콘",
+      "location_category": "전유부분",
+      "defect_type": "부실시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "대구광역시 서구",
+      "warranty_year": "1년차",
+      "bond_amount": 1179234450,
+      "work_scope": "하자보수보증"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "대구광역시 서구",
+      "warranty_year": "2년차",
+      "bond_amount": 1179234450,
+      "work_scope": "하자보수보증"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "대구광역시 서구",
+      "warranty_year": "3년차",
+      "bond_amount": 1768851676,
+      "work_scope": "하자보수보증"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "대구광역시 서구",
+      "warranty_year": "5년차",
+      "bond_amount": 884425837,
+      "work_scope": "하자보수보증"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "대구광역시 서구",
+      "warranty_year": "10년차",
+      "bond_amount": 884425837,
+      "work_scope": "하자보수보증"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "롯데건설 주식회사",
+      "area_type": "공용부분(당초) 및 전유부분",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1282719683,
+      "repair_cost_adjusted": 897903778,
+      "joint_liability_amount": 186292921,
+      "final_liability_amount": 897903778
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초) 및 전유부분",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1003855515,
+      "repair_cost_adjusted": 702698860,
+      "joint_liability_amount": 186292921,
+      "final_liability_amount": 702698860
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 24,
+    "has_appendix_table": true,
+    "appendix_pages": "42-70",
+    "extraction_confidence": "high",
+    "extraction_notes": "판결문 쟁점 24건 추출"
+  }
+}

@@ -1,0 +1,512 @@
+﻿
+======================================================================
+  1. location_category (17->3)
+======================================================================
+
+  [怨듭슜遺遺? total=482
+    怨듭슜遺遺?                                                    381
+    怨듭슜/?꾩쑀                                                     60 << CHANGED
+    怨듭슜+?꾩쑀                                                     29 << CHANGED
+    怨듭슜遺遺??꾩쑀遺遺?                                                 6 << CHANGED
+    怨듭슜遺遺??꾩쑀遺遺?                                                 4 << CHANGED
+    ?꾩쑀+怨듭슜                                                      1 << CHANGED
+    怨듭슜遺遺??꾩쑀遺遺??ы븿)                                              1 << CHANGED
+
+  [湲고?] total=174
+    踰뺣━                                                       113 << CHANGED
+                                                              23 << CHANGED
+    ?꾩껜                                                        16 << CHANGED
+    ?대떦?놁쓬                                                      10 << CHANGED
+    湲고?                                                         8
+    怨듯넻                                                         2 << CHANGED
+    ?⑥???                                                       1 << CHANGED
+    遺??쒖꽕                                                       1 << CHANGED
+
+  [?꾩쑀遺遺? total=168
+    ?꾩쑀遺遺?                                                    167
+    ?꾩쑀遺遺??꾨?)                                                   1 << CHANGED
+
+======================================================================
+  2. location_sub (257->17)
+======================================================================
+
+  [湲곌퀎/?꾧린?? total=2
+    湲곌퀎??吏??                                                    1 << CHANGED
+    EV湲곌퀎??                                                     1 << CHANGED
+
+  [湲고?] total=265
+    湲고?                                                        41
+    ???                                                       24 << CHANGED
+                                                              23 << CHANGED
+    ?쒖쿃湲곌컙                                                      18 << CHANGED
+    誘몄옣                                                         9 << CHANGED
+    梨꾧텒?묐룄                                                       8 << CHANGED
+    ??쇨났媛?                                                      7 << CHANGED
+    遺媛媛移섏꽭                                                      7 << CHANGED
+    ?좊낫??                                                       5 << CHANGED
+    ?꾩옣                                                         5 << CHANGED
+    ?⑥?                                                         4 << CHANGED
+    蹂댁“李멸?                                                       4 << CHANGED
+    ?쒓났??梨낆엫                                                     3 << CHANGED
+    ?섏옄?먯젙湲곗?                                                     3 << CHANGED
+    ?몃Т鍮??곗젙                                                     3 << CHANGED
+    以怨듬룄硫??댁뿭??                                                  3 << CHANGED
+    ?⑥뿴                                                         3 << CHANGED
+    ?듭떊                                                         3 << CHANGED
+    援ъ“泥?                                                       2 << CHANGED
+    ?좊낫????ぉ                                                     2 << CHANGED
+    蹂댁닔鍮??곗젙                                                     2 << CHANGED
+    媛??꾩튂                                                       2 << CHANGED
+    鍮꾩슜?곗젙                                                       2 << CHANGED
+    梨꾧텒?먮???                                                     2 << CHANGED
+    ?뱀궗?먯쟻寃?                                                     2 << CHANGED
+    諛곌?                                                         2 << CHANGED
+    ?ㅻ퉬                                                         2 << CHANGED
+    留덇컧                                                         2 << CHANGED
+    怨듭궗鍮?援ъ꽦                                                     2 << CHANGED
+    梨낆엫援ъ“                                                       2 << CHANGED
+    洹좎뿴                                                         2 << CHANGED
+    諛붾떏?꾩옣                                                       2 << CHANGED
+    ??댁떆??                                                      2 << CHANGED
+    ?꾧린                                                         2 << CHANGED
+    ?섏옄?먮떒湲곗?                                                     2 << CHANGED
+    二쇱텧?낃뎄                                                       1 << CHANGED
+    吏??                                                        1 << CHANGED
+    吏?쁏IT                                                      1 << CHANGED
+    ?꾨줈??                                                       1 << CHANGED
+    ?ㅼ쇅湲곗떎                                                       1 << CHANGED
+    媛곷룞 踰쎌껜/泥쒖옣                                                   1 << CHANGED
+    ?λ궡 ?뚰솕?꾪븿                                                    1 << CHANGED
+    106??寃쎈줈????                                                1 << CHANGED
+    媛?遺???λ궡?뚰솕??                                                1 << CHANGED
+    ?쇰???EPS/TPS                                                1 << CHANGED
+    踰쎌껜쨌泥쒖옣                                                      1 << CHANGED
+    誘몄긽                                                         1 << CHANGED
+    ?뺤빟?ы빆                                                       1 << CHANGED
+    ?쇰줈??踰쎌껜                                                     1 << CHANGED
+    ?ㅼ닔 ??ぉ                                                      1 << CHANGED
+    吏?쁏IT 踰쎌껜                                                   1 << CHANGED
+    二쇰?怨듬룞?쒖꽕 怨⑦봽?대읇                                                1 << CHANGED
+    媛???E/V?                                                   1 << CHANGED
+    諛붾떏/踰쎌껜                                                      1 << CHANGED
+    媛???                                                       1 << CHANGED
+    ?쒓났??梨낆엫 洹쇨굅                                                  1 << CHANGED
+    遺媛媛移섏꽭 怨듭젣                                                   1 << CHANGED
+    ?뚯넚?붽굔                                                       1 << CHANGED
+    ?뚯깮硫댁콉                                                       1 << CHANGED
+    ?멸툑怨듭젣                                                       1 << CHANGED
+    吏묓빀嫄대Ъ踰?                                                     1 << CHANGED
+    ?곴퀬??                                                       1 << CHANGED
+    ?꾨룞 ?ㅽ봽留곹겢??諛곌?                                                1 << CHANGED
+    湲곌퀎쨌?꾧린?ㅻ퉬                                                    1 << CHANGED
+    蹂댁쬆?ш퀬                                                       1 << CHANGED
+    ????꾩닔                                                      1 << CHANGED
+    梨꾧텒?묐룄 ?⑤젰                                                    1 << CHANGED
+    踰쎌껜/泥쒖젙                                                      1 << CHANGED
+    蹂댁쬆湲??낅┰                                                     1 << CHANGED
+    遺?쒖냼?⑹쓽                                                      1 << CHANGED
+    ?쒓났??硫댁콉                                                     1 << CHANGED
+    ?꾧린?ㅻ퉬                                                       1 << CHANGED
+    ?뚯젣湲곗쟻寃?                                                     1 << CHANGED
+    蹂댁쬆 以묒꺽                                                      1 << CHANGED
+    ?꾪듃??                                                       1 << CHANGED
+    洹좎뿴蹂댁닔                                                       1 << CHANGED
+    ?⑥뿴/寃곕줈                                                      1 << CHANGED
+    蹂댁쬆湲??꾩슜                                                     1 << CHANGED
+    蹂댁쬆                                                         1 << CHANGED
+    ?덈꽕?몄썙??                                                     1 << CHANGED
+    留덉씠?덉뒪?듭뀡                                                     1 << CHANGED
+    李쏀샇                                                         1 << CHANGED
+    ?곴?                                                         1 << CHANGED
+    蹂몄븞?꾪빆蹂                                                      1 << CHANGED
+    蹂댁쬆援ъ“                                                       1 << CHANGED
+    ?ㅺ퀎?꾩꽌 ?곗꽑?쒖쐞                                                  1 << CHANGED
+    諛붾떏                                                         1 << CHANGED
+    誘몄옣/?⑤룎                                                      1 << CHANGED
+    ?ㅺ퀎?꾩꽌                                                       1 << CHANGED
+    ?뚯깮?덉감                                                       1 << CHANGED
+    ?좏긽醫낅즺                                                       1 << CHANGED
+    蹂댁쬆梨낆엫                                                       1 << CHANGED
+    肉쒖튌                                                         1 << CHANGED
+
+  [?⑥?議곌꼍] total=61
+    ?⑥???                                                      28 << CHANGED
+    議곌꼍                                                        14 << CHANGED
+    ?⑥? ??議곌꼍                                                   12 << CHANGED
+    ?⑥???議곌꼍                                                     3 << CHANGED
+    ?⑥? 議곌꼍                                                      2 << CHANGED
+    ?⑥? ??                                                      1 << CHANGED
+    ?⑥????좊ぉ쨌議곌꼍                                                  1 << CHANGED
+
+  [諛쒖퐫?? total=17
+    諛쒖퐫??                                                       6
+    ?뺤떎/諛쒖퐫??                                                    4 << CHANGED
+    ?뺤떎쨌諛쒖퐫??                                                    2 << CHANGED
+    吏?쁏IT쨌二쇱감?Β룹슃?ㅒ룸컻肄붾땲                                           1 << CHANGED
+    吏?쁏IT쨌?뺤떎쨌諛쒖퐫??                                              1 << CHANGED
+    諛쒖퐫?댟룹꽭?곸떎쨌??쇨났媛?                                              1 << CHANGED
+    EV?/諛쒖퐫??諛붾떏                                                 1 << CHANGED
+    吏?쁏IT/?뺤떎/諛쒖퐫??                                              1 << CHANGED
+
+  [諛⑹닔] total=1
+    ?곗닔                                                         1 << CHANGED
+
+  [蹂듬룄/怨꾨떒?? total=46
+    怨꾨떒??                                                      17 << CHANGED
+    怨꾨떒?ㅒ텲V?                                                    5 << CHANGED
+    媛곷룞 怨꾨떒??EV?                                                 3 << CHANGED
+    怨꾨떒??EV?                                                    2 << CHANGED
+    怨꾨떒??E/V?                                                   2 << CHANGED
+    怨꾨떒??EV?/?뺤떎/諛쒖퐫??                                            2 << CHANGED
+    怨꾨떒??蹂듬━?쒖꽕                                                   1 << CHANGED
+    EPS??怨꾨떒???꾧?                                                1 << CHANGED
+    怨꾨떒??吏??諛쒖퐫??                                                1 << CHANGED
+    ?꾧?/??쇨났媛?怨꾨떒??                                               1 << CHANGED
+    怨꾨떒??EV?/諛쒖퐫??                                               1 << CHANGED
+    怨꾨떒?ㅒ텲/V?                                                   1 << CHANGED
+    EV?쨌怨꾨떒??                                                   1 << CHANGED
+    怨꾨떒??342媛?+?꾧?(375媛?+??쇨났媛?750媛?=1,467媛?                      1 << CHANGED
+    媛곷룞 ?밴컯湲고?/怨꾨떒??                                               1 << CHANGED
+    怨꾨떒??諛쒖퐫??                                                   1 << CHANGED
+    怨꾨떒??EV? 踰쎌껜                                                 1 << CHANGED
+    怨꾨떒??EV?/蹂듬룄                                                 1 << CHANGED
+    怨꾨떒??E/V? 李쏀샇                                                1 << CHANGED
+    怨꾨떒???꾧?臾???쇨났媛?                                              1 << CHANGED
+    EV?/怨꾨떒???뺤떎                                                 1 << CHANGED
+
+  [遺??쒖꽕] total=10
+    遺꾩뼇??吏??                                                    5 << CHANGED
+    遺??쒖꽕                                                       1
+    ?꾨줈?걔룹＜異쒖엯援?룸???쒖꽕                                              1 << CHANGED
+    ?좎떆怨듯썑遺꾩뼇                                                     1 << CHANGED
+    遺꾩뼇???쒓났??寃몄뾽                                                 1 << CHANGED
+    遺꾩뼇??吏곸젒梨낆엫                                                   1 << CHANGED
+
+  [?몃??대?] total=150
+    ?몃??대?                                                      64
+    諛⑹닔                                                        28 << CHANGED
+    ?몃? ?뺤떎                                                      6 << CHANGED
+    諛⑺솕臾?                                                       6 << CHANGED
+    ?몃? ??쇨났媛?                                                   4 << CHANGED
+    ?몃??대?/?꾩껜??                                                  3 << CHANGED
+    ??쇨났媛?諛⑺솕臾?                                                  3 << CHANGED
+    媛곸꽭?                                                        2 << CHANGED
+    ?몃? 二쇰갑                                                      2 << CHANGED
+    ?뚮갑                                                         2 << CHANGED
+    諛⑺솕                                                         2 << CHANGED
+    愿由щ룞/?몃??대?                                                   1 << CHANGED
+    ?몃? 李쏀샇/?몃꼍/諛쒖퐫??                                              1 << CHANGED
+    二쇰갑                                                         1 << CHANGED
+    媛곸꽭? 泥쒖젙                                                     1 << CHANGED
+    ?몃? ?뺤떎/諛쒖퐫??                                                 1 << CHANGED
+    EV?/怨꾨떒???몃?                                                 1 << CHANGED
+    媛곷룞 ?쒕갑쨌湲됲깢 ?낆긽愿                                               1 << CHANGED
+    諛⑹닔痢??꾨컲                                                     1 << CHANGED
+    ???몃? ?ㅽ봽留곹겢??諛곌?                                              1 << CHANGED
+    吏?쁏IT ?몃꼍쨌?몃? ?뺤떎                                             1 << CHANGED
+    ?몃? ??鍮뚰듃??湲곌린                                                1 << CHANGED
+    ?몃? ?뺤떎쨌嫄곗떎                                                   1 << CHANGED
+    ?몃? ?뺤떎 泥쒖옣                                                   1 << CHANGED
+    遺??쒖꽕쨌?몃? 泥쒖옣                                                 1 << CHANGED
+    媛??몃?                                                       1 << CHANGED
+    媛??몃? ??쇨났媛?                                                 1 << CHANGED
+    二쇰갑 媛??                                                     1 << CHANGED
+    2怨듦뎄 ?꾨? 432?몃?                                               1 << CHANGED
+    ?몃꼍 諛??몃? ?대?                                                 1 << CHANGED
+    嫄곗떎 ?꾪듃??                                                    1 << CHANGED
+    嫄곗떎/移⑥떎/二쇰갑 諛붾떏                                                1 << CHANGED
+    ?뚮갑?쒖꽕/?대┛?댁쭛                                                  1 << CHANGED
+    ?몃? ??                                                      1 << CHANGED
+    ?밴컯濡?怨꾨떒/?몃??뺤떎                                                1 << CHANGED
+    ???몃?                                                       1 << CHANGED
+    遺?蹂듬━?쒖꽕/?몃? ?뺤떎                                               1 << CHANGED
+    怨꾨떒??諛⑺솕臾?                                                   1 << CHANGED
+    ?꾨쭑諛⑹닔/?먰룺??誘몄옣                                                1 << CHANGED
+
+  [?쒓났?ъ쭅?묒콉?? total=21
+    ?쒓났??吏곸젒梨낆엫                                                  21 << CHANGED
+
+  [?섎━踰좎씠?? total=7
+    ?섎━踰좎씠?고?                                                     2 << CHANGED
+    ?밴컯湲캰IT                                                     1 << CHANGED
+    媛곷룞 EV?                                                     1 << CHANGED
+    EV? EPS/TPS??                                              1 << CHANGED
+    EV? ?묒닔湲고븿                                                   1 << CHANGED
+    EV?/遺??쒖꽕                                                   1 << CHANGED
+
+  [?μ긽] total=27
+    ?ν깙                                                         7 << CHANGED
+    ?μ긽                                                         4
+    ?뺤떎/吏???μ긽                                                   2 << CHANGED
+    媛곷룞 ?μ긽/?ν깙                                                   2 << CHANGED
+    ?뺤떎/?μ긽/諛쒖퐫??                                                 1 << CHANGED
+    ?μ긽/怨듭쨷?뺤썝/?⑥?                                                 1 << CHANGED
+    吏遺??μ긽                                                      1 << CHANGED
+    媛곷룞 吏遺뺤링 HALL                                                1 << CHANGED
+    ?μ긽 寃쎌궗吏遺?                                                   1 << CHANGED
+    媛곷룞쨌愿由щ룞 ?μ긽                                                  1 << CHANGED
+    ?μ긽쨌諛쒖퐫?댟룹슃??                                                 1 << CHANGED
+    ?μ긽/PIT/二쇱감???뺤떎/諛쒖퐫??                                         1 << CHANGED
+    吏?쁏IT/遺??쒖꽕/二쇱감???μ긽/?뺤떎                                       1 << CHANGED
+    ?μ긽 諛붾떏/踰쎌껜                                                   1 << CHANGED
+    媛곷룞/?μ긽/?뺤떎                                                   1 << CHANGED
+    ?μ긽/?ㅻ퉬                                                      1 << CHANGED
+
+  [?몃꼍] total=67
+    ?몃꼍                                                        34
+    媛곷룞 ?몃꼍                                                      8 << CHANGED
+    ?몃꼍洹좎뿴                                                       6 << CHANGED
+    ?몃꼍/?ν깙                                                      4 << CHANGED
+    媛????몃꼍                                                     4 << CHANGED
+    ?몃꼍/?ν깙/怨꾨떒??                                                 1 << CHANGED
+    怨꾨떒???몃꼍                                                     1 << CHANGED
+    媛곷룞 ?몃꼍쨌?μ긽쨌?ν깙                                                1 << CHANGED
+    ?μ긽쨌?ν깙쨌?몃꼍                                                   1 << CHANGED
+    媛곷룞 ?몃꼍쨌怨꾨떒?ㅒ룹쿇?Β룸꼍泥는룸컮??                                        1 << CHANGED
+    ?μ긽쨌?몃꼍쨌怨꾨떒??                                                 1 << CHANGED
+    ?몃꼍/?ν깙 ?대젰踰승룸퉬?대젰踰?                                            1 << CHANGED
+    媛곷룞 ?몃꼍/?μ긽/怨꾨떒??吏?쁏IT/二쇱감??                                    1 << CHANGED
+    ?몃꼍/?μ긽/?ν깙                                                   1 << CHANGED
+    ?몃꼍/?대꼍                                                      1 << CHANGED
+    ?몃꼍?앹옱                                                       1 << CHANGED
+
+  [?꾩껜] total=24
+    ?꾩껜                                                        23
+    ?대떦 ?섏옄 ?꾩껜                                                   1 << CHANGED
+
+  [吏?섏＜李⑥옣] total=93
+    吏?섏＜李⑥옣                                                     32
+    吏?섏링                                                       29 << CHANGED
+    吏?섏＜李⑥옣 泥쒖젙                                                   2 << CHANGED
+    ?몃꼍/?μ긽/?ν깙/怨꾨떒??吏?섏＜李⑥옣                                         2 << CHANGED
+    吏?섏＜李⑥옣?곷?                                                    1 << CHANGED
+    吏?섏＜李⑥옣/蹂듬━?쒖꽕                                                 1 << CHANGED
+    吏?섏＜李⑥옣/PIT/湲곌퀎???뺤떎                                           1 << CHANGED
+    吏?섏＜李⑥옣 ?듯뻾濡?                                                 1 << CHANGED
+    吏?섏＜李⑥옣/PIT/湲곌퀎??                                             1 << CHANGED
+    ?몃꼍/?μ긽/怨꾨떒??吏?섏링                                              1 << CHANGED
+    媛곷룞/吏?섏＜李⑥옣                                                   1 << CHANGED
+    吏?섏＜李⑥옣 ?몃젋移?                                                 1 << CHANGED
+    吏?섏＜李⑥옣쨌PIT쨌而ㅻ??덊떚??                                           1 << CHANGED
+    ?μ긽쨌?μ쇅怨듦컙쨌吏?섏＜李⑥옣 ?곷?                                           1 << CHANGED
+    媛곷룞쨌吏?섏＜李⑥옣 ?뚰솕?꾪븿                                              1 << CHANGED
+    吏?섏＜李⑥옣쨌湲곌퀎?ㅒ룸컻?꾧린??                                            1 << CHANGED
+    吏?섏＜李⑥옣쨌諛쒖쟾湲곗떎쨌??섏“쨌?뚰봽??                                        1 << CHANGED
+    吏?섏＜李⑥옣쨌?쇳듃 踰쎌껜                                                1 << CHANGED
+    吏?섏＜李⑥옣 吏??痢?                                                1 << CHANGED
+    吏?섏＜李⑥옣 泥쒖옣 ??                                                1 << CHANGED
+    怨꾨떒??吏?섏＜李⑥옣/諛쒖퐫???뺤떎                                           1 << CHANGED
+    吏?섏＜李⑥옣 諛붾떏                                                   1 << CHANGED
+    1怨듦뎄 媛??쇑룹??섏＜李⑥옣                                              1 << CHANGED
+    吏?섏＜李⑥옣/怨꾨떒??                                                 1 << CHANGED
+    ?멸났吏諛?吏?섏＜李⑥옣 ?곷?)                                             1 << CHANGED
+    媛????몃꼍/吏?섏＜李⑥옣/?밸꼍                                            1 << CHANGED
+    吏?섏＜李⑥옣 泥쒖옣                                                   1 << CHANGED
+    吏?섏＜李⑥옣/遺?띿떎/怨꾨떒???뺤떎                                           1 << CHANGED
+    吏?섏＜李⑥옣/?꾨줈??EV PIT                                           1 << CHANGED
+    EV湲곌퀎??吏?섏＜李⑥옣/怨꾨떒??                                           1 << CHANGED
+    怨꾨떒??EV PIT/吏?섏＜李⑥옣/?뺤떎/諛쒖퐫??                                   1 << CHANGED
+    吏?섏＜李⑥옣/?μ긽/?뺤떎                                                1 << CHANGED
+
+  [?섏옄?곗젙湲곗?] total=3
+    ?섏옄蹂댁닔鍮??곗젙                                                   3 << CHANGED
+
+  [?대떦?놁쓬] total=10
+    ?대떦?놁쓬                                                      10
+
+  [?붿옣???뺤떎] total=20
+    ?뺤떎 踰쎌껜                                                      9 << CHANGED
+    ?뺤떎                                                         8 << CHANGED
+    ?뺤떎/遺?蹂듬━?쒖꽕                                                  1 << CHANGED
+    ?뺤떎쨌怨듭슜 踰쎌껜                                                   1 << CHANGED
+    ?뺤떎 諛붾떏/怨듭슜遺                                                  1 << CHANGED
+
+======================================================================
+  3. work_type_major (48->11)
+======================================================================
+
+  [嫄댁텞] total=146
+    嫄댁텞/???                                                    28 << CHANGED
+    嫄댁텞/援ъ“                                                     26 << CHANGED
+    嫄댁텞                                                        23
+    援ъ“                                                        16 << CHANGED
+    嫄댁텞/誘몄옣                                                     11 << CHANGED
+    嫄댁텞/?꾩옣                                                      7 << CHANGED
+    嫄댁텞/諛⑺솕                                                      7 << CHANGED
+    嫄댁텞/?ㅺ퀎                                                      4 << CHANGED
+    嫄댁텞/留덇컧                                                      4 << CHANGED
+    嫄댁텞/洹좎뿴                                                      4 << CHANGED
+    嫄댁텞/?앹옱                                                      3 << CHANGED
+    嫄댁텞/諛붾떏                                                      3 << CHANGED
+    嫄댁텞/?⑥뿴                                                      2 << CHANGED
+    嫄댁텞/李쏀샇                                                      2 << CHANGED
+    諛⑺솕                                                         1 << CHANGED
+    嫄댁텞/諛⑹닔                                                      1 << CHANGED
+    嫄댁텞/?덉쟾                                                      1 << CHANGED
+    嫄댁텞/?ㅻ퉬                                                      1 << CHANGED
+    嫄댁텞/?뚮갑                                                      1 << CHANGED
+    嫄댁텞/湲고?                                                      1 << CHANGED
+
+  [湲곌퀎?ㅻ퉬] total=40
+    ?ㅻ퉬                                                        20 << CHANGED
+    湲곌퀎?ㅻ퉬                                                      10
+    湲곌퀎                                                         7 << CHANGED
+    湲곌퀎/?꾧린                                                      1 << CHANGED
+    ?ㅻ퉬/湲곌퀎                                                      1 << CHANGED
+    ?ㅻ퉬/諛곌?                                                      1 << CHANGED
+
+  [湲고?] total=188
+    踰뺣━                                                       110 << CHANGED
+    湲고?                                                        72
+    媛꾩젒鍮?                                                       2 << CHANGED
+    湲고?(鍮꾩슜)                                                     2 << CHANGED
+    怨듯넻                                                         1 << CHANGED
+    踰뺣━/鍮꾩슜                                                      1 << CHANGED
+
+  [?⑥뿴] total=11
+    ?⑥뿴                                                        11
+
+  [留덇컧] total=172
+    留덇컧                                                       164
+    李쏀샇                                                         4 << CHANGED
+    ?꾩옣                                                         2 << CHANGED
+    ???                                                        2 << CHANGED
+
+  [諛⑹닔] total=97
+    諛⑹닔                                                        96
+    諛⑹닔/?⑥뿴                                                      1 << CHANGED
+
+  [?뚮갑] total=23
+    ?뚮갑                                                        18
+    ?뚮갑/?덉쟾                                                      5 << CHANGED
+
+  [?꾧린] total=24
+    ?꾧린                                                        18
+    ?꾧린/?듭떊                                                      6 << CHANGED
+
+  [議곌꼍] total=59
+    議곌꼍                                                        59
+
+  [泥좉렐肄섑겕由ы듃] total=45
+    泥좉렐肄섑겕由ы듃                                                    45
+
+  [?좊ぉ] total=19
+    ?좊ぉ                                                        17
+    ?좊ぉ/諛곗닔                                                      1 << CHANGED
+    ?좊ぉ/?곗닔                                                      1 << CHANGED
+
+======================================================================
+  4. defect_type (41->13)
+======================================================================
+
+  [寃곕줈] total=6
+    寃곕줈                                                         6
+
+  [怨좎궗] total=13
+    怨좎궗                                                        10
+    議곌꼍                                                         3 << CHANGED
+
+  [洹쒓꺽遺덈웾] total=13
+    洹쒓꺽遺덈웾                                                      13
+
+  [洹좎뿴] total=46
+    洹좎뿴                                                        46
+
+  [湲고?] total=86
+    湲고?                                                        62
+    ?쒖쿃湲곌컙                                                       3 << CHANGED
+    ?ㅻ쑙                                                         3 << CHANGED
+    ?ㅺ퀎遺덈웾                                                       3 << CHANGED
+    遺??                                                        2 << CHANGED
+    媛꾩젒鍮?                                                       2 << CHANGED
+    鍮꾩슜?곗젙                                                       2 << CHANGED
+    ?ъ쭏遺덈웾                                                       1 << CHANGED
+    ?먭린臾쇰갑移?                                                     1 << CHANGED
+    ?좎“移?                                                       1 << CHANGED
+    踰뺢퇋?꾨컲                                                       1 << CHANGED
+    ?꾨?猷?                                                       1 << CHANGED
+    蹂??                                                        1 << CHANGED
+    ?ㅺ퀎蹂寃?                                                      1 << CHANGED
+    ?ㅺ퀎???섏옄                                                     1 << CHANGED
+    ?ㅺ퀎                                                         1 << CHANGED
+
+  [?꾩닔] total=8
+    諛⑹닔                                                         8 << CHANGED
+
+  [誘몄떆怨? total=125
+    誘몄떆怨?                                                     124
+    誘몄떆怨?蹂寃쎌떆怨?                                                  1 << CHANGED
+
+  [蹂寃쎌떆怨? total=43
+    蹂寃쎌떆怨?                                                     43
+
+  [蹂댁닔鍮꾩궛?? total=1
+    蹂댁닔鍮꾩궛??                                                     1
+
+  [?ㅺ퀎?섏옄] total=2
+    ?ㅺ퀎?섏옄                                                       2
+
+  [?쒓났遺덈웾] total=203
+    遺?ㅼ떆怨?                                                    160 << CHANGED
+    ?쒓났遺덈웾                                                      31
+    留덇컧                                                         3 << CHANGED
+    ?⑥뿴                                                         3 << CHANGED
+    ?뚯넀                                                         2 << CHANGED
+    湲곕뒫遺덈웾                                                       2 << CHANGED
+    移⑦븯                                                         1 << CHANGED
+    ?꾩튂遺덈웾                                                       1 << CHANGED
+
+  [?먯옱遺덈웾] total=3
+    ?먯옱遺덈웾                                                       2
+    ?쒗뭹遺덈웾                                                       1 << CHANGED
+
+  [?대떦?놁쓬] total=11
+    ?대떦?놁쓬                                                       9
+    湲곌컙 寃쎄낵                                                      1 << CHANGED
+    醫낇빀                                                         1 << CHANGED
+
+======================================================================
+  5. bond_type (38->2)
+======================================================================
+
+  [?섏옄蹂댁닔蹂댁쬆] total=435
+    ?섏옄蹂댁닔蹂댁쬆(2??                                                61 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(5??                                                61 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(10??                                               61 << CHANGED
+                                                              60 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(3??                                                60 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆                                                    32
+    ?섏옄蹂댁닔蹂댁쬆??                                                  25 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(1??                                                23 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(4??                                                20 << CHANGED
+    怨듬룞二쇳깮?섏옄蹂댁쬆湲?                                                 5 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(1?꾩감)                                                1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(2?꾩감)                                                1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(3?꾩감)                                                1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(4?꾩감)                                                1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(5?꾩감)                                                1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(10?꾩감)                                               1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(3?? 4?꾩감 ?ы븿)                                         1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(1~10??                                              1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(遺덈챸)                                                 1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(1??留덇컧怨듭궗)                                            1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(2???吏議곗꽦怨듭궗??                                         1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(3??吏?뺣컦湲곗큹??                                          1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(4??泥좉렐肄섑겕由ы듃,吏遺뺣컦諛⑹닔)                                    1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(5??蹂?諛붾떏,吏遺?                                         1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(10??湲곕뫁,?대젰踰?                                         1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(2??_4釉붾줉?⑹궛                                           1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(3??_4釉붾줉?⑹궛                                           1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(5??_4釉붾줉?⑹궛                                           1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆(10??_4釉붾줉?⑹궛                                          1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆_濡?뜲(2??                                              1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆_濡?뜲(3??                                              1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆_濡?뜲(5??                                              1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆_濡?뜲(10??                                             1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆_?쒖쁺(2??                                              1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆_?쒖쁺(3??                                              1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆_?쒖쁺(5??                                              1 << CHANGED
+    ?섏옄蹂댁닔蹂댁쬆_?쒖쁺(10??                                             1 << CHANGED
+
+  [?섏옄蹂댁쬆蹂댄뿕] total=5
+    ?섏옄蹂댁쬆蹂댄뿕利앷텒                                                   5 << CHANGED

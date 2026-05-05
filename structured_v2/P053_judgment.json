@@ -1,0 +1,80 @@
+{
+  "project": {
+    "project_id": "P053",
+    "case_no": "2019가합103637",
+    "case_name": "손해배상(기)",
+    "project_name": "래미안해운대아파트",
+    "location": "부산 해운대구",
+    "total_units": null,
+    "total_buildings": null,
+    "use_approval_date": null,
+    "lawsuit_date": "2019-06-13",
+    "judgment_date": "2023-08-09",
+    "court_name": "부산지방법원",
+    "court_division": null,
+    "court_name_raw": "부산지방법원 동부지원"
+  },
+  "parties": [
+    {
+      "party_name": "래미안해운대아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": null,
+      "law_firm": null,
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "삼성물산 주식회사(+대우건설3차합병)",
+      "party_role": "피고_시공사",
+      "representative": null,
+      "law_firm": null,
+      "construction_scope": "시공사",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "contractor_group": "대우건설"
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증사",
+      "representative": null,
+      "law_firm": null,
+      "construction_scope": "하자보수보증",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증",
+      "guarantor_group": "주택도시보증공사"
+    }
+  ],
+  "defect_items": [],
+  "warranty_bonds": [],
+  "liability_aggregation": [
+    {
+      "responsible_party": "삼성물산+대우건설3차(공동)",
+      "area_type": "전체",
+      "warranty_year": "전체",
+      "repair_cost_subtotal": null,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": 1188764652,
+      "final_liability_amount": 1188764652,
+      "notes": "주문: 공동 1,188,764,652원"
+    },
+    {
+      "responsible_party": "주택도시보증공사(보증)",
+      "area_type": "사용검사 후",
+      "warranty_year": "보증기간별",
+      "repair_cost_subtotal": null,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": 450043835,
+      "final_liability_amount": 569851920,
+      "notes": "공동 450,043,835원 + 단독 119,808,085원 = 합계 569,851,920원. 소송비용 원고40%"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 0,
+    "has_appendix_table": true,
+    "appendix_pages": "별지",
+    "extraction_confidence": "low",
+    "extraction_notes": "OCR 품질 저(문자 깨짐 심각). 주문에서 금액만 추출 가능. 청구 1,860,669,666원→인용 1,188,764,652원(인용률 약64%)"
+  }
+}

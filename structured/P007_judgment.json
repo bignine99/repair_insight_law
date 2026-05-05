@@ -1,0 +1,334 @@
+{
+  "project": {
+    "project_id": "P007",
+    "case_no": "2014가합52624",
+    "case_name": "하자보수에 갈음하는 손해배상 등",
+    "project_name": "정관신도시롯데캐슬1차 아파트",
+    "location": "부산 기장군 정관면 정관3로 52",
+    "total_units": 761,
+    "total_buildings": 17,
+    "use_approval_date": "2008-11-27",
+    "lawsuit_date": null,
+    "judgment_date": "2016-10-13",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제47민사부"
+  },
+  "parties": [
+    {
+      "party_name": "정관신도시롯데캐슬입주자대표회의",
+      "party_role": "원고",
+      "representative": "홍재연",
+      "law_firm": null,
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.8663
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "김치현",
+      "law_firm": "법무법인 민주",
+      "construction_scope": null,
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "김선덕",
+      "law_firm": "법무법인 민주",
+      "construction_scope": null,
+      "liability_ratio": 0.7,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용11-5,11-6,12-2,전유11-1,11-2",
+      "work_type_major": "방수",
+      "work_type_detail": "시멘트 액체방수",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "defect_type": "변경시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "준공도면상 방수 두께 명시 없고 기능상 지장 미입증"
+      }
+    },
+    {
+      "defect_id": "전유11-4,11-5",
+      "work_type_major": "마감",
+      "work_type_detail": "벽타일 바탕몰탈 및 뒤채움",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "재료비 차액만 인정"
+      }
+    },
+    {
+      "defect_id": "공용8-9,10-12",
+      "work_type_major": "조경",
+      "work_type_detail": "조경식재 및 잔디",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "고사",
+      "warranty_year": "1년차",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "피고 기이행 추가식재분 공제"
+      }
+    },
+    {
+      "defect_id": "공용1-1",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "외벽 층간 균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "defect_type": "균열",
+      "warranty_year": "1년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "미세균열도 장기 방치시 철근 부식 초래"
+      }
+    },
+    {
+      "defect_id": "공용7-12",
+      "work_type_major": "설비",
+      "work_type_detail": "소방용 연결 송수구",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "화단 속 설치로 소방차 접근 곤란"
+      }
+    },
+    {
+      "defect_id": "공용10-13",
+      "work_type_major": "방수",
+      "work_type_detail": "지하 PIT 벽체 방수",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "단면상세도에 방수 표기 있음"
+      }
+    },
+    {
+      "defect_id": "공용13-1",
+      "work_type_major": "마감",
+      "work_type_detail": "PIT 벽체 면처리",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "콘크리트 수명 단축 방지 위해 면처리 필요"
+      }
+    },
+    {
+      "defect_id": "전유7-2",
+      "work_type_major": "창호",
+      "work_type_detail": "방충망",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "부실시공",
+      "warranty_year": "1년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "시공 과실이나 입주자 부주의 확대 가능성 고려"
+      }
+    },
+    {
+      "defect_id": "공용10-17,11-4,11-7,11-8",
+      "work_type_major": "방수",
+      "work_type_detail": "보호몰탈 및 상이시공",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "변경시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "6mm 보호몰탈 기준 차액만 인정"
+      }
+    },
+    {
+      "defect_id": "공용10-3",
+      "work_type_major": "도장",
+      "work_type_detail": "무늬코트 상도",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "뿜칠 공법 기준 보수비 감액"
+      }
+    },
+    {
+      "defect_id": "공용11-14",
+      "work_type_major": "설비",
+      "work_type_detail": "CCTV",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "기타",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "사각지대 없는 CCTV 설치 의무 없음"
+      }
+    },
+    {
+      "defect_id": "전유10-2",
+      "work_type_major": "마감",
+      "work_type_detail": "싱크대 하부 벽체",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.7,
+        "cause_note": "에폭시 칠 기준 보수비 적정"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "정관신도시롯데캐슬입주자대표회의",
+      "warranty_year": "1년차",
+      "bond_period_start": "2008-11-27",
+      "bond_period_end": "2009-11-26",
+      "bond_amount": 999831457,
+      "work_scope": "하자담보책임기간(1년)"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "정관신도시롯데캐슬입주자대표회의",
+      "warranty_year": "2년차",
+      "bond_period_start": "2008-11-27",
+      "bond_period_end": "2010-11-26",
+      "bond_amount": 999831457,
+      "work_scope": "하자담보책임기간(2년)"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "정관신도시롯데캐슬입주자대표회의",
+      "warranty_year": "3년차",
+      "bond_period_start": "2008-11-27",
+      "bond_period_end": "2011-11-26",
+      "bond_amount": 1499747187,
+      "work_scope": "하자담보책임기간(3년)"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "정관신도시롯데캐슬입주자대표회의",
+      "warranty_year": "5년차",
+      "bond_period_start": "2008-11-27",
+      "bond_period_end": "2013-11-26",
+      "bond_amount": 749873593,
+      "work_scope": "하자담보책임기간(5년)"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "정관신도시롯데캐슬입주자대표회의",
+      "warranty_year": "10년차",
+      "bond_period_start": "2008-11-27",
+      "bond_period_end": "2018-11-26",
+      "bond_amount": 749873593,
+      "work_scope": "하자담보책임기간(10년)"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "롯데건설 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1032021549,
+      "repair_cost_adjusted": 722415084,
+      "joint_liability_amount": 427306552,
+      "final_liability_amount": 722415084
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": null,
+      "repair_cost_adjusted": 492128153,
+      "joint_liability_amount": 427306552,
+      "final_liability_amount": 492128153
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 12,
+    "has_appendix_table": true,
+    "appendix_pages": "20-42",
+    "extraction_confidence": "high",
+    "extraction_notes": "판결문 쟁점 12건 추출"
+  }
+}

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Comparator — Construction Defect Litigation</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { navy: '#061E4A', accent: '#3B82F6', emerald: '#10B981', warning: '#F97316' },
+                    fontFamily: {
+                        sans: ['Pretendard', 'Noto Sans KR', 'sans-serif'],
+                        outfit: ['Outfit', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #FFFFFF; color: #1E293B; -webkit-font-smoothing: antialiased; }
+        .header-title { font-size: 26pt; color: #061E4A; font-weight: 700; letter-spacing: -0.02em; }
+        .kpi-card { border-bottom: 3px solid #E2E8F0; transition: all 0.3s ease; }
+        .kpi-card:hover { border-bottom-color: #061E4A; }
+        .method-card { border: 1px solid #F1F5F9; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .method-card:hover { border-color: #3B82F6; box-shadow: 0 15px 30px -5px rgba(0,0,0,0.05); }
+        .nav-btn { font-family: 'Outfit', sans-serif; transition: all 0.2s ease; cursor: pointer; }
+        .nav-btn.active { background-color: #061E4A; color: white; border-color: #061E4A; }
+        .proj-item { transition: all 0.2s ease; cursor: pointer; }
+        .proj-item:hover { border-color: #3B82F6; }
+        .proj-item.selected { border-color: #10B981; background-color: #F0FDF4; }
+        .pill { background: #F0F4FF; border: 1px solid #DBEAFE; color: #1E40AF; }
+        .pill .x { color: #EF4444; cursor: pointer; font-weight: 700; }
+        .metric-bar { height: 4px; background: #F1F5F9; border-radius: 2px; overflow: hidden; }
+        .metric-bar-fill { height: 100%; border-radius: 2px; transition: width 0.6s ease; }
+        .div-tag { background: #FEF2F2; border: 1px solid #FECACA; color: #DC2626; }
+    </style>
+</head>
+<body class="p-6 md:p-10 lg:p-14">
+
+<!-- TOP BAR -->
+<nav class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 border-b border-slate-100 pb-8">
+    <div>
+        <h1 class="header-title">판례 비교 분석기</h1>
+        <p class="text-slate-500 font-medium mt-1 font-outfit uppercase tracking-tight text-xs">
+            Side-by-Side Litigation Analysis — 106 Cases Database
+        </p>
+    </div>
+</nav>
+
+<!-- PROJECT SELECTOR -->
+<section class="mb-10">
+    <div class="flex gap-4 mb-4">
+        <input id="searchInput" type="text" placeholder="프로젝트 ID, 프로젝트명, 시공사, 법원으로 검색..."
+            class="flex-1 border border-slate-200 rounded-sm px-4 py-3 text-sm focus:border-accent focus:outline-none font-sans">
+        <span class="text-[10px] text-slate-400 font-outfit uppercase tracking-widest self-center">최대 3건 선택</span>
+    </div>
+    <div class="flex gap-2 flex-wrap mb-4 min-h-[32px]" id="pills"></div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 max-h-[260px] overflow-y-auto pr-2" id="projectGrid"></div>
+</section>
+
+<!-- EMPTY STATE -->
+<div id="emptyState" class="text-center py-20">
+    <p class="text-xl font-bold text-navy mb-2">비교할 판례를 선택하세요</p>
+    <p class="text-sm text-slate-400">위 목록에서 2~3개 프로젝트를 선택하면 비교 분석이 시작됩니다</p>
+</div>
+
+<!-- COMPARISON CONTENT -->
+<div id="compSection" style="display:none">
+    <!-- KPI Comparison -->
+    <section class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12" id="kpiRow"></section>
+
+    <!-- Detail Cards -->
+    <h2 class="text-xl font-bold text-navy font-outfit uppercase tracking-wider mb-6">판례 상세 정보</h2>
+    <div id="compGrid" class="grid gap-6 mb-12"></div>
+
+    <!-- Charts -->
+    <h2 class="text-xl font-bold text-navy font-outfit uppercase tracking-wider mb-6">지표 비교</h2>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+        <div class="method-card bg-white p-6 rounded-sm">
+            <span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-4">책임비율 vs 인용률</span>
+            <canvas id="chartRatio"></canvas>
+        </div>
+        <div class="method-card bg-white p-6 rounded-sm">
+            <span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-4">공종별 분포</span>
+            <canvas id="chartWorkClass"></canvas>
+        </div>
+    </div>
+
+    <!-- Divergence -->
+    <h2 class="text-xl font-bold text-navy font-outfit uppercase tracking-wider mb-6">법리 분기점</h2>
+    <div id="divergenceArea" class="mb-12"></div>
+
+    <!-- AI Analysis -->
+    <section class="bg-navy text-white p-12 rounded-sm mb-12 relative overflow-hidden">
+        <div class="absolute right-0 top-0 w-80 h-80 bg-accent opacity-10 rounded-full -mr-32 -mt-32"></div>
+        <div class="relative z-10">
+            <div class="flex items-center gap-3 mb-6">
+                <span class="bg-white/10 text-white px-4 py-1 text-xs font-outfit uppercase tracking-widest border border-white/20">AI Engine</span>
+                <span class="text-accent font-bold tracking-widest uppercase text-xs">Gemini LLM Comparative Analysis</span>
+            </div>
+            <h2 class="text-2xl font-bold mb-6">AI 비교 분석</h2>
+            <button id="aiBtn" onclick="requestAI()"
+                class="bg-accent text-white px-8 py-3 rounded-sm font-outfit font-bold text-sm uppercase tracking-wider hover:bg-blue-600 transition mb-6">
+                AI 분석 요청
+            </button>
+            <div id="aiResult" class="text-slate-300 text-sm leading-relaxed"></div>
+        </div>
+    </section>
+</div>
+
+<!-- FOOTER -->
+<footer class="mt-16 border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+    <a href="https://www.ninetynine99.co.kr/" target="_blank" rel="noopener noreferrer"
+       style="color: #BFBFBF; font-size: 11pt; text-decoration: none; font-family: 'Outfit', sans-serif;">
+        https://www.ninetynine99.co.kr/
+    </a>
+    <span style="color: #BFBFBF; font-size: 11pt; font-family: 'Outfit', sans-serif;">
+        2026 &copy; All Right Reserved by Ninetynine Inc.
+    </span>
+</footer>
+
+<script>
+let allProjects=[], selected=[], projectData={};
+let chartRatio=null, chartWC=null;
+const COLORS=['#3B82F6','#F97316','#10B981','#EF4444','#8B5CF6','#EC4899'];
+
+window.addEventListener('load', async()=>{
+ try{const r=await fetch('/repair-law/api/projects-list');allProjects=await r.json()}catch(e){try{const r=await fetch('/repair-law/geocoded_projects.json');allProjects=await r.json()}catch(e2){}}
+ renderGrid(allProjects);
+ document.getElementById('searchInput').addEventListener('input', e=>{
+  const q=e.target.value.toLowerCase();
+  renderGrid(allProjects.filter(p=>
+   (p.project_id||'').toLowerCase().includes(q)||
+   (p.project_name||'').toLowerCase().includes(q)||
+   (p.contractor||'').toLowerCase().includes(q)||
+   (p.court_name||'').toLowerCase().includes(q)||
+   (p.case_no||'').toLowerCase().includes(q)
+  ));
+ });
+});
+
+function renderGrid(projects){
+ document.getElementById('projectGrid').innerHTML=projects.map(p=>{
+  const amt=p.total_judgment?(p.total_judgment/1e8).toFixed(1)+'B':'--';
+  const sel=selected.includes(p.project_id)?'selected':'';
+  return `<div class="proj-item ${sel} border border-slate-200 rounded-sm p-3 flex justify-between items-center" onclick="toggleProject('${p.project_id}')">
+   <div class="flex gap-2 items-center">
+    <span class="font-outfit font-bold text-accent text-sm">${p.project_id}</span>
+    <span class="text-xs text-slate-600 truncate max-w-[140px]">${p.project_name||'--'}</span>
+   </div>
+   <span class="font-outfit text-xs text-warning font-bold">${amt}</span>
+  </div>`;
+ }).join('');
+}
+
+function toggleProject(pid){
+ if(selected.includes(pid)){selected=selected.filter(x=>x!==pid);delete projectData[pid]}
+ else{if(selected.length>=3)return;selected.push(pid);fetchDetail(pid)}
+ renderPills();renderGrid(getFiltered());updateComparison();
+}
+function getFiltered(){const q=(document.getElementById('searchInput').value||'').toLowerCase();return allProjects.filter(p=>(p.project_id||'').toLowerCase().includes(q)||(p.project_name||'').toLowerCase().includes(q)||(p.contractor||'').toLowerCase().includes(q)||(p.court_name||'').toLowerCase().includes(q))}
+function renderPills(){document.getElementById('pills').innerHTML=selected.map(pid=>{const p=allProjects.find(x=>x.project_id===pid);return `<span class="pill rounded-sm px-3 py-1 text-xs font-outfit font-bold inline-flex items-center gap-2">${pid} ${p?.project_name||''}<span class="x" onclick="toggleProject('${pid}')">x</span></span>`}).join('')}
+async function fetchDetail(pid){try{const r=await fetch('/repair-law/api/project-detail?id='+pid);projectData[pid]=await r.json();updateComparison()}catch(e){}}
+
+function updateComparison(){
+ const loaded=selected.filter(pid=>projectData[pid]);
+ if(loaded.length<2){document.getElementById('emptyState').style.display='block';document.getElementById('compSection').style.display='none';return}
+ document.getElementById('emptyState').style.display='none';document.getElementById('compSection').style.display='block';
+ renderKPI(loaded);renderCompCards(loaded);renderCharts(loaded);detectDivergences(loaded);
+}
+
+function renderKPI(pids){
+ const lrs=pids.map(pid=>Math.max(...projectData[pid].parties.map(x=>(x.liability_ratio||0)*100)));
+ const amts=pids.map(pid=>projectData[pid].total_judgment/1e8);
+ const ars=pids.map(pid=>projectData[pid].stats.acceptance_rate);
+ const avgLR=(lrs.reduce((a,b)=>a+b,0)/lrs.length).toFixed(1);
+ const totalAmt=amts.reduce((a,b)=>a+b,0).toFixed(1);
+ const avgAR=(ars.reduce((a,b)=>a+b,0)/ars.length).toFixed(1);
+ document.getElementById('kpiRow').innerHTML=`
+  <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">선택 판례 수</p><div class="flex items-baseline gap-2"><span class="text-4xl font-outfit font-bold text-navy">${pids.length}</span></div></div>
+  <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">평균 책임비율</p><div class="flex items-baseline gap-2"><span class="text-4xl font-outfit font-bold text-navy">${avgLR}</span><span class="text-xs text-slate-400 font-outfit">%</span></div><div class="mt-4 h-1 w-full bg-slate-200"><div class="h-full bg-accent" style="width:${avgLR}%"></div></div></div>
+  <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">총 판결금액</p><div class="flex items-baseline gap-2"><span class="text-4xl font-outfit font-bold text-navy">${totalAmt}</span><span class="text-xs text-slate-400 font-outfit">억원</span></div></div>
+  <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">평균 인용률</p><div class="flex items-baseline gap-2"><span class="text-4xl font-outfit font-bold text-navy">${avgAR}</span><span class="text-xs text-slate-400 font-outfit">%</span></div><div class="mt-4 h-1 w-full bg-slate-200"><div class="h-full bg-emerald" style="width:${avgAR}%"></div></div></div>`;
+}
+
+function renderCompCards(pids){
+ const grid=document.getElementById('compGrid');
+ grid.className=`grid gap-6 mb-12 grid-cols-1 lg:grid-cols-${pids.length}`;
+ grid.innerHTML=pids.map((pid,i)=>{
+  const d=projectData[pid],p=d.project,s=d.stats;
+  const contractors=d.parties.filter(x=>(x.party_role||'').includes('시공사')).map(x=>x.contractor_group||x.party_name).join(', ');
+  const lr=Math.max(...d.parties.map(x=>x.liability_ratio||0))*100;
+  return `<div class="method-card bg-white p-8 rounded-sm">
+   <div class="flex justify-between items-start mb-6">
+    <span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest">${pid}</span>
+    <div class="bg-navy/5 px-3 py-1"><span class="font-outfit font-bold text-navy text-sm">${lr.toFixed(0)}%</span></div>
+   </div>
+   <h3 class="text-lg font-bold text-navy mb-4 leading-tight">${p.project_name||'--'}</h3>
+   <div class="space-y-2 text-sm">
+    <div class="flex justify-between"><span class="text-slate-400">사건번호</span><span class="font-outfit text-slate-700">${p.case_no||'--'}</span></div>
+    <div class="flex justify-between"><span class="text-slate-400">법원</span><span class="text-slate-700">${p.court_name||'--'}</span></div>
+    <div class="flex justify-between"><span class="text-slate-400">판결일</span><span class="font-outfit text-slate-700">${p.judgment_date||'--'}</span></div>
+    <div class="flex justify-between"><span class="text-slate-400">시공사</span><span class="text-slate-700 text-right max-w-[180px] truncate">${contractors||'--'}</span></div>
+    <div class="flex justify-between"><span class="text-slate-400">세대수</span><span class="font-outfit text-slate-700">${p.total_units||'--'}</span></div>
+   </div>
+   <div class="mt-4 pt-4 border-t border-slate-100 space-y-2">
+    <div><div class="flex justify-between text-xs mb-1"><span class="text-slate-400">Liability Ratio</span><span class="font-outfit font-bold" style="color:${lr>=80?'#10B981':'#F97316'}">${lr.toFixed(0)}%</span></div><div class="metric-bar"><div class="metric-bar-fill bg-accent" style="width:${lr}%"></div></div></div>
+    <div><div class="flex justify-between text-xs mb-1"><span class="text-slate-400">Acceptance Rate</span><span class="font-outfit font-bold" style="color:${s.acceptance_rate>=60?'#10B981':'#EF4444'}">${s.acceptance_rate}%</span></div><div class="metric-bar"><div class="metric-bar-fill bg-emerald" style="width:${s.acceptance_rate}%"></div></div></div>
+   </div>
+   <div class="mt-4 pt-4 border-t border-slate-100 text-sm">
+    <div class="flex justify-between"><span class="text-slate-400">Defects</span><span class="font-outfit text-navy font-bold">${s.total_defects} (${s.accepted} accepted)</span></div>
+    <div class="flex justify-between mt-1"><span class="text-slate-400">Judgment Amount</span><span class="font-outfit text-warning font-bold">${(d.total_judgment/1e8).toFixed(1)}B</span></div>
+   </div>
+  </div>`;
+ }).join('');
+}
+
+function renderCharts(pids){
+ if(chartRatio)chartRatio.destroy();
+ const labels=pids.map(pid=>pid+' '+(projectData[pid].project.project_name||'').substring(0,8));
+ const lrs=pids.map(pid=>Math.max(...projectData[pid].parties.map(x=>(x.liability_ratio||0)*100)));
+ const ars=pids.map(pid=>projectData[pid].stats.acceptance_rate);
+ chartRatio=new Chart(document.getElementById('chartRatio'),{type:'bar',data:{labels,datasets:[{label:'책임비율 (%)',data:lrs,backgroundColor:'rgba(59,130,246,0.7)',borderRadius:2},{label:'인용률 (%)',data:ars,backgroundColor:'rgba(16,185,129,0.7)',borderRadius:2}]},options:{responsive:true,plugins:{legend:{labels:{color:'#475569',font:{size:11,family:'Outfit'}}}},scales:{x:{ticks:{color:'#94A3B8',font:{size:10}}},y:{ticks:{color:'#94A3B8'},grid:{color:'#F1F5F9'},max:100}}}});
+ if(chartWC)chartWC.destroy();
+ const allWC=new Set();pids.forEach(pid=>{Object.keys(projectData[pid].stats.work_class_dist).forEach(k=>allWC.add(k))});
+ const wcLabels=[...allWC];
+ chartWC=new Chart(document.getElementById('chartWorkClass'),{type:'bar',data:{labels:wcLabels,datasets:pids.map((pid,i)=>({label:pid,data:wcLabels.map(wc=>projectData[pid].stats.work_class_dist[wc]||0),backgroundColor:COLORS[i]+'99',borderRadius:2}))},options:{responsive:true,plugins:{legend:{labels:{color:'#475569',font:{size:11,family:'Outfit'}}}},scales:{x:{ticks:{color:'#94A3B8',font:{size:10}}},y:{ticks:{color:'#94A3B8'},grid:{color:'#F1F5F9'}}}}});
+}
+
+function detectDivergences(pids){
+ const area=document.getElementById('divergenceArea');const divs=[];
+ for(let i=0;i<pids.length;i++){for(let j=i+1;j<pids.length;j++){
+  const d1=projectData[pids[i]].defect_items.filter(x=>x.item_type==='하자');
+  const d2=projectData[pids[j]].defect_items.filter(x=>x.item_type==='하자');
+  const wts1={},wts2={};
+  d1.forEach(d=>{const k=d.work_type_standard;if(k){if(!wts1[k])wts1[k]=[];wts1[k].push(d)}});
+  d2.forEach(d=>{const k=d.work_type_standard;if(k){if(!wts2[k])wts2[k]=[];wts2[k].push(d)}});
+  for(const wt of Object.keys(wts1)){if(!wts2[wt])continue;
+   const hasA1=wts1[wt].some(x=>x.judgment_result==='ACCEPTED'),hasR1=wts1[wt].some(x=>x.judgment_result==='REJECTED');
+   const hasA2=wts2[wt].some(x=>x.judgment_result==='ACCEPTED'),hasR2=wts2[wt].some(x=>x.judgment_result==='REJECTED');
+   if((hasA1&&!hasA2&&hasR2)||(hasA2&&!hasA1&&hasR1)){
+    const a1=wts1[wt].filter(x=>x.judgment_result==='ACCEPTED').length,t1=wts1[wt].length;
+    const a2=wts2[wt].filter(x=>x.judgment_result==='ACCEPTED').length,t2=wts2[wt].length;
+    divs.push({type:wt,p1:pids[i],p2:pids[j],d1:`${a1}/${t1} accepted (${(a1/t1*100).toFixed(0)}%)`,d2:`${a2}/${t2} accepted (${(a2/t2*100).toFixed(0)}%)`});
+   }
+  }
+ }}
+ if(!divs.length){area.innerHTML='<p class="text-sm text-slate-400 text-center py-8">선택된 판례 간 유의미한 법리 분기점이 감지되지 않았습니다.</p>';return}
+ area.innerHTML=divs.slice(0,8).map(d=>`
+  <div class="method-card bg-white p-6 rounded-sm mb-3">
+   <div class="flex items-center gap-3 mb-3"><span class="div-tag text-[10px] font-outfit font-bold uppercase px-2 py-0.5 rounded-sm">분기점</span><span class="text-sm font-bold text-navy">${d.type}</span></div>
+   <div class="grid grid-cols-2 gap-4">
+    <div class="bg-[#F8FAFC] p-4 rounded-sm"><span class="text-[10px] font-outfit font-bold text-accent uppercase block mb-1">${d.p1}</span><span class="text-xs text-slate-600">${d.d1}</span></div>
+    <div class="bg-[#F8FAFC] p-4 rounded-sm"><span class="text-[10px] font-outfit font-bold text-accent uppercase block mb-1">${d.p2}</span><span class="text-xs text-slate-600">${d.d2}</span></div>
+   </div>
+  </div>`).join('');
+}
+
+async function requestAI(){
+ if(selected.length<2)return;const btn=document.getElementById('aiBtn'),res=document.getElementById('aiResult');
+ btn.disabled=true;btn.textContent='ANALYZING...';res.innerHTML='';
+ try{const r=await fetch('/repair-law/api/compare-ai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({project_ids:selected})});
+  const d=await r.json();if(d.error){res.innerHTML='<p class="text-red-300">Error: '+d.error+'</p>';return}
+  res.innerHTML='<div class="leading-relaxed">'+(typeof marked!=='undefined'&&marked.parse?marked.parse(d.analysis||''):d.analysis.replace(/\n/g,'<br>'))+'</div>';
+ }catch(e){res.innerHTML='<p class="text-red-300">Request failed: '+e.message+'</p>'}
+ finally{btn.disabled=false;btn.textContent='AI 분석 요청'}
+}
+</script>
+</body>
+</html>

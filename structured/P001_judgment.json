@@ -1,0 +1,427 @@
+{
+  "project": {
+    "project_id": "P001",
+    "case_no": "2013가합6976",
+    "case_name": "하자보수보증금 등",
+    "project_name": "프라이어팰리스아파트",
+    "location": "서울 강동구 고덕로 130",
+    "total_units": 1622,
+    "total_buildings": 22,
+    "use_approval_date": "2007-07-09",
+    "lawsuit_date": "2013-01-28",
+    "judgment_date": "2014-11-26",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제23민사부"
+  },
+  "parties": [
+    {
+      "party_name": "프라이어팰리스아파트입주자대표회의",
+      "party_role": "원고",
+      "representative": "문영숙",
+      "law_firm": "법무법인 산하",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.629
+    },
+    {
+      "party_name": "강동2단지아파트 재건축정비사업조합",
+      "party_role": "피고_발주자",
+      "representative": "오흥천",
+      "law_firm": "법무법인 이강",
+      "construction_scope": null,
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "현대건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "정수현",
+      "law_firm": "법무법인 양헌",
+      "construction_scope": "101~110,115~117,122동",
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": 0.6223
+    },
+    {
+      "party_name": "대림산업 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "이해욱, 김윤, 박찬조",
+      "law_firm": "법무법인 양헌",
+      "construction_scope": "104,111~114,118~121동",
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": 0.6381
+    },
+    {
+      "party_name": "건설공제조합",
+      "party_role": "피고_보증기관",
+      "representative": "정완대",
+      "law_firm": "법무법인 양헌",
+      "construction_scope": null,
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "서울보증보험 주식회사",
+      "party_role": "피고_보증기관",
+      "representative": "김병기",
+      "law_firm": "법무법인 양헌",
+      "construction_scope": null,
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "전유31,33,34,36",
+      "work_type_major": "마감",
+      "work_type_detail": "두께변경 등",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "변경시공",
+      "defect_severity": [
+        "기능상",
+        "안전상",
+        "미관상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "설계변경",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "폭 0.3mm 미만 균열",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "콘크리트 외벽 균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "defect_type": "균열",
+      "defect_severity": [
+        "기능상",
+        "안전상",
+        "미관상"
+      ],
+      "warranty_year": "1년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75
+      }
+    },
+    {
+      "defect_id": "층간균열",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "외벽 층이음부 균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "defect_type": "균열",
+      "warranty_year": "2년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "환경요인"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75
+      }
+    },
+    {
+      "defect_id": "내력구조부 균열",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "내력구조부 균열",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "defect_type": "균열",
+      "warranty_year": "5년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75
+      }
+    },
+    {
+      "defect_id": "공용7",
+      "work_type_major": "마감",
+      "work_type_detail": "계단실 결로",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "결로",
+      "warranty_year": "1년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75
+      }
+    },
+    {
+      "defect_id": "전유4",
+      "work_type_major": "마감",
+      "work_type_detail": "발코니 결로",
+      "location_category": "전유부분",
+      "location_sub": "발코니",
+      "defect_type": "결로",
+      "warranty_year": "1년차",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "변경시공",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용10,17",
+      "work_type_major": "토목",
+      "work_type_detail": "보도블럭 침하",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "침하",
+      "warranty_year": "2년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화",
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75
+      }
+    },
+    {
+      "defect_id": "전유11",
+      "work_type_major": "마감",
+      "work_type_detail": "싱크대 하부",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "1년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75
+      }
+    },
+    {
+      "defect_id": "공용68",
+      "work_type_major": "조경",
+      "work_type_detail": "조경수 식재",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "고사",
+      "warranty_year": "2년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75
+      }
+    },
+    {
+      "defect_id": "추가공용50",
+      "work_type_major": "방수",
+      "work_type_detail": "옥탑층 방수턱",
+      "location_category": "공용부분",
+      "location_sub": "옥탑",
+      "defect_type": "미시공",
+      "warranty_year": "3년차",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75
+      }
+    },
+    {
+      "defect_id": "추가공용80",
+      "work_type_major": "토목",
+      "work_type_detail": "과속방지턱",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "부실시공",
+      "warranty_year": "2년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "건설공제조합",
+      "beneficiary": "현대건설 주식회사",
+      "warranty_year": "1년차",
+      "bond_period_start": "2007-07-09",
+      "bond_period_end": "2008-07-08",
+      "bond_amount": 499342906,
+      "work_scope": "마감공사 등"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "건설공제조합",
+      "beneficiary": "현대건설 주식회사",
+      "warranty_year": "2년차",
+      "bond_period_start": "2007-07-09",
+      "bond_period_end": "2009-07-08",
+      "bond_amount": 499342906,
+      "work_scope": "대지조성공사 등"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "건설공제조합",
+      "beneficiary": "현대건설 주식회사",
+      "warranty_year": "3년차",
+      "bond_period_start": "2007-07-09",
+      "bond_period_end": "2010-07-08",
+      "bond_amount": 749014358,
+      "work_scope": "지정 및 기초 등"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "건설공제조합",
+      "beneficiary": "현대건설 주식회사",
+      "warranty_year": "5년차",
+      "bond_period_start": "2007-07-09",
+      "bond_period_end": "2012-07-08",
+      "bond_amount": 374507179,
+      "work_scope": "보,바닥,지붕"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "건설공제조합",
+      "beneficiary": "현대건설 주식회사",
+      "warranty_year": "10년차",
+      "bond_period_start": "2007-07-09",
+      "bond_period_end": "2017-07-08",
+      "bond_amount": 374507179,
+      "work_scope": "기둥,내력벽"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "대림산업 주식회사",
+      "warranty_year": "1년차",
+      "bond_period_start": "2007-07-09",
+      "bond_period_end": "2008-07-08",
+      "bond_amount": 408553286,
+      "work_scope": "마감공사 등"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "대림산업 주식회사",
+      "warranty_year": "2년차",
+      "bond_period_start": "2007-07-09",
+      "bond_period_end": "2009-07-08",
+      "bond_amount": 408553286,
+      "work_scope": "대지조성공사 등"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "대림산업 주식회사",
+      "warranty_year": "3년차",
+      "bond_period_start": "2007-07-09",
+      "bond_period_end": "2010-07-08",
+      "bond_amount": 612829930,
+      "work_scope": "지정 및 기초 등"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "대림산업 주식회사",
+      "warranty_year": "5년차",
+      "bond_period_start": "2007-07-09",
+      "bond_period_end": "2012-07-08",
+      "bond_amount": 306414965,
+      "work_scope": "보,바닥,지붕"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "대림산업 주식회사",
+      "warranty_year": "10년차",
+      "bond_period_start": "2007-07-09",
+      "bond_period_end": "2017-07-08",
+      "bond_amount": 306414965,
+      "work_scope": "기둥,내력벽"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "강동2단지아파트 재건축정비사업조합",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1417188909,
+      "repair_cost_adjusted": 1062891682,
+      "joint_liability_amount": 1062891682,
+      "final_liability_amount": 1062891682
+    },
+    {
+      "responsible_party": "현대건설 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1073158130,
+      "repair_cost_adjusted": 804868597,
+      "joint_liability_amount": 507500179,
+      "final_liability_amount": 804868597
+    },
+    {
+      "responsible_party": "대림산업 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 851801621,
+      "repair_cost_adjusted": 638851215,
+      "joint_liability_amount": 413101785,
+      "final_liability_amount": 638851215
+    },
+    {
+      "responsible_party": "건설공제조합",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1073158130,
+      "repair_cost_adjusted": 804868597,
+      "joint_liability_amount": 507500179,
+      "final_liability_amount": 804868597
+    },
+    {
+      "responsible_party": "서울보증보험 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 851801621,
+      "repair_cost_adjusted": 638851215,
+      "joint_liability_amount": 413101785,
+      "final_liability_amount": 638851215
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 11,
+    "has_appendix_table": true,
+    "appendix_pages": "27-41",
+    "extraction_confidence": "high",
+    "extraction_notes": "판결문 본문에서 주요 쟁점 11건 추출"
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "project": {
+    "project_id": "P014",
+    "case_no": "2016가합78574",
+    "case_name": "하자보수금 등 청구의 소",
+    "project_name": "김포한강자연앤힐스테이트아파트",
+    "location": "김포시 김포한강7로22번길 22",
+    "total_units": 1382,
+    "total_buildings": 14,
+    "use_approval_date": "2013-02-28",
+    "lawsuit_date": null,
+    "judgment_date": "2018-07-19",
+    "court_name": "수원지방법원",
+    "court_division": "제11민사부"
+  },
+  "parties": [
+    {
+      "party_name": "김포한강자연앤힐스테이트아파트입주자대표회의",
+      "party_role": "원고",
+      "representative": "인용찬",
+      "law_firm": "법무법인 산하",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.8944
+    },
+    {
+      "party_name": "경기도시공사",
+      "party_role": "피고_발주자",
+      "representative": "김용학",
+      "law_firm": "법무법인 화인",
+      "construction_scope": null,
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주식회사 우미토건",
+      "party_role": "피고_시공사",
+      "representative": "김영길",
+      "law_firm": "법무법인 화인",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "현대건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "박동욱",
+      "law_firm": "법무법인 화인",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "동부건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "이중길",
+      "law_firm": "법무법인 화인",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주식회사 동양건설산업",
+      "party_role": "피고_시공사",
+      "representative": "우승헌",
+      "law_firm": "법무법인 화인",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용9",
+      "work_type_major": "마감",
+      "work_type_detail": "대리석 변색",
+      "location_category": "공용부분",
+      "location_sub": "복도",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [
+          "자연노화",
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "변색 원인 불분명, 4년8개월 경과"
+      }
+    },
+    {
+      "defect_id": "공용20",
+      "work_type_major": "마감",
+      "work_type_detail": "마감재 줄눈 변색",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "변색 발생원인 불명확"
+      }
+    },
+    {
+      "defect_id": "공용27",
+      "work_type_major": "조경",
+      "work_type_detail": "조경 식재 고사",
+      "location_category": "공용부분",
+      "location_sub": "지붕",
+      "defect_type": "고사",
+      "warranty_year": "사용승인후",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "최초 조사 시 고사 미발견"
+      }
+    },
+    {
+      "defect_id": "공용45",
+      "work_type_major": "균열",
+      "work_type_detail": "계단실 로비 누수",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "누수",
+      "warranty_year": "사용승인후",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "감정인 주입식 공법 판단 합리적"
+      }
+    },
+    {
+      "defect_id": "공용52",
+      "work_type_major": "마감",
+      "work_type_detail": "에폭시 마감",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "마모 부분 제외 감액"
+      }
+    },
+    {
+      "defect_id": "전유3",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실 도어",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "확인된 2세대만 인정"
+      }
+    },
+    {
+      "defect_id": "전유4",
+      "work_type_major": "마감",
+      "work_type_detail": "가구 경첩",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "자재불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "확인된 4세대만 인정"
+      }
+    },
+    {
+      "defect_id": "전유15-선보수",
+      "work_type_major": "마감",
+      "work_type_detail": "타일 뒷채움",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "선보수 비용 입증 부족"
+      }
+    },
+    {
+      "defect_id": "추가전유2,3,4",
+      "work_type_major": "마감",
+      "work_type_detail": "타일 뒷채움",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "선보수 비용 입증 부족"
+      }
+    },
+    {
+      "defect_id": "공용5,18",
+      "work_type_major": "도장",
+      "work_type_detail": "외벽 균열 보수공법",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "defect_type": "균열",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화",
+          "환경요인"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8,
+        "cause_note": "충전식 보수방법 적용 합리적"
+      }
+    },
+    {
+      "defect_id": "공용17",
+      "work_type_major": "도장",
+      "work_type_detail": "무늬코트",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8,
+        "cause_note": "롤러칠 공법 보수비 타당"
+      }
+    },
+    {
+      "defect_id": "공용43",
+      "work_type_major": "조경",
+      "work_type_detail": "조경수 식재",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "고사",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실",
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8,
+        "cause_note": "보수 후 재고사 확인"
+      }
+    },
+    {
+      "defect_id": "공용51",
+      "work_type_major": "방수",
+      "work_type_detail": "신축줄눈 코킹",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8,
+        "cause_note": "도면상 신축줄눈 필요"
+      }
+    },
+    {
+      "defect_id": "공용53",
+      "work_type_major": "마감",
+      "work_type_detail": "바닥 들뜸",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8,
+        "cause_note": "보수 완료 확인서만으로 치유 불인정"
+      }
+    },
+    {
+      "defect_id": "전유15-뒷채움",
+      "work_type_major": "마감",
+      "work_type_detail": "타일 뒷채움",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8,
+        "cause_note": "노무비 포함 보수비 타당"
+      }
+    },
+    {
+      "defect_id": "전유19",
+      "work_type_major": "마감",
+      "work_type_detail": "가구 마감재",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.8,
+        "cause_note": "위생 기능 영향 하자 인정"
+      }
+    },
+    {
+      "defect_id": "퇴직공제부금",
+      "work_type_major": "기타",
+      "work_type_detail": "퇴직공제부금",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "defect_type": "기타",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "적정 공사비에 포함 타당"
+      }
+    }
+  ],
+  "warranty_bonds": [],
+  "liability_aggregation": [
+    {
+      "responsible_party": "경기도시공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 2482380995,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "경기도시공사",
+      "area_type": "전유부분",
+      "warranty_year": null,
+      "repair_cost_subtotal": 264131237,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "경기도시공사",
+      "area_type": "합계",
+      "warranty_year": null,
+      "repair_cost_subtotal": 2746512232,
+      "repair_cost_adjusted": 2197209785,
+      "joint_liability_amount": null,
+      "final_liability_amount": 2197209785
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 17,
+    "has_appendix_table": true,
+    "appendix_pages": "21-36",
+    "extraction_confidence": "high",
+    "extraction_notes": "보조참가인(하수급인)은 최종 지급의무 없음. 경기도시공사에 선고. 전유15 중복 defect_id를 선보수/뒷채움으로 분리."
+  }
+}

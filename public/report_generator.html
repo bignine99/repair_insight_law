@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 리포트 생성기 — Construction Defect AI</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script>
+        tailwind.config = { theme: { extend: {
+            colors: { navy: '#061E4A', accent: '#3B82F6', emerald: '#10B981', warning: '#F97316' },
+            fontFamily: { sans: ['Pretendard','Noto Sans KR','sans-serif'], outfit: ['Outfit','sans-serif'] }
+        } } }
+    </script>
+    <style>
+        body { background-color: #FFFFFF; color: #1E293B; -webkit-font-smoothing: antialiased; }
+        .header-title { font-size: 26pt; color: #061E4A; font-weight: 700; letter-spacing: -0.02em; }
+        .kpi-card { border-bottom: 3px solid #E2E8F0; transition: all 0.3s ease; }
+        .kpi-card:hover { border-bottom-color: #061E4A; }
+        .method-card { border: 1px solid #F1F5F9; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .method-card:hover { border-color: #3B82F6; box-shadow: 0 15px 30px -5px rgba(0,0,0,0.05); }
+        .method-card.active { border-color: #10B981; }
+        .nav-btn { font-family: 'Outfit', sans-serif; transition: all 0.2s ease; cursor: pointer; }
+        .report-preview table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 12px; }
+        .report-preview th { background: #F8FAFC; padding: 8px 12px; text-align: left; border: 1px solid #E2E8F0; font-weight: 600; font-size: 10px; text-transform: uppercase; font-family: 'Outfit'; letter-spacing: 0.05em; color: #64748B; }
+        .report-preview td { padding: 8px 12px; border: 1px solid #F1F5F9; font-size: 12px; }
+        .ai-box { background: #F0FDF4; border-left: 4px solid #10B981; padding: 16px; margin: 16px 0; font-size: 13px; line-height: 1.8; }
+    </style>
+</head>
+<body class="p-6 md:p-10 lg:p-14">
+
+<nav class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 border-b border-slate-100 pb-8">
+    <div>
+        <h1 class="header-title">AI 리포트 생성기</h1>
+        <p class="text-slate-500 font-medium mt-1 font-outfit uppercase tracking-tight text-xs">Automated AI Analysis Report — PDF Export Ready</p>
+    </div>
+</nav>
+
+<!-- TEMPLATE SELECTION -->
+<h2 class="text-xl font-bold text-navy font-outfit uppercase tracking-wider mb-6">보고서 템플릿</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+    <div class="method-card active bg-white p-8 rounded-sm cursor-pointer" onclick="selectTemplate('overview')" id="tmpl-overview">
+        <span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-4">Template 01</span>
+        <h3 class="text-lg font-bold text-navy mb-2">종합 통계 분석</h3>
+        <p class="text-xs text-slate-500 leading-relaxed">106건 전체 KPI 분석: 법원, 시공사, 공종 분포</p>
+    </div>
+    <div class="method-card bg-white p-8 rounded-sm cursor-pointer" onclick="selectTemplate('contractor')" id="tmpl-contractor">
+        <span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-4">Template 02</span>
+        <h3 class="text-lg font-bold text-navy mb-2">시공사별 분석</h3>
+        <p class="text-xs text-slate-500 leading-relaxed">시공사별 소송 패턴 및 책임비율 추이 심층 분석</p>
+    </div>
+    <div class="method-card bg-white p-8 rounded-sm cursor-pointer" onclick="selectTemplate('defect')" id="tmpl-defect">
+        <span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-4">Template 03</span>
+        <h3 class="text-lg font-bold text-navy mb-2">하자유형별 분석</h3>
+        <p class="text-xs text-slate-500 leading-relaxed">균열, 누수 등 하자유형별 인용률 및 법리 동향</p>
+    </div>
+</div>
+
+<!-- CONFIG -->
+<div class="flex gap-4 items-end flex-wrap mb-8">
+    <div id="filterField" style="display:none" class="flex-1 min-w-[200px]">
+        <label id="filterLabel" class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-1">Target</label>
+        <select id="filterSelect" class="w-full border border-slate-200 rounded-sm px-3 py-2.5 text-sm outline-none focus:border-accent"></select>
+    </div>
+    <button class="bg-navy text-white px-8 py-3 rounded-sm font-outfit font-bold text-sm uppercase tracking-wider hover:bg-blue-900 transition" id="genBtn" onclick="generateReport()">보고서 생성</button>
+</div>
+
+<!-- EXPORT BAR -->
+<div id="exportBar" class="flex gap-3 mb-6" style="display:none">
+    <button onclick="exportPDF()" class="nav-btn px-6 py-2 border border-slate-200 text-sm font-bold rounded-sm text-slate-500 hover:border-accent hover:text-accent">PDF 저장</button>
+    <button onclick="window.인쇄()" class="nav-btn px-6 py-2 border border-slate-200 text-sm font-bold rounded-sm text-slate-500 hover:border-accent hover:text-accent">인쇄</button>
+</div>
+
+<!-- REPORT OUTPUT -->
+<div id="reportArea">
+    <div class="text-center py-20"><p class="text-xl font-bold text-navy mb-2">Select a template and generate</p><p class="text-sm text-slate-400">Reports include data-driven analysis with AI commentary</p></div>
+</div>
+
+<footer class="mt-16 border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+    <a href="https://www.ninetynine99.co.kr/" target="_blank" rel="noopener noreferrer" style="color:#BFBFBF;font-size:11pt;text-decoration:none;font-family:'Outfit',sans-serif">https://www.ninetynine99.co.kr/</a>
+    <span style="color:#BFBFBF;font-size:11pt;font-family:'Outfit',sans-serif">2026 &copy; All Right Reserved by Ninetynine Inc.</span>
+</footer>
+
+<script>
+let currentTemplate='overview',projects=[];
+function selectTemplate(t){currentTemplate=t;document.querySelectorAll('.method-card[id^=tmpl]').forEach(c=>c.classList.remove('active'));document.getElementById('tmpl-'+t).classList.add('active');const ff=document.getElementById('filterField'),fs=document.getElementById('filterSelect');fs.innerHTML='';if(t==='overview'){ff.style.display='none'}else if(t==='contractor'){ff.style.display='block';document.getElementById('filterLabel').textContent='Contractor';const cs=new Set();projects.forEach(p=>{if(p.contractor)cs.add(p.contractor)});[...cs].sort().forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;fs.appendChild(o)})}else if(t==='defect'){ff.style.display='block';document.getElementById('filterLabel').textContent='Defect Type';['시공불량','미시공','균열','변경시공','누수','결로','고사','규격불량'].forEach(d=>{const o=document.createElement('option');o.value=d;o.textContent=d;fs.appendChild(o)})}}
+async function init(){try{const r=await fetch('/repair-law/api/projects-list');if(r.ok)projects=await r.json()}catch(e){}if(!projects.length){try{const r=await fetch('/repair-law/geocoded_projects.json');projects=await r.json()}catch(e){}}selectTemplate('overview')}
+async function generateReport(){
+ const btn=document.getElementById('genBtn'),area=document.getElementById('reportArea');btn.disabled=true;btn.textContent='생성 중...';
+ area.innerHTML='<div class="text-center py-20 text-sm text-slate-400">Aggregating data and generating AI analysis...</div>';
+ try{if(currentTemplate==='overview')await genOverview();else if(currentTemplate==='contractor')await genContractor();else await genDefect();document.getElementById('exportBar').style.display='flex'}catch(e){area.innerHTML=`<div class="text-red-500 p-8">${e.message}</div>`}finally{btn.disabled=false;btn.textContent='보고서 생성'}
+}
+async function genOverview(){
+ const total=projects.length,lrs=projects.filter(p=>p.liability_ratio).map(p=>p.liability_ratio);
+ const avgLR=lrs.length?(lrs.reduce((a,b)=>a+b,0)/lrs.length*100).toFixed(1):'--';
+ const totalAmt=projects.reduce((s,p)=>s+(p.total_judgment||0),0);
+ const courts={},cons={};projects.forEach(p=>{const c=p.court_name||'etc';courts[c]=(courts[c]||0)+1;const k=p.contractor||'etc';cons[k]=(cons[k]||0)+1});
+ const courtRows=Object.entries(courts).sort((a,b)=>b[1]-a[1]).slice(0,10),conRows=Object.entries(cons).sort((a,b)=>b[1]-a[1]).slice(0,10);
+ const now=new Date().toLocaleDateString('ko-KR');
+ document.getElementById('reportArea').innerHTML=`<div class="report-preview border border-slate-100 rounded-sm p-10" id="reportContent">
+  <h1 class="text-2xl font-bold text-navy mb-2">건설하자 소송 통계 분석 보고서</h1>
+  <p class="text-xs text-slate-400 font-outfit uppercase tracking-widest mb-8">${now} / ${total} Cases / Repair Insight Law AI</p>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-8">${[['총 프로젝트',total,''],['평균 책임비율',avgLR,'%'],['총 판결금액',(totalAmt/1e8).toFixed(0),'억원'],['평균 판결금',(totalAmt/total/1e8).toFixed(1),'억원']].map(([l,v,u])=>`<div class="kpi-card bg-[#F8FAFC] p-5"><p class="text-[10px] text-slate-500 font-bold uppercase tracking-tighter mb-1">${l}</p><div class="flex items-baseline gap-1"><span class="text-3xl font-outfit font-bold text-navy">${v}</span><span class="text-xs text-slate-400 font-outfit">${u}</span></div></div>`).join('')}</div>
+  <h2 class="text-lg font-bold text-navy mb-4">법원별 분포</h2>
+  <table><thead><tr><th>Court</th><th>Cases</th><th>Share</th></tr></thead><tbody>${courtRows.map(([c,n])=>`<tr><td>${c}</td><td class="font-outfit">${n}</td><td class="font-outfit">${(n/total*100).toFixed(1)}%</td></tr>`).join('')}</tbody></table>
+  <h2 class="text-lg font-bold text-navy mt-8 mb-4">Contractor Distribution</h2>
+  <table><thead><tr><th>Contractor</th><th>Cases</th><th>Share</th></tr></thead><tbody>${conRows.map(([c,n])=>`<tr><td>${c}</td><td class="font-outfit">${n}</td><td class="font-outfit">${(n/total*100).toFixed(1)}%</td></tr>`).join('')}</tbody></table>
+  <h2 class="text-lg font-bold text-navy mt-8 mb-4">AI Insights</h2>
+  <div class="ai-box" id="aiCommentary">Generating AI analysis...</div>
+  <p class="text-center text-[10px] text-slate-300 font-outfit mt-8 pt-4 border-t border-slate-100">Repair Insight Law / ${now} / Ninetynine Inc.</p>
+ </div>`;
+ try{const r=await fetch('/repair-law/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:`106건 건설하자 판례 통계: 평균 책임제한율 ${avgLR}%, 총 판결금 ${(totalAmt/1e8).toFixed(0)}억. 상위 법원: ${courtRows.slice(0,3).map(([c,n])=>c+'('+n+'건)').join(', ')}. 핵심 인사이트 3가지를 간결하게 정리.`})});if(r.ok){const d=await r.json();document.getElementById('aiCommentary').innerHTML=d.answer||d.response||''}}catch(e){document.getElementById('aiCommentary').textContent='(Server unavailable)'}
+}
+async function genContractor(){
+ const target=document.getElementById('filterSelect').value,matched=projects.filter(p=>p.contractor===target);
+ const lrs=matched.filter(p=>p.liability_ratio).map(p=>p.liability_ratio),avgLR=lrs.length?(lrs.reduce((a,b)=>a+b,0)/lrs.length*100).toFixed(1):'--';
+ const totalAmt=matched.reduce((s,p)=>s+(p.total_judgment||0),0),now=new Date().toLocaleDateString('ko-KR');
+ document.getElementById('reportArea').innerHTML=`<div class="report-preview border border-slate-100 rounded-sm p-10" id="reportContent">
+  <h1 class="text-2xl font-bold text-navy mb-2">${target} - Contractor Litigation Report</h1>
+  <p class="text-xs text-slate-400 font-outfit uppercase tracking-widest mb-8">${now} / ${matched.length} Cases</p>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-8">${[['Cases',matched.length,''],['Avg LR',avgLR,'%'],['총 판결금액',(totalAmt/1e8).toFixed(1),'B'],['Avg/Case',(totalAmt/matched.length/1e8).toFixed(1),'B']].map(([l,v,u])=>`<div class="kpi-card bg-[#F8FAFC] p-5"><p class="text-[10px] text-slate-500 font-bold uppercase tracking-tighter mb-1">${l}</p><div class="flex items-baseline gap-1"><span class="text-3xl font-outfit font-bold text-navy">${v}</span><span class="text-xs text-slate-400 font-outfit">${u}</span></div></div>`).join('')}</div>
+  <h2 class="text-lg font-bold text-navy mb-4">Case List</h2>
+  <table><thead><tr><th>ID</th><th>Project</th><th>Court</th><th>Date</th><th>LR</th><th>Amount</th></tr></thead><tbody>${matched.map(p=>`<tr><td class="font-outfit text-accent">${p.project_id}</td><td>${p.project_name||'--'}</td><td>${p.court_name||'--'}</td><td class="font-outfit">${p.judgment_date||'--'}</td><td class="font-outfit">${p.liability_ratio?(p.liability_ratio*100).toFixed(0)+'%':'--'}</td><td class="font-outfit text-warning">${((p.total_judgment||0)/1e8).toFixed(1)}B</td></tr>`).join('')}</tbody></table>
+  <h2 class="text-lg font-bold text-navy mt-8 mb-4">AI Insights</h2>
+  <div class="ai-box" id="aiCommentary">생성 중...</div>
+ </div>`;
+ try{const r=await fetch('/repair-law/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:`${target} 시공사 ${matched.length}건 분석: 평균 책임비율 ${avgLR}%, 총 판결금 ${(totalAmt/1e8).toFixed(1)}억. 패턴과 특이점을 분석.`})});if(r.ok){const d=await r.json();document.getElementById('aiCommentary').innerHTML=d.answer||d.response||''}}catch(e){document.getElementById('aiCommentary').textContent='(Server unavailable)'}
+}
+async function genDefect(){
+ const target=document.getElementById('filterSelect').value,now=new Date().toLocaleDateString('ko-KR');
+ let pred=null;try{const r=await fetch('/repair-law/api/predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({defect_type:target})});if(r.ok)pred=await r.json()}catch(e){}
+ const p=pred?.prediction||{};
+ let html=`<div class="report-preview border border-slate-100 rounded-sm p-10" id="reportContent"><h1 class="text-2xl font-bold text-navy mb-2">${target} - 하자유형별 분석 Report</h1><p class="text-xs text-slate-400 font-outfit uppercase tracking-widest mb-8">${now}</p>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-8">${[['Defect Count',p.matching_defects||'--',''],['Acceptance Rate',p.acceptance_rate||'--','%'],['Avg LR',p.liability_ratio?.avg||'--','%'],['Matching Projects',p.matching_projects||'--','']].map(([l,v,u])=>`<div class="kpi-card bg-[#F8FAFC] p-5"><p class="text-[10px] text-slate-500 font-bold uppercase tracking-tighter mb-1">${l}</p><div class="flex items-baseline gap-1"><span class="text-3xl font-outfit font-bold text-navy">${v}</span><span class="text-xs text-slate-400 font-outfit">${u}</span></div></div>`).join('')}</div>`;
+ if(pred?.similar_cases?.length){html+=`<h2 class="text-lg font-bold text-navy mb-4">Similar Cases</h2><table><thead><tr><th>ID</th><th>Project</th><th>Court</th><th>Contractor</th><th>LR</th></tr></thead><tbody>${pred.similar_cases.map(c=>`<tr><td class="font-outfit text-accent">${c.project_id}</td><td>${c.project_name||'--'}</td><td>${c.court_name||'--'}</td><td>${c.contractor||'--'}</td><td class="font-outfit">${c.lr?(c.lr*100).toFixed(0)+'%':'--'}</td></tr>`).join('')}</tbody></table>`}
+ html+=`<h2 class="text-lg font-bold text-navy mt-8 mb-4">AI Insights</h2><div class="ai-box" id="aiCommentary">생성 중...</div></div>`;
+ document.getElementById('reportArea').innerHTML=html;
+ try{const r=await fetch('/repair-law/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:`${target} 하자유형: ${p.matching_defects}건, 인용률 ${p.acceptance_rate}%, 평균 책임비율 ${p.liability_ratio?.avg}%. 판례 동향과 실무 시사점을 분석.`})});if(r.ok){const d=await r.json();document.getElementById('aiCommentary').innerHTML=d.answer||d.response||''}}catch(e){document.getElementById('aiCommentary').textContent='(Server unavailable)'}
+}
+async function exportPDF(){
+ const el=document.getElementById('reportContent');if(!el)return;
+ try{const canvas=await html2canvas(el,{scale:2,useCORS:true,backgroundColor:'#fff'});const{jsPDF}=window.jspdf;const pdf=new jsPDF('p','mm','a4');const w=pdf.internal.pageSize.getWidth()-20;const h=canvas.height*w/canvas.width;let srcY=0,pageH=pdf.internal.pageSize.getHeight()-20;while(srcY<canvas.height){const sliceH=Math.min(canvas.height-srcY,canvas.width*pageH/w);const slice=document.createElement('canvas');slice.width=canvas.width;slice.height=sliceH;slice.getContext('2d').drawImage(canvas,0,srcY,canvas.width,sliceH,0,0,canvas.width,sliceH);pdf.addImage(slice.toDataURL('image/png'),'PNG',10,10,w,sliceH*w/canvas.width);srcY+=sliceH;if(srcY<canvas.height)pdf.addPage()}pdf.save('litigation_report_'+new Date().toISOString().slice(0,10)+'.pdf')}catch(e){alert('PDF export failed: '+e.message)}
+}
+init();
+</script>
+</body>
+</html>

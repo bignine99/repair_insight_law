@@ -1,0 +1,674 @@
+{
+  "project": {
+    "project_id": "P026",
+    "case_no": "2017가합500728",
+    "case_name": "손해배상 등 청구",
+    "project_name": "계룡대림e편한세상",
+    "location": "계룡시 두마면 사계로 51 (두계리)",
+    "total_units": 1439,
+    "total_buildings": 15,
+    "use_approval_date": "2013-09-30",
+    "lawsuit_date": "2017-03-23",
+    "judgment_date": "2020-04-17",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제27민사부"
+  },
+  "parties": [
+    {
+      "party_name": "계룡대림e편한세상 아파트입주자대표회의",
+      "party_role": "원고",
+      "representative": "김용철",
+      "law_firm": "법무법인(유한) 영진",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9813
+    },
+    {
+      "party_name": "송도국제화복합단지개발 주식회사",
+      "party_role": "피고_발주자",
+      "representative": "장현근",
+      "law_firm": "김창식, 이대원",
+      "construction_scope": "분양",
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "하석주",
+      "law_firm": "법무법인(유한) 로고스",
+      "construction_scope": "신축공사 (롯데건설)",
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주식회사 한진중공업",
+      "party_role": "피고_시공사",
+      "representative": "이윤희",
+      "law_firm": "법무법인(유한) 로고스",
+      "construction_scope": "신축공사 (한진중공업)",
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "이재광",
+      "law_firm": "법무법인(유한) 로고스",
+      "construction_scope": "하자보증보험",
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용1.11",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "누름콘크리트 두께",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "변경시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "착공도면 150mm→준공 100mm, 사업계획변경 누락"
+      }
+    },
+    {
+      "defect_id": "공용2.13,2.22,4.77",
+      "work_type_major": "조경",
+      "work_type_detail": "조경수 식재",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "고사",
+      "warranty_year": "사용승인후",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "담보책임기간 내 보수완료, 이후 발생분"
+      }
+    },
+    {
+      "defect_id": "공용2.26",
+      "work_type_major": "도장",
+      "work_type_detail": "무늬코트",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "상도 누락 인정, 재료비 상당 감액"
+      }
+    },
+    {
+      "defect_id": "공용2.40,2.48,2.95,2.106,2.152",
+      "work_type_major": "마감",
+      "work_type_detail": "초벌미장",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "시방서 초벌바름 지시 위반"
+      }
+    },
+    {
+      "defect_id": "공용2.80,2.121,2.129",
+      "work_type_major": "방수",
+      "work_type_detail": "보호몰탈/시멘트몰탈",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "시멘트몰탈 18mm 미달"
+      }
+    },
+    {
+      "defect_id": "공용2.81",
+      "work_type_major": "단열",
+      "work_type_detail": "단열모르터/흡음뿜칠",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "10mm 기준 대비 8.14mm 시공"
+      }
+    },
+    {
+      "defect_id": "공용2.89",
+      "work_type_major": "도장",
+      "work_type_detail": "에폭시 라이닝",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "3mm 기준 위반, 시공비 차액 감액"
+      }
+    },
+    {
+      "defect_id": "공용2.91,전유1.20",
+      "work_type_major": "마감",
+      "work_type_detail": "타일 뒷채움",
+      "location_category": "기타",
+      "location_sub": "기타",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "12mm 기준 차액, 노무비 제외"
+      }
+    },
+    {
+      "defect_id": "공용3.06",
+      "work_type_major": "조경",
+      "work_type_detail": "침목/디딤목",
+      "location_category": "공용부분",
+      "location_sub": "옥탑",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "투광등 설치 파손 증거 부족, 하자 인정"
+      }
+    },
+    {
+      "defect_id": "공용3.17",
+      "work_type_major": "창호",
+      "work_type_detail": "점검구 문",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "기타",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "점검구 폐쇄로 유지관리 불가"
+      }
+    },
+    {
+      "defect_id": "공용3.20",
+      "work_type_major": "기타",
+      "work_type_detail": "화재 그을림",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "기타",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "시공과정 화재로 추인"
+      }
+    },
+    {
+      "defect_id": "공용3.22",
+      "work_type_major": "기타",
+      "work_type_detail": "우편반송함",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "4년 경과, 외력 파손 추정"
+      }
+    },
+    {
+      "defect_id": "공용3.31,3.32",
+      "work_type_major": "토목",
+      "work_type_detail": "카스토퍼",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [
+          "자연노화",
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "담보책임기간 만료 후 발생분"
+      }
+    },
+    {
+      "defect_id": "공용4.07",
+      "work_type_major": "마감",
+      "work_type_detail": "외벽 몰딩",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "물건투척 증거 부족, 하자 인정"
+      }
+    },
+    {
+      "defect_id": "공용4.19,전유1.37",
+      "work_type_major": "마감",
+      "work_type_detail": "타일 파손",
+      "location_category": "기타",
+      "location_sub": "기타",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "12mm 기준 보수비 조정"
+      }
+    },
+    {
+      "defect_id": "공용4.38",
+      "work_type_major": "마감",
+      "work_type_detail": "바닥 미장",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "바닥 불량, 콘크리트면만으로 부족"
+      }
+    },
+    {
+      "defect_id": "공용4.86",
+      "work_type_major": "마감",
+      "work_type_detail": "화강석 마감",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "기타",
+      "warranty_year": "사용승인후",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "환경요인"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "약품처리 보수 방식 감액"
+      }
+    },
+    {
+      "defect_id": "공용4.96",
+      "work_type_major": "토목",
+      "work_type_detail": "보도블록 포장",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "침하",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "일부 보수만으로 전체 완료 부족"
+      }
+    },
+    {
+      "defect_id": "공용4.99",
+      "work_type_major": "마감",
+      "work_type_detail": "화강석 이음면",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "담보책임기간 후 발생분"
+      }
+    },
+    {
+      "defect_id": "공용7.02",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "바닥 건식 균열",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "균열",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "0.3mm 이상만 산정, 유지관리 과실은 전체 책임제한 반영"
+      }
+    },
+    {
+      "defect_id": "공용8.02",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "벽체 누수 균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "defect_type": "누수",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "환경요인"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "습식균열, 습식주입 공법 인정"
+      }
+    },
+    {
+      "defect_id": "공용8.04",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "벽체 층간 균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "defect_type": "균열",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "조면처리 미비, 시공하자"
+      }
+    },
+    {
+      "defect_id": "전유1.07",
+      "work_type_major": "전기",
+      "work_type_detail": "플렉시블 전선관",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "전선 노출, 내구성 저하"
+      }
+    },
+    {
+      "defect_id": "전유1.08",
+      "work_type_major": "건축",
+      "work_type_detail": "점검구",
+      "location_category": "전유부분",
+      "location_sub": "기타",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "내시경 점검구 설치로 도면 취지 충족"
+      }
+    },
+    {
+      "defect_id": "전유1.28",
+      "work_type_major": "마감",
+      "work_type_detail": "온돌마루",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "사용자과실 입증 부족, 철거재시공 인정"
+      }
+    },
+    {
+      "defect_id": "전유1.44",
+      "work_type_major": "가구",
+      "work_type_detail": "욕실 거울",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "기타",
+      "warranty_year": "사용승인후",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "자재불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "두께 3mm 반영 감액"
+      }
+    },
+    {
+      "defect_id": "전유1.49",
+      "work_type_major": "설비",
+      "work_type_detail": "위생기구",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "안내문만으로 사용자과실 불인정"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "1년차",
+      "bond_period_start": "2013-10-10",
+      "bond_period_end": "2014-10-09",
+      "bond_amount": 1289682408,
+      "work_scope": "사용검사일로부터 1년"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "2년차",
+      "bond_period_start": "2013-10-10",
+      "bond_period_end": "2014-10-09",
+      "bond_amount": 3224206023,
+      "work_scope": "사용검사일로부터 2년"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "3년차",
+      "bond_period_start": "2013-10-10",
+      "bond_period_end": "2014-10-09",
+      "bond_amount": 2579364827,
+      "work_scope": "사용검사일로부터 3년"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "4년차",
+      "bond_period_start": "2013-10-10",
+      "bond_period_end": "2014-10-09",
+      "bond_amount": 1934523613,
+      "work_scope": "사용검사일로부터 4년"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "5년차",
+      "bond_period_start": "2013-10-10",
+      "bond_period_end": "2014-10-09",
+      "bond_amount": 1934523613,
+      "work_scope": "사용검사일로부터 5년"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "10년차",
+      "bond_period_start": "2013-10-10",
+      "bond_period_end": "2014-10-09",
+      "bond_amount": 1934523613,
+      "work_scope": "사용검사일로부터 10년"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "송도국제화복합단지개발 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 3059740000,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "송도국제화복합단지개발 주식회사",
+      "area_type": "전유부분",
+      "warranty_year": null,
+      "repair_cost_subtotal": 232203753,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    },
+    {
+      "responsible_party": "송도국제화복합단지개발 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 2791909451,
+      "repair_cost_adjusted": 2233527560,
+      "joint_liability_amount": null,
+      "final_liability_amount": 2233527560
+    },
+    {
+      "responsible_party": "롯데건설 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 2791909451,
+      "repair_cost_adjusted": 2233527560,
+      "joint_liability_amount": null,
+      "final_liability_amount": 2233527560
+    },
+    {
+      "responsible_party": "주식회사 한진중공업",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 2791909451,
+      "repair_cost_adjusted": 2233527560,
+      "joint_liability_amount": null,
+      "final_liability_amount": 2233527560
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 454961001,
+      "repair_cost_adjusted": 454961001,
+      "joint_liability_amount": 421450400,
+      "final_liability_amount": 454961001
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 27,
+    "has_appendix_table": true,
+    "appendix_pages": "44-67",
+    "extraction_confidence": "high",
+    "extraction_notes": "계룡대림e편한세상 1439세대. 송도국제화+롯데건설+한진중공업. 책임제한80% 일괄. 채권양도98.13%. 주택도시보증공사 연대채무 포함."
+  }
+}

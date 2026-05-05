@@ -1,0 +1,334 @@
+{
+  "project": {
+    "project_id": "P013",
+    "case_no": "2016가합4643",
+    "case_name": "하자보수에 갈음하는 손해배상 등",
+    "project_name": "당진롯데캐슬아파트",
+    "location": "당진시 송악읍 반촌로 108(반촌리)",
+    "total_units": 706,
+    "total_buildings": 11,
+    "use_approval_date": "2012-04-10",
+    "lawsuit_date": "2015-07-17",
+    "judgment_date": "2017-10-25",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제19민사부"
+  },
+  "parties": [
+    {
+      "party_name": "당진롯데캐슬아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "강용만",
+      "law_firm": "변호사 김남식, 신미연, 정지숙, 우지연",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9786
+    },
+    {
+      "party_name": "아시아신탁 주식회사",
+      "party_role": "피고_발주자",
+      "representative": "배일규",
+      "law_firm": null,
+      "construction_scope": null,
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "하석주",
+      "law_firm": "법무법인 민주",
+      "construction_scope": null,
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "김선덕",
+      "law_firm": "법무법인 민주",
+      "construction_scope": null,
+      "liability_ratio": 0.75,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용19,20",
+      "work_type_major": "균열",
+      "work_type_detail": "천정 스라브 균열/누수균열",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "균열",
+      "warranty_year": "사용승인후",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "건식균열 분류 인정 감액"
+      }
+    },
+    {
+      "defect_id": "공용47",
+      "work_type_major": "마감",
+      "work_type_detail": "바닥 석재",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인후",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "더 낮은 단가 적용 감액"
+      }
+    },
+    {
+      "defect_id": "공용48",
+      "work_type_major": "마감",
+      "work_type_detail": "바닥 타일",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "defect_type": "파손",
+      "warranty_year": "2년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "담보책임기간 내 발생 인정"
+      }
+    },
+    {
+      "defect_id": "공용78",
+      "work_type_major": "설비",
+      "work_type_detail": "각종 배관류",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "보온재 미시공 등 배관 불량"
+      }
+    },
+    {
+      "defect_id": "공용85",
+      "work_type_major": "소방",
+      "work_type_detail": "소화전함",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "충돌 위험 보호대 필요"
+      }
+    },
+    {
+      "defect_id": "공용102",
+      "work_type_major": "조경",
+      "work_type_detail": "목재데크",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "파손",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "담보책임기간 내 하자"
+      }
+    },
+    {
+      "defect_id": "공용105,125",
+      "work_type_major": "조경",
+      "work_type_detail": "조경수",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "고사",
+      "warranty_year": "사용승인후",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.75,
+        "cause_note": "수량 오류 수정, 환경요인 책임제한"
+      }
+    },
+    {
+      "defect_id": "공용121",
+      "work_type_major": "창호",
+      "work_type_detail": "인방",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "U-블럭 반영 수량 조정"
+      }
+    },
+    {
+      "defect_id": "공용146,147,148",
+      "work_type_major": "방수",
+      "work_type_detail": "도막방수",
+      "location_category": "공용부분",
+      "location_sub": "지붕",
+      "defect_type": "변경시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "부실시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "두께부족 내구성 저하 인정"
+      }
+    },
+    {
+      "defect_id": "공용152~165,전유72~74",
+      "work_type_major": "방수",
+      "work_type_detail": "시멘트 액체방수",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "시방서 기준 두께 부족, 성능 저하 인정"
+      }
+    },
+    {
+      "defect_id": "공용149,150,163",
+      "work_type_major": "조적",
+      "work_type_detail": "시멘트몰탈",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "defect_type": "부실시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "평균두께 기준 충족"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "당진군수",
+      "warranty_year": "1년차",
+      "bond_period_start": "2012-04-10",
+      "bond_period_end": "2013-04-09",
+      "bond_amount": 328207737,
+      "work_scope": "하자보수"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "당진군수",
+      "warranty_year": "2년차",
+      "bond_period_start": "2012-04-10",
+      "bond_period_end": "2014-04-09",
+      "bond_amount": 820519334,
+      "work_scope": "하자보수"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "당진군수",
+      "warranty_year": "3년차",
+      "bond_period_start": "2012-04-10",
+      "bond_period_end": "2015-04-09",
+      "bond_amount": 656415467,
+      "work_scope": "하자보수"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "당진군수",
+      "warranty_year": "4년차",
+      "bond_period_start": "2012-04-10",
+      "bond_period_end": "2016-04-09",
+      "bond_amount": 492311600,
+      "work_scope": "하자보수"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "당진군수",
+      "warranty_year": "5년차",
+      "bond_period_start": "2012-04-10",
+      "bond_period_end": "2017-04-09",
+      "bond_amount": 492311600,
+      "work_scope": "하자보수"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "당진군수",
+      "warranty_year": "10년차",
+      "bond_period_start": "2012-04-10",
+      "bond_period_end": "2022-04-09",
+      "bond_amount": 492311600,
+      "work_scope": "하자보수"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "아시아신탁 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 1952725738,
+      "repair_cost_adjusted": 1464544303,
+      "joint_liability_amount": 535543339,
+      "final_liability_amount": 1464544303
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 546433170,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": 535543339,
+      "final_liability_amount": 10889831
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 11,
+    "has_appendix_table": true,
+    "appendix_pages": "16-20",
+    "extraction_confidence": "high",
+    "extraction_notes": "롯데건설 소 각하(채권자대위권 요건 불비). 1~3년차 제척기간 도과 기각."
+  }
+}

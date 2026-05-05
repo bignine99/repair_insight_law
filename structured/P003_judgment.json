@@ -1,0 +1,305 @@
+{
+  "project": {
+    "project_id": "P003",
+    "case_no": "2014가합3312",
+    "case_name": "손해배상(기) 등",
+    "project_name": "장산1차롯데낙천대아파트",
+    "location": "부산 해운대구 반여로 133",
+    "total_units": 1198,
+    "total_buildings": null,
+    "use_approval_date": "2004-10-27",
+    "lawsuit_date": null,
+    "judgment_date": "2017-11-10",
+    "court_name": "부산지방법원 동부지원",
+    "court_division": "제2민사부"
+  },
+  "parties": [
+    {
+      "party_name": "장산1차롯데낙천대아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "조영진",
+      "law_firm": "법무법인 청률",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.828
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "김치현",
+      "law_firm": "법무법인 정인",
+      "construction_scope": null,
+      "liability_ratio": 0.4,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "서울보증보험 주식회사",
+      "party_role": "피고_보증기관",
+      "representative": "김병기",
+      "law_firm": "법무법인 정인",
+      "construction_scope": null,
+      "liability_ratio": 0.4,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용1-1,1-7,1-27,1-29",
+      "work_type_major": "도장",
+      "work_type_detail": "천장 도장마감",
+      "location_category": "공용부분",
+      "defect_type": "기타",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용1-6,1-12",
+      "work_type_major": "마감",
+      "work_type_detail": "에폭시 바닥",
+      "location_category": "공용부분",
+      "defect_type": "파손",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실",
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      }
+    },
+    {
+      "defect_id": "공용1-109",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "외벽 층간 균열",
+      "location_category": "공용부분",
+      "defect_type": "균열",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "환경요인",
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      }
+    },
+    {
+      "defect_id": "공용1-221",
+      "work_type_major": "토목",
+      "work_type_detail": "아스콘 포장",
+      "location_category": "공용부분",
+      "defect_type": "부실시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용1-224",
+      "work_type_major": "토목",
+      "work_type_detail": "과속방지턱",
+      "location_category": "공용부분",
+      "defect_type": "부실시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "부실시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용1-241",
+      "work_type_major": "조경",
+      "work_type_detail": "수목 식재",
+      "location_category": "공용부분",
+      "defect_type": "고사",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "환경요인",
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      }
+    },
+    {
+      "defect_id": "공용1-247",
+      "work_type_major": "기타",
+      "work_type_detail": "종합안내표지판",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용1-278~280",
+      "work_type_major": "설비",
+      "work_type_detail": "냉난방/환기",
+      "location_category": "공용부분",
+      "defect_type": "기타",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "설계변경",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유2-26",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실 천정",
+      "location_category": "전유부분",
+      "defect_type": "결로",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "전유2-28",
+      "work_type_major": "마감",
+      "work_type_detail": "욕실 거울",
+      "location_category": "전유부분",
+      "defect_type": "파손",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.4
+      }
+    },
+    {
+      "defect_id": "전유2-75,2-86",
+      "work_type_major": "마감",
+      "work_type_detail": "발코니 바닥 타일",
+      "location_category": "전유부분",
+      "defect_type": "균열",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    },
+    {
+      "defect_id": "공용 공통",
+      "work_type_major": "도장",
+      "work_type_detail": "도색공사",
+      "location_category": "공용부분",
+      "defect_type": "기타",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "1년차",
+      "bond_period_start": "2004-10-30",
+      "bond_period_end": "2005-10-29",
+      "bond_amount": 423916280,
+      "work_scope": "공동주택하자보증금"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "2년차",
+      "bond_period_start": "2004-10-30",
+      "bond_period_end": "2006-10-29",
+      "bond_amount": 423916280,
+      "work_scope": "공동주택하자보증금"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "3년차",
+      "bond_period_start": "2004-10-30",
+      "bond_period_end": "2007-10-29",
+      "bond_amount": 635874440,
+      "work_scope": "공동주택하자보증금"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "5년차",
+      "bond_period_start": "2004-10-30",
+      "bond_period_end": "2009-10-29",
+      "bond_amount": 317937210,
+      "work_scope": "공동주택하자보증금"
+    },
+    {
+      "bond_type": "하자보증보험증권",
+      "issuer": "서울보증보험 주식회사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "10년차",
+      "bond_period_start": "2004-10-30",
+      "bond_period_end": "2014-10-29",
+      "bond_amount": 317937210,
+      "work_scope": "공동주택하자보증금"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "롯데건설 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 657498591,
+      "repair_cost_adjusted": 262999436,
+      "joint_liability_amount": 207243893,
+      "final_liability_amount": 262999436
+    },
+    {
+      "responsible_party": "서울보증보험 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 518109734,
+      "repair_cost_adjusted": 207243893,
+      "joint_liability_amount": 207243893,
+      "final_liability_amount": 207243893
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 12,
+    "has_appendix_table": true,
+    "appendix_pages": "21-30",
+    "extraction_confidence": "high",
+    "extraction_notes": "판결문 쟁점 12건 추출"
+  }
+}

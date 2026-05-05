@@ -1,0 +1,290 @@
+{
+  "project": {
+    "project_id": "P009",
+    "case_no": "2021나2030854(환송심), 원심 2015가합532295",
+    "case_name": "손해배상(기)",
+    "project_name": "청주푸르지오캐슬아파트",
+    "location": "청주시 서원구 예체로 68(사직동, 청주푸르지오캐슬아파트)",
+    "total_units": null,
+    "total_buildings": 5,
+    "use_approval_date": "2010-11-19",
+    "lawsuit_date": "2015-05-22",
+    "judgment_date": "2021-12-10",
+    "court_name": "서울고등법원",
+    "court_division": "제27민사부"
+  },
+  "parties": [
+    {
+      "party_name": "청주푸르지오캐슬아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "김태순",
+      "law_firm": "법무법인 메리트, 법무법인 상승",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "원고(피항소인 겸 부대항소인)",
+      "firm_name": "메리트,"
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "하석주",
+      "law_firm": "법무법인 민주",
+      "construction_scope": "4, 5단지 시공",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_시공사(4,5단지)",
+      "contractor_group": "롯데건설",
+      "firm_name": "민주"
+    },
+    {
+      "party_name": "주식회사 대우건설",
+      "party_role": "피고_시공사",
+      "representative": "김형",
+      "law_firm": "법무법인 화인",
+      "construction_scope": "1, 2, 3단지 시공",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_시공사(1,2,3단지)",
+      "contractor_group": "대우건설",
+      "firm_name": "화인"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "대우공용176/롯데공용50",
+      "work_type_major": "마감",
+      "work_type_detail": "각 동 계단실/EV홀 벽체/천장 무늬코트 미시공 및 시공불량(중도입자 탈락)",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "1심 감정인 결과 채택(정상시공 확인), 자연적 중도탈락 가능",
+        "secondary_causes": [
+          "당심 감정인 50% 인정 불합리"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "복도/계단실",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "계단실",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "계단실"
+    },
+    {
+      "defect_id": "대우공용34/롯데공용41",
+      "work_type_major": "방수",
+      "work_type_detail": "각 동 옥상 바닥/방수턱/벽체 노출 우레탄 방수 두께 부족시공",
+      "location_category": "공용부분",
+      "defect_type": "규격불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "2006년 시방서 자재량 기준 두께 부족 인정(당심 감정인 채택)",
+        "secondary_causes": [
+          "캐노피 부분: 원심 두께 적용(1심 감정인 측정값)"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "옥상",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "옥탑",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "방수코킹공사",
+      "work_type_standard_code": "1-08",
+      "location_space": "옥상"
+    },
+    {
+      "defect_id": "전유85",
+      "work_type_major": "소방",
+      "work_type_detail": "각 세대 실내 대피공간 스프링클러 미시공",
+      "location_category": "전유부분",
+      "defect_type": "미시공",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "도면에 발코니 대피공간 스프링클러 설치 지시 없음",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "세대내부",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "소방공사",
+      "work_class_code": "6",
+      "work_type_standard": "소화설비공사",
+      "work_type_standard_code": "6-03",
+      "location_space": "세대내부"
+    },
+    {
+      "defect_id": "대우공용186/롯데공용180",
+      "work_type_major": "기계설비",
+      "work_type_detail": "세대 피트 내부 배수 배관 시공불량(점검구 누락)",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "사용승인도면에 점검구 시공 지시 없음, 적법 시공 확인",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "기계설비공사",
+      "work_class_code": "5",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "5-01",
+      "location_space": null
+    },
+    {
+      "defect_id": "대우전유40",
+      "work_type_major": "기계설비",
+      "work_type_detail": "각 세대 주방 바닥 히팅 온수관 보온 미시공(대우건설)",
+      "location_category": "전유부분",
+      "defect_type": "미시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "1심 감정인 결과 9,990,626원 채택(당심보다 합리적)",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "세대내부",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "기계설비공사",
+      "work_class_code": "5",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "5-01",
+      "location_space": "세대내부"
+    },
+    {
+      "defect_id": "롯데전유40",
+      "work_type_major": "기계설비",
+      "work_type_detail": "각 세대 주방 바닥 히팅 온수관 보온 미시공(롯데건설)",
+      "location_category": "전유부분",
+      "defect_type": "미시공",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "1심 현장조사 정상시공 확인(당심은 대우 결과를 롯데에 적용→불합리)",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "세대내부",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "기계설비공사",
+      "work_class_code": "5",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "5-01",
+      "location_space": "세대내부"
+    },
+    {
+      "defect_id": "대우공용111",
+      "work_type_major": "조경",
+      "work_type_detail": "단지 내 조경부 변경식재(대우건설)",
+      "location_category": "공용부분",
+      "defect_type": "변경시공",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "당심 감정인 현장확인, 재료비 차액 10,563,473원 인정",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "단지조경",
+      "warranty_year_raw": "사용승인전",
+      "location_sub_raw": "단지내",
+      "item_type": "하자",
+      "work_class": "조경공사",
+      "work_class_code": "3",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "3-01",
+      "location_space": "외부단지"
+    },
+    {
+      "defect_id": "대우공용80",
+      "work_type_major": "토목",
+      "work_type_detail": "1단지 보강토 그리드 부실로 인한 배부름 현상",
+      "location_category": "공용부분",
+      "defect_type": "시공불량",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "당심 감정인 면적 490㎡ 기준 130,045,894원 인정(중요 하자)",
+        "secondary_causes": [
+          "시간 경과에 따른 하자면적 확대"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": null
+      },
+      "warranty_year": "2년차",
+      "location_sub": "단지조경",
+      "location_sub_raw": "단지내",
+      "item_type": "하자",
+      "work_class": "토목공사",
+      "work_class_code": "2",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "2-01",
+      "location_space": "외부단지"
+    },
+    {
+      "defect_id": "롯데공용182",
+      "work_type_major": "토목",
+      "work_type_detail": "공동구 내부 바닥 배수시설(트렌치) 누락",
+      "location_category": "공용부분",
+      "defect_type": "미시공",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "사용승인도면 공동구 평면도에 트렌치 표기 없음",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year": "사용검사전",
+      "location_sub": "기타",
+      "warranty_year_raw": "사용승인전",
+      "item_type": "하자",
+      "work_class": "토목공사",
+      "work_class_code": "2",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "2-01",
+      "location_space": null
+    }
+  ],
+  "warranty_bonds": [],
+  "liability_aggregation": [
+    {
+      "responsible_party": "롯데건설 주식회사 + 대우건설 주식회사(연대)",
+      "area_type": "환송 부분(국민주택규모 초과 세대 사용검사 후 하자)",
+      "warranty_year": null,
+      "repair_cost_subtotal": null,
+      "repair_cost_adjusted": 101811342,
+      "joint_liability_amount": 101811342,
+      "final_liability_amount": 101811342
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 9,
+    "has_appendix_table": true,
+    "appendix_pages": "20-63",
+    "extraction_confidence": "medium",
+    "extraction_notes": "대법원 파기환송심(4심). 심판대상: 국민주택규모 초과 세대의 사용검사 후 하자 부분만. 원심 인용 다수. 주문 연대배상 101,811,342원. 가지급물반환 340,450,192원. 하자보수비 총괄: 대우 2,662,455,078원 + 롯데 2,306,347,952원 = 4,968,803,030원. 채권자대위 구조(조합→피고 시공사). 책임제한비율 본문 미명시(1심 인용). 제척기간 도과 주장 배척(하자발생기간 해석). HUG 보증 부분은 항소취하로 분리확정."
+  }
+}

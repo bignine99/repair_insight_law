@@ -1,0 +1,255 @@
+{
+  "project": {
+    "project_id": "P025",
+    "case_no": "2017가합101381",
+    "case_name": "하자보수금 등",
+    "project_name": "동편마을4단지아파트",
+    "location": "안양시 동안구 동편로 135(관양동)",
+    "total_units": 711,
+    "total_buildings": null,
+    "use_approval_date": "2012-03-19",
+    "lawsuit_date": null,
+    "judgment_date": "2019-05-17",
+    "court_name": "수원지방법원 안양지원",
+    "court_division": "제1민사부"
+  },
+  "parties": [
+    {
+      "party_name": "동편마을4단지아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "박영길",
+      "law_firm": "법무법인 로원",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9309
+    },
+    {
+      "party_name": "한국토지주택공사",
+      "party_role": "피고_발주자",
+      "representative": "박상우",
+      "law_firm": "법무법인 공유",
+      "construction_scope": "분양",
+      "liability_ratio": null,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "하석주",
+      "law_firm": "법무법인 남산",
+      "construction_scope": "신축공사 시공",
+      "liability_ratio": null,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용002~004,전유03",
+      "work_type_major": "마감",
+      "work_type_detail": "결로 및 곰팡이",
+      "location_category": "기타",
+      "location_sub": "기타",
+      "defect_type": "결로",
+      "warranty_year": "사용승인후",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "비단열 공간이라도 기능/미관상 지장, 하자 인정"
+      }
+    },
+    {
+      "defect_id": "공용045~047,051,053",
+      "work_type_major": "조경",
+      "work_type_detail": "조경식재 및 시설물",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "기타",
+      "warranty_year": "2년차",
+      "judgment_result": "PARTIAL",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "보수완료 부분 제외, 조경토 침하/유실만 인정"
+      }
+    },
+    {
+      "defect_id": "공용094",
+      "work_type_major": "조경",
+      "work_type_detail": "조경수 식재",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "준공도면 대비 미식재 확인, 사용검사전 하자"
+      }
+    },
+    {
+      "defect_id": "공용107",
+      "work_type_major": "토목",
+      "work_type_detail": "카스토퍼",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "변경시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "변경시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "설계변경 미반영, 준공도면 기준 상이시공 하자"
+      }
+    },
+    {
+      "defect_id": "공용108",
+      "work_type_major": "건축",
+      "work_type_detail": "램프 연석",
+      "location_category": "공용부분",
+      "location_sub": "지하층",
+      "defect_type": "변경시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "변경시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "기준높이 초과, 차량범퍼 파손 안전지장 가능"
+      }
+    },
+    {
+      "defect_id": "공용109",
+      "work_type_major": "건축",
+      "work_type_detail": "단 높이",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "defect_type": "변경시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "도면 기준은 내부측, 외부측 기준 없음"
+      }
+    },
+    {
+      "defect_id": "전유32",
+      "work_type_major": "기타",
+      "work_type_detail": "선보수",
+      "location_category": "전유부분",
+      "location_sub": "기타",
+      "defect_type": "기타",
+      "warranty_year": "사용승인후",
+      "judgment_result": "REJECTED_USER",
+      "cause_profile": {
+        "primary_cause": "기타",
+        "secondary_causes": [
+          "사용자과실"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "원인/시기 입증부족, 지출증빙 적정성 불가"
+      }
+    },
+    {
+      "defect_id": "전유33",
+      "work_type_major": "마감",
+      "work_type_detail": "싱크대 마감",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "분진방지 에폭시 페인트 2회 기준 보수비 인정"
+      }
+    },
+    {
+      "defect_id": "전유34",
+      "work_type_major": "마감",
+      "work_type_detail": "조적벽체 줄눈/초벌미장",
+      "location_category": "전유부분",
+      "location_sub": "기타",
+      "defect_type": "미시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "전문시방서 위반, 줄눈빈틈 충전누락 확인"
+      }
+    },
+    {
+      "defect_id": "전유42",
+      "work_type_major": "설비",
+      "work_type_detail": "루버창",
+      "location_category": "전유부분",
+      "location_sub": "기타",
+      "defect_type": "기타",
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "규격기준 위반 없음, 일부세대 불편만으로 불충분"
+      }
+    },
+    {
+      "defect_id": "전유54",
+      "work_type_major": "전기",
+      "work_type_detail": "가요 전선관",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "defect_type": "변경시공",
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "전문시방서 접속 명시, 불완전시공 하자 인정"
+      }
+    }
+  ],
+  "warranty_bonds": [],
+  "liability_aggregation": [
+    {
+      "responsible_party": "한국토지주택공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": null,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": null,
+      "final_liability_amount": null
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 11,
+    "has_appendix_table": true,
+    "appendix_pages": "6-17",
+    "extraction_confidence": "high",
+    "extraction_notes": "동편마을4단지. 한국토지주택공사+롯데건설. 책임제한비율 미명시. 채권양도 93.09%."
+  }
+}

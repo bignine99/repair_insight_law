@@ -1,0 +1,268 @@
+{
+  "project": {
+    "project_id": "P090",
+    "case_no": "2021가합529818",
+    "case_name": "손해배상(기)",
+    "project_name": "해운대자이2차아파트",
+    "location": "부산 해운대구 해운대로469번길 110(우동)",
+    "total_units": 813,
+    "total_buildings": 8,
+    "use_approval_date": "2018-01-31",
+    "lawsuit_date": "2021-05-26",
+    "judgment_date": "2023-09-21",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제47민사부"
+  },
+  "parties": [
+    {
+      "party_name": "해운대자이2차아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "김진명(대표자)",
+      "law_firm": "법무법인 황해(담당변호사 조준상,황규현,박민주)",
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.9956,
+      "firm_name": "황해"
+    },
+    {
+      "party_name": "우동6구역주택재개발정비사업조합",
+      "party_role": "피고_분양자",
+      "representative": "홍성숙(대표청산인)",
+      "law_firm": null,
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_분양자(조합, 해산→청산종결→무자력/§9③)",
+      "developer_type": "재개발조합"
+    },
+    {
+      "party_name": "지에스건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "임병용,허창수(대표이사)",
+      "law_firm": "법무법인 거산(담당변호사 김태현)",
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_시공사(§9③ 조합해산→직접책임)",
+      "contractor_group": "GS건설",
+      "firm_name": "거산"
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증사",
+      "representative": "이재광(사장)",
+      "law_firm": "법무법인 거산",
+      "liability_ratio": 0.8,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증",
+      "guarantor_group": "주택도시보증공사",
+      "firm_name": "거산"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "조합해산_시공사직접책임",
+      "work_type_major": "법리",
+      "work_type_detail": "우동6구역조합=2019.3.16해산, 2020.1.8청산종결→§9③ 해산사유→GS건설 직접 책임",
+      "location_category": null,
+      "location_sub": "시공사직접책임",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "시공사 직접책임",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "액체방수_4mm기준",
+      "work_type_major": "방수",
+      "work_type_detail": "[공용3-4,3-7,전유1-40-2] 2013표준시방서=4mm. 벽6mm 배척. 특기시방서 미인정. 노무비 포함",
+      "location_category": "공용+전유",
+      "location_sub": "세대내부",
+      "warranty_year": "해당없음",
+      "judgment_result": "PARTIAL",
+      "judgment_result_raw": "PARTIAL(4mm기준)",
+      "warranty_year_raw": "변경시공",
+      "location_category_raw": "공용/전유",
+      "location_sub_raw": "방수",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "방수코킹공사",
+      "work_type_standard_code": "1-08",
+      "location_space": null
+    },
+    {
+      "defect_id": "도막방수_3mm기준_저가재료적용",
+      "work_type_major": "방수",
+      "work_type_detail": "[공용3-2,3-3,3-6,3-8,전유1-40-1,3-5] 표준시방서=3mm/3회바름. 제조사시방서(2mm/2회)배척. 대법원(저렴보수가능시)→감정인 보완단가 적용→감액",
+      "location_category": "공용+전유",
+      "location_sub": "세대내부",
+      "warranty_year": "해당없음",
+      "judgment_result": "PARTIAL",
+      "judgment_result_raw": "PARTIAL(감액)",
+      "warranty_year_raw": "변경시공",
+      "location_category_raw": "공용/전유",
+      "location_sub_raw": "방수",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "방수코킹공사",
+      "work_type_standard_code": "1-08",
+      "location_space": null
+    },
+    {
+      "defect_id": "타일_뒤채움_100%",
+      "work_type_major": "건축",
+      "work_type_detail": "[전유1-1] 표준시방서=빈틈없이. 80%=최소기준. 뒤채움부족→들뜸/탈락 초래→100%기준 인정",
+      "location_category": "전유부분",
+      "location_sub": "마감상세",
+      "warranty_year": "해당없음",
+      "judgment_result": "ACCEPTED",
+      "work_type_major_raw": "건축/타일",
+      "warranty_year_raw": "변경시공",
+      "location_sub_raw": "타일",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "타일공사",
+      "work_type_standard_code": "1-10",
+      "location_space": null
+    },
+    {
+      "defect_id": "층간균열_충전식",
+      "work_type_major": "건축",
+      "work_type_detail": "[공용1-106,1-108] 0.3mm미만 포함. 방수키 시공→BUT 외기유입/결로/단열저하 미차단. 표면처리=근본보수 불가→충전식 인정. 건설감정실무(2016)기준",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "warranty_year": "10년차",
+      "judgment_result": "ACCEPTED",
+      "work_type_major_raw": "건축/구조",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "철근콘크리트공사",
+      "work_type_standard_code": "1-03",
+      "location_space": "외벽"
+    },
+    {
+      "defect_id": "대피공간_도어체크_미시공_배제",
+      "work_type_major": "건축",
+      "work_type_detail": "[전유1-3] 설계도면 미지시. 국토부 유권해석(2018.1.23이후)=사업승인 이전 적용 불가. 대피공간=최종목적지→재실자 직접폐쇄→하자 배제",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "warranty_year": "해당없음",
+      "judgment_result": "REJECTED",
+      "work_type_major_raw": "건축/방화",
+      "warranty_year_raw": "미시공",
+      "location_sub_raw": "방화문",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "공통공사",
+      "work_type_standard_code": "1-01",
+      "location_space": "세대내부"
+    },
+    {
+      "defect_id": "상가_하자_별도판단_기각",
+      "work_type_major": "법리",
+      "work_type_detail": "상가15세대 중 5세대 양수→BUT 감정서=아파트만 대상. 상가 하자 입증 부족→청구기각",
+      "location_category": null,
+      "location_sub": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "REJECTED",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "상가",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    },
+    {
+      "defect_id": "제척기간_2_3년차_도과",
+      "work_type_major": "법리",
+      "work_type_detail": "2~5차 양도세대 일부: 사용검사2018.1.31→2,3년차 제척기간 도과. 공용32.8M+전유36.0M=68.8M 소멸",
+      "location_category": null,
+      "location_sub": "법리/비용",
+      "warranty_year": "3년차",
+      "judgment_result": "PARTIAL",
+      "judgment_result_raw": "PARTIAL(도과)",
+      "work_type_major_raw": "법리",
+      "warranty_year_raw": "2~3년차",
+      "location_category_raw": "법리",
+      "location_sub_raw": "제척기간",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 722824651,
+      "judgment_amount": null,
+      "status": "80%적용",
+      "bond_type_raw": "하자보수보증(2년)",
+      "bond_year": 2
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1927532401,
+      "judgment_amount": null,
+      "status": "80%적용",
+      "bond_type_raw": "하자보수보증(3년)",
+      "bond_year": 3
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1204707751,
+      "judgment_amount": null,
+      "status": "80%적용",
+      "bond_type_raw": "하자보수보증(5년)",
+      "bond_year": 5
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 963766201,
+      "judgment_amount": null,
+      "status": "80%적용",
+      "bond_type_raw": "하자보수보증(10년)",
+      "bond_year": 10
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "우동6구역조합(분양자, 해산→청산종결)",
+      "area_type": "채권양도809.5세대(99.56%)",
+      "final_liability_amount": 2906364405,
+      "notes": "조합 단독(해산전 하자보수비용 기준). 민법 연5%→판결선고일 후 연12%"
+    },
+    {
+      "responsible_party": "GS건설(시공사, §9③ 조합해산→직접책임, 공동)",
+      "area_type": "채권양도809.5세대(99.56%)",
+      "final_liability_amount": 2587029141,
+      "notes": "하자보수비3,233M×80%=2,587M. 조합과 공동. 5차양도 제척기간 도과 공제. 민법 연5%→판결선고일 후 연12%"
+    },
+    {
+      "responsible_party": "주택도시보증공사(보증, 공동+단독)",
+      "area_type": "사용검사 후 하자(2~10년)",
+      "final_liability_amount": 931891170,
+      "notes": "공동873M+단독58.5M=931M. 80%적용. 상법 연6%→판결선고일 후 연12%"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 8,
+    "has_appendix_table": true,
+    "appendix_pages": "별지1~5",
+    "extraction_confidence": "high",
+    "extraction_notes": "83페이지 추출. 서울중앙지방법원. 재개발조합(해산/청산종결)+GS건설(시공)+주택도시보증공사. 상가15세대 별도판단(기각). 주요 판시: (1)80%책임제한, (2)조합해산→§9③ GS건설직접, (3)액체방수4mm, (4)도막방수3mm(저가재료적용), (5)타일100%, (6)층간균열 충전식, (7)대피공간 도어체크 배제(2018.1.23이전 사업승인)"
+  }
+}

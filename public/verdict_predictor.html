@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>판결 예측 시뮬레이터 — Construction Defect Analysis</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+    <script>
+        tailwind.config = { theme: { extend: {
+            colors: { navy: '#061E4A', accent: '#3B82F6', emerald: '#10B981', warning: '#F97316' },
+            fontFamily: { sans: ['Pretendard','Noto Sans KR','sans-serif'], outfit: ['Outfit','sans-serif'] }
+        } } }
+    </script>
+    <style>
+        body { background-color: #FFFFFF; color: #1E293B; -webkit-font-smoothing: antialiased; }
+        .header-title { font-size: 26pt; color: #061E4A; font-weight: 700; letter-spacing: -0.02em; }
+        .kpi-card { border-bottom: 3px solid #E2E8F0; transition: all 0.3s ease; }
+        .kpi-card:hover { border-bottom-color: #061E4A; }
+        .method-card { border: 1px solid #F1F5F9; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .method-card:hover { border-color: #3B82F6; box-shadow: 0 15px 30px -5px rgba(0,0,0,0.05); }
+        .range-track { height: 6px; background: #F1F5F9; border-radius: 3px; position: relative; }
+        .range-fill { height: 6px; background: linear-gradient(90deg,#F97316,#10B981); border-radius: 3px; position: absolute; }
+        .range-marker { width: 16px; height: 16px; background: #061E4A; border: 3px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.15); border-radius: 2px; position: absolute; top: -5px; transform: translateX(-50%); }
+        .confidence-badge { font-family: 'Outfit'; font-weight: 700; font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em; padding: 3px 10px; border-radius: 2px; }
+        .conf-high { background: #F0FDF4; color: #10B981; border: 1px solid #BBF7D0; }
+        .conf-medium { background: #FFFBEB; color: #F59E0B; border: 1px solid #FDE68A; }
+        .conf-low { background: #FEF2F2; color: #EF4444; border: 1px solid #FECACA; }
+    </style>
+</head>
+<body class="p-6 md:p-10 lg:p-14">
+
+<!-- TOP BAR -->
+<nav class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 border-b border-slate-100 pb-8">
+    <div>
+        <h1 class="header-title">판결 예측 시뮬레이터</h1>
+        <p class="text-slate-500 font-medium mt-1 font-outfit uppercase tracking-tight text-xs">
+            Statistical Prediction Engine — Conditional Probability Model
+        </p>
+    </div>
+</nav>
+
+<!-- MAIN GRID -->
+<div class="grid grid-cols-1 lg:grid-cols-[360px_1fr] gap-10">
+    <!-- INPUT PANEL -->
+    <div class="method-card bg-white p-8 rounded-sm self-start lg:sticky lg:top-6">
+        <span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-6">사건 조건 입력</span>
+        <div class="space-y-4">
+            <div><label class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-1">공종 (Work Class)</label>
+                <select id="workClass" class="w-full border border-slate-200 rounded-sm px-3 py-2.5 text-sm outline-none focus:border-accent">
+                    <option value="">All</option><option value="건축공사">건축공사 (441)</option><option value="조경공사">조경공사 (54)</option><option value="기계설비공사">기계설비 (39)</option><option value="전기공사">전기공사 (24)</option><option value="소방공사">소방공사 (22)</option><option value="토목공사">토목공사 (19)</option>
+                </select></div>
+            <div><label class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-1">주요 하자유형</label>
+                <select id="defectType" class="w-full border border-slate-200 rounded-sm px-3 py-2.5 text-sm outline-none focus:border-accent">
+                    <option value="">All</option><option value="시공불량">시공불량 (189, 64%)</option><option value="미시공">미시공 (123, 38%)</option><option value="균열">균열 (46, 91%)</option><option value="변경시공">변경시공 (42, 48%)</option><option value="누수">누수 (7, 86%)</option><option value="결로">결로 (6, 67%)</option>
+                </select></div>
+            <div><label class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-1">하자 위치</label>
+                <select id="location" class="w-full border border-slate-200 rounded-sm px-3 py-2.5 text-sm outline-none focus:border-accent">
+                    <option value="">All</option><option value="지하주차장">지하주차장 (98)</option><option value="세대내부">세대내부 (95)</option><option value="외부단지">외부단지 (60)</option><option value="외벽">외벽 (47)</option><option value="계단실">계단실 (45)</option><option value="옥상">옥상 (33)</option><option value="욕실">욕실 (26)</option>
+                </select></div>
+            <div><label class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-1">사용승인 후 경과년수</label>
+                <input type="number" id="yearsElapsed" value="5" min="1" max="20" class="w-full border border-slate-200 rounded-sm px-3 py-2.5 text-sm outline-none focus:border-accent"></div>
+        </div>
+        <button class="w-full bg-navy text-white px-6 py-3 rounded-sm font-outfit font-bold text-sm uppercase tracking-wider mt-6 hover:bg-blue-900 transition" id="predictBtn" onclick="predict()">예측 분석 시작</button>
+    </div>
+
+    <!-- RESULT AREA -->
+    <div id="resultArea">
+        <div class="text-center py-20"><p class="text-xl font-bold text-navy mb-2">조건을 설정하고 예측을 실행하세요</p><p class="text-sm text-slate-400">106건의 실제 판결 데이터 기반 통계 예측</p></div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="mt-16 border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+    <a href="https://www.ninetynine99.co.kr/" target="_blank" rel="noopener noreferrer" style="color:#BFBFBF;font-size:11pt;text-decoration:none;font-family:'Outfit',sans-serif">https://www.ninetynine99.co.kr/</a>
+    <span style="color:#BFBFBF;font-size:11pt;font-family:'Outfit',sans-serif">2026 &copy; All Right Reserved by Ninetynine Inc.</span>
+</footer>
+
+<script>
+let chartWC=null,chartDT=null;
+async function predict(){
+ const btn=document.getElementById('predictBtn'),area=document.getElementById('resultArea');
+ btn.disabled=true;btn.textContent='분석 중...';
+ area.innerHTML='<div class="text-center py-20 text-sm text-slate-400">106건 판례 분석 중...</div>';
+ const params={work_class:document.getElementById('workClass').value,defect_type:document.getElementById('defectType').value,location:document.getElementById('location').value,years_elapsed:parseInt(document.getElementById('yearsElapsed').value)||5};
+ try{
+  const r=await fetch('/repair-law/api/predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(params)});
+  const d=await r.json();if(d.error){area.innerHTML=`<div class="text-red-500 p-8">Error: ${d.error}</div>`;return}
+  renderResult(d);
+ }catch(e){area.innerHTML=`<div class="text-red-500 p-8">요청 실패: ${e.message}</div>`}
+ finally{btn.disabled=false;btn.textContent='예측 분석 시작'}
+}
+
+function renderResult(d){
+ const p=d.prediction,lr=p.liability_ratio;
+ const confClass={high:'conf-high',medium:'conf-medium',low:'conf-low'}[p.confidence];
+ const confText={high:'높음 (20건 이상)',medium:'보통 (5~19건)',low:'낮음 (5건 미만)'}[p.confidence];
+ let html=`
+  <section class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-10">
+   <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">매칭 프로젝트</p><span class="text-4xl font-outfit font-bold text-navy">${p.matching_projects}</span></div>
+   <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">매칭 하자항목</p><span class="text-4xl font-outfit font-bold text-navy">${p.matching_defects}</span></div>
+   <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">예측 책임비율</p><div class="flex items-baseline gap-2"><span class="text-4xl font-outfit font-bold text-navy">${lr.avg}</span><span class="text-xs text-slate-400 font-outfit">%</span></div><div class="mt-4 h-1 w-full bg-slate-200"><div class="h-full bg-accent" style="width:${lr.avg}%"></div></div></div>
+   <div class="kpi-card bg-[#F8FAFC] p-6"><p class="text-[11px] text-slate-500 font-bold mb-2 uppercase tracking-tighter">예측 인용률</p><div class="flex items-baseline gap-2"><span class="text-4xl font-outfit font-bold text-navy">${p.acceptance_rate}</span><span class="text-xs text-slate-400 font-outfit">%</span></div><div class="mt-4 h-1 w-full bg-slate-200"><div class="h-full bg-emerald" style="width:${p.acceptance_rate}%"></div></div></div>
+  </section>
+
+  <div class="method-card bg-white p-8 rounded-sm mb-10">
+   <div class="flex items-center justify-between mb-4">
+    <span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest">예측 책임비율 범위</span>
+    <span class="confidence-badge ${confClass}">${confText}</span>
+   </div>
+   <div class="range-track my-8"><div class="range-fill" style="left:${(lr.min-30)/70*100}%;width:${(lr.max-lr.min)/70*100}%"></div><div class="range-marker" style="left:${(lr.avg-30)/70*100}%"></div></div>
+   <div class="flex justify-between text-xs font-outfit text-slate-400"><span>${lr.min}%</span><span class="font-bold text-navy">${lr.avg}%</span><span>${lr.max}%</span></div>
+  </div>`;
+
+ if(d.similar_cases&&d.similar_cases.length){
+  html+=`<h2 class="text-xl font-bold text-navy font-outfit uppercase tracking-wider mb-6">유사 판례 (상위 ${d.similar_cases.length})</h2>`;
+  d.similar_cases.forEach(c=>{
+   const lrVal=c.lr?(c.lr*100).toFixed(0)+'%':'N/A',amt=c.amt?'KRW '+(c.amt/1e8).toFixed(1)+'B':'--';
+   html+=`<div class="method-card bg-white p-5 rounded-sm mb-3 flex justify-between items-center">
+    <div class="flex gap-3 items-center"><span class="font-outfit font-bold text-accent text-sm">${c.project_id}</span><div><div class="text-sm text-slate-700">${c.project_name||'--'}</div><div class="text-[10px] text-slate-400">${c.court_name||''} / ${c.judgment_date||''} / ${c.contractor||''}</div></div></div>
+    <div class="text-right"><div class="font-outfit font-bold text-sm" style="color:${c.lr>=0.8?'#10B981':'#F97316'}">${lrVal}</div><div class="font-outfit text-xs text-warning">${amt}</div></div>
+   </div>`;
+  });
+ }
+
+ html+=`<h2 class="text-xl font-bold text-navy font-outfit uppercase tracking-wider mt-10 mb-6">분포 분석</h2>
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-10">
+   <div class="method-card bg-white p-6 rounded-sm"><span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-4">공종 (Work Class) Acceptance Rate (%)</span><canvas id="chartWC"></canvas></div>
+   <div class="method-card bg-white p-6 rounded-sm"><span class="text-[11px] font-outfit font-bold text-slate-400 uppercase tracking-widest block mb-4">주요 하자유형 Acceptance Rate (%)</span><canvas id="chartDT"></canvas></div>
+  </div>`;
+ document.getElementById('resultArea').innerHTML=html;
+
+ const wc=d.distributions?.work_class||[],dt=d.distributions?.defect_type||[];
+ const inputWC=document.getElementById('workClass').value,inputDT=document.getElementById('defectType').value;
+ if(chartWC)chartWC.destroy();
+ chartWC=new Chart(document.getElementById('chartWC'),{type:'bar',data:{labels:wc.map(x=>x.name),datasets:[{data:wc.map(x=>x.rate.toFixed(1)),backgroundColor:wc.map(x=>x.name===inputWC?'rgba(59,130,246,0.8)':'rgba(59,130,246,0.25)'),borderRadius:2}]},options:{responsive:true,indexAxis:'y',plugins:{legend:{display:false}},scales:{x:{max:100,ticks:{color:'#94A3B8'},grid:{color:'#F1F5F9'}},y:{ticks:{color:'#475569',font:{size:11}}}}}});
+ if(chartDT)chartDT.destroy();
+ chartDT=new Chart(document.getElementById('chartDT'),{type:'bar',data:{labels:dt.map(x=>x.name),datasets:[{data:dt.map(x=>x.rate.toFixed(1)),backgroundColor:dt.map(x=>x.name===inputDT?'rgba(16,185,129,0.8)':'rgba(16,185,129,0.25)'),borderRadius:2}]},options:{responsive:true,indexAxis:'y',plugins:{legend:{display:false}},scales:{x:{max:100,ticks:{color:'#94A3B8'},grid:{color:'#F1F5F9'}},y:{ticks:{color:'#475569',font:{size:11}}}}}});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+{
+  "project": {
+    "project_id": "P042",
+    "case_no": "2018가합539877",
+    "case_name": "손해배상(기)",
+    "project_name": "갈매더샵나인힐스아파트",
+    "location": "구리시 갈매순환로 10 (갈매동)",
+    "total_units": 857,
+    "total_buildings": 9,
+    "use_approval_date": "2016-06-15",
+    "lawsuit_date": "2018-06-27",
+    "judgment_date": "2022-01-26",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제45민사부"
+  },
+  "parties": [
+    {
+      "party_name": "갈매더샵나인힐스 입주자대표회의",
+      "party_role": "원고",
+      "representative": "이재혁",
+      "law_firm": "법무법인 황해",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.99517
+    },
+    {
+      "party_name": "주식회사 태릉피에프브이",
+      "party_role": "피고_발주자",
+      "representative": "진재근",
+      "law_firm": "법무법인(유한) 세종",
+      "construction_scope": null,
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주식회사 포스코건설",
+      "party_role": "피고_시공사",
+      "representative": "한성희",
+      "law_firm": "법무법인 예헌",
+      "construction_scope": "아파트 신축공사 전체",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "이재광",
+      "law_firm": "법무법인 예헌",
+      "construction_scope": null,
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용 10-2",
+      "work_type_major": "마감",
+      "work_type_detail": "시멘트몰탈",
+      "location_category": "공용부분",
+      "location_sub": "복도",
+      "location_detail": "각동 피로티 벽체",
+      "building_no": null,
+      "defect_description": "피로티 벽체 시멘트몰탈 두께부족",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "exclusion_reason": "원고가 준공내역서상 미장 부분의 정확한 위치를 특정하지 못함",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "석재뿜칠 부분과 미장 부분이 일치하지 않고 하자임을 인정할 증거가 부족함"
+      }
+    },
+    {
+      "defect_id": "공용 1-1",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "외벽 균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "location_detail": "외벽",
+      "building_no": null,
+      "defect_description": "0.3mm 미만 층간균열 발생",
+      "defect_type": "균열",
+      "defect_severity": [
+        "기능상",
+        "안전상",
+        "미관상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85,
+        "cause_note": "미세균열이라도 방치 시 내구력 감소 우려가 있어 충전식 균열보수공법 적용이 타당함"
+      }
+    },
+    {
+      "defect_id": "공용 11-23",
+      "work_type_major": "마감",
+      "work_type_detail": "석재공사",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "location_detail": "외부/필로티/드라이에리어",
+      "building_no": null,
+      "defect_description": "석재 접합부 횡력 대응 촉 미설치",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "안전상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85,
+        "cause_note": "도면에 지시된 꽃임촉 대신 에폭시본드를 사용한 것은 시공상 하자에 해당함"
+      }
+    },
+    {
+      "defect_id": "공용 9-18",
+      "work_type_major": "기타",
+      "work_type_detail": "지붕 공사",
+      "location_category": "공용부분",
+      "location_sub": "단지내",
+      "location_detail": "재활용분리수거장 지붕",
+      "building_no": null,
+      "defect_description": "재활용분리수거장 지붕 물고임",
+      "defect_type": "기타",
+      "defect_severity": [
+        "기능상",
+        "미관상"
+      ],
+      "warranty_year": null,
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85,
+        "cause_note": "설계도면 검토 시 지장을 초래할 수 있는 부분을 시공사가 보완하여 시공할 의무가 있음"
+      }
+    },
+    {
+      "defect_id": "전유 9-7",
+      "work_type_major": "마감",
+      "work_type_detail": "타일 공사",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "욕실 벽체",
+      "building_no": null,
+      "defect_description": "욕실 벽체 타일 뒷채움 부족",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85,
+        "cause_note": "뒷채움 부족은 타일 들뜸 탈락의 원인이 되며 시공물량 차이에 따른 노무비 차액 반영이 타당함"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "구리시장",
+      "warranty_year": "1년차",
+      "bond_period_start": "2016-05-27",
+      "bond_period_end": "2017-05-26",
+      "bond_amount": 595654847,
+      "work_scope": "사용검사 후 하자보수보증"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "구리시장",
+      "warranty_year": "2년차",
+      "bond_period_start": "2016-05-27",
+      "bond_period_end": "2018-05-26",
+      "bond_amount": 1489137120,
+      "work_scope": "사용검사 후 하자보수보증"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "구리시장",
+      "warranty_year": "10년차",
+      "bond_period_start": "2016-05-27",
+      "bond_period_end": "2026-05-26",
+      "bond_amount": 893482280,
+      "work_scope": "사용검사 후 하자보수보증"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "주식회사 태릉피에프브이, 주식회사 포스코건설",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 2236214813,
+      "repair_cost_adjusted": 1900782591,
+      "joint_liability_amount": 1900782591,
+      "final_liability_amount": 1900782591
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 872515213,
+      "repair_cost_adjusted": 741637931,
+      "joint_liability_amount": 738147089,
+      "final_liability_amount": 741637931
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 5,
+    "has_appendix_table": true,
+    "appendix_pages": "27-42",
+    "extraction_confidence": "high",
+    "extraction_notes": "P042 신규: 갈매더샵나인힐스. PFV(태릉PFV) 무자력 인정, 포스코건설 직접 책임. 보증 수익자 구리시장(공공분양). 채권양도비율 99.517%, 책임제한 85%. project_id P041→P042 보정."
+  }
+}

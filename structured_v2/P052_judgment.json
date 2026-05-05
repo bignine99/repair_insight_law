@@ -1,0 +1,187 @@
+{
+  "project": {
+    "project_id": "P052",
+    "case_no": "2019가합52228",
+    "case_name": "손해배상(기)",
+    "project_name": "창원더샵센트럴파크아파트",
+    "location": "창원시 성산구 원이대로863번길 19(가음동)",
+    "total_units": 1458,
+    "total_buildings": null,
+    "use_approval_date": "2017-04-26",
+    "lawsuit_date": "2019-04-24",
+    "judgment_date": "2022-02-10",
+    "court_name": "창원지방법원",
+    "court_division": "제4민사부"
+  },
+  "parties": [
+    {
+      "party_name": "창원더샵센트럴파크아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "진민호(회장)",
+      "law_firm": "법무법인 로앤케이(담당변호사 이상훈, 노경신)",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.980077,
+      "firm_name": "로앤케이"
+    },
+    {
+      "party_name": "가음주공아파트주택재건축정비사업조합",
+      "party_role": "피고_분양자",
+      "representative": null,
+      "law_firm": null,
+      "construction_scope": "분양자/시행자. 2018.12.23 총회 해산결의→2019.2.13 해산등기. 무자력→채권자대위(예비적)",
+      "liability_ratio": null,
+      "area_assignment_ratio": null,
+      "party_role_raw": "비피고_분양자(조합)",
+      "developer_type": "재개발조합"
+    },
+    {
+      "party_name": "주식회사 포스코건설",
+      "party_role": "피고_시공사",
+      "representative": "한성희",
+      "law_firm": "법무법인(유한) 율촌(담당변호사 이재철, 주동진, 김종철)",
+      "construction_scope": "시공사. 주위적: 집합건물법§9③(조합해산→시공자책임). 예비적: 채권자대위. 보조참가인: 현대리바트(가구), 현대엘리베이터(승강기)",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null,
+      "contractor_group": "포스코건설",
+      "firm_name": "율촌"
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증사",
+      "representative": "이재광(사장)",
+      "law_firm": "법무법인(유한) 율촌",
+      "construction_scope": "하자보수보증(2/3/5/10년). 보증금 합계 10,402,757,986원",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null,
+      "party_role_raw": "피고_보증",
+      "guarantor_group": "주택도시보증공사",
+      "firm_name": "율촌"
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "외벽_층간균열",
+      "work_type_major": "건축",
+      "work_type_detail": "옥탑·외벽 층간균열(14M+325M). 표면처리 아닌 충전식 공법 적용. 하자담보=무과실책임→시공기법 불가피성 항변 배척",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "defect_type": "시공불량",
+      "warranty_year": "10년차",
+      "judgment_result": "ACCEPTED",
+      "cause_profile": {
+        "primary_cause": "층간균열→충전식 보수 적용(표면처리 배척)",
+        "secondary_causes": [
+          "무과실책임→분리타설 불가피 항변 무효"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85
+      },
+      "work_type_major_raw": "구조",
+      "defect_type_raw": "부실시공",
+      "item_type": "하자",
+      "work_class": "건축공사",
+      "work_class_code": "1",
+      "work_type_standard": "철근콘크리트공사",
+      "work_type_standard_code": "1-03",
+      "location_space": "외벽"
+    },
+    {
+      "defect_id": "VAT_공제부정_조합해산",
+      "work_type_major": "기타",
+      "work_type_detail": "조합이 과세사업자이나 해산→무자력→하자보수 명의 용역계약 체결 기대 불가→VAT 공제 불가. 국민주택규모(85㎡이하)=면세사업→매입세액 공제 불가. 조합원분양분=재화공급 아님→공제 불가",
+      "location_category": null,
+      "location_sub": "법리/비용",
+      "defect_type": "기타",
+      "warranty_year": "해당없음",
+      "judgment_result": "REJECTED",
+      "cause_profile": {
+        "primary_cause": "조합 해산→무자력→VAT 공제/환급 사실상 불가능(대법원 2021다210195)",
+        "secondary_causes": [
+          "국민주택규모 면세사업",
+          "조합원분양=재화공급 아님"
+        ],
+        "liability_limit_applied": false,
+        "liability_ratio": null
+      },
+      "warranty_year_raw": "전체",
+      "location_category_raw": "법리",
+      "location_sub_raw": "부가가치세",
+      "item_type": "법리",
+      "work_class": null,
+      "work_class_code": null,
+      "location_space": null
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 1560413700,
+      "coverage_period": "사용검사일~2년",
+      "judgment_amount": null,
+      "status": "보증금 15.6억",
+      "bond_type_raw": "하자보수보증(2년)",
+      "bond_year": 2
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 4161103195,
+      "coverage_period": "사용검사일~3년",
+      "judgment_amount": null,
+      "status": "보증금 41.6억",
+      "bond_type_raw": "하자보수보증(3년)",
+      "bond_year": 3
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 2600689495,
+      "coverage_period": "사용검사일~5년",
+      "judgment_amount": null,
+      "status": "보증금 26억",
+      "bond_type_raw": "하자보수보증(5년)",
+      "bond_year": 5
+    },
+    {
+      "bond_type": "하자보수보증",
+      "issuer": "주택도시보증공사",
+      "bond_amount": 2080551596,
+      "coverage_period": "사용검사일~10년",
+      "judgment_amount": null,
+      "status": "보증금 20.8억",
+      "bond_type_raw": "하자보수보증(10년)",
+      "bond_year": 10
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "포스코건설(시공사)",
+      "area_type": "채권양도 1,428세대(98.0077%)",
+      "warranty_year": "전체",
+      "repair_cost_subtotal": 3555995239,
+      "repair_cost_adjusted": 3488003089,
+      "joint_liability_amount": 2964802625,
+      "final_liability_amount": 2964802625,
+      "notes": "공용2,219M+전유1,336M=합계3,555M→채권양도비율→3,488M×85%=2,964,802,625원. 조합해산→집합건물법§9③ 시공자 책임"
+    },
+    {
+      "responsible_party": "주택도시보증공사(보증)",
+      "area_type": "사용검사 후 하자",
+      "warranty_year": "2~10년차",
+      "repair_cost_subtotal": null,
+      "repair_cost_adjusted": null,
+      "joint_liability_amount": 1587094757,
+      "final_liability_amount": 1616506372,
+      "notes": "공동 1,587M+단독 29M=합계 1,616M. 보증금 합계 10,402M. 지연이자 연6%(상법)"
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 2,
+    "has_appendix_table": true,
+    "appendix_pages": "별지1(공용부분 63페이지), 별지2(전유부분)",
+    "extraction_confidence": "high",
+    "extraction_notes": "본문 38페이지 양호. 101페이지 대형 사건. 특이: (1)보조참가인(현대리바트, 현대엘리베이터), (2)책임제한85%, (3)VAT 공제 부정(조합 해산+무자력+국민주택면세), (4)채권자대위(예비적), (5)제척기간 항변 배척(포괄적 권리행사)"
+  }
+}

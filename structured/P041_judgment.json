@@ -1,0 +1,284 @@
+{
+  "project": {
+    "project_id": "P041",
+    "case_no": "2018가합517310",
+    "case_name": "하자보수보증금 등",
+    "project_name": "안성롯데캐슬아파트",
+    "location": "안성시 대덕면 서동대로 4725",
+    "total_units": 2320,
+    "total_buildings": 30,
+    "use_approval_date": "2016-02-26",
+    "lawsuit_date": "2018-03-16",
+    "judgment_date": "2021-01-13",
+    "court_name": "서울중앙지방법원",
+    "court_division": "제24민사부"
+  },
+  "parties": [
+    {
+      "party_name": "안성롯데캐슬아파트 입주자대표회의",
+      "party_role": "원고",
+      "representative": "한종심",
+      "law_firm": "법무법인 산하",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": 0.951015
+    },
+    {
+      "party_name": "신동해투자일호피에프브이 주식회사",
+      "party_role": "피고_발주자",
+      "representative": "이명호",
+      "law_firm": "법무법인 세결",
+      "construction_scope": null,
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "롯데건설 주식회사",
+      "party_role": "피고_시공사",
+      "representative": "하석주",
+      "law_firm": "법무법인(유한) 로고스",
+      "construction_scope": "신축공사 전체(전기공사 제외)",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주식회사 신보기전",
+      "party_role": "피고_시공사",
+      "representative": "정종욱",
+      "law_firm": null,
+      "construction_scope": "전기, 통신, 소방설비공사",
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "우리자산신탁 주식회사",
+      "party_role": "피고_발주자",
+      "representative": "이창하, 이창재",
+      "law_firm": "법무법인 세결",
+      "construction_scope": null,
+      "liability_ratio": null,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "주택도시보증공사",
+      "party_role": "피고_보증기관",
+      "representative": "이재광",
+      "law_firm": "법무법인(유한) 로고스",
+      "construction_scope": null,
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null
+    },
+    {
+      "party_name": "전기공사공제조합",
+      "party_role": "피고_보증기관",
+      "representative": "김성관",
+      "law_firm": null,
+      "construction_scope": null,
+      "liability_ratio": 0.85,
+      "area_assignment_ratio": null
+    }
+  ],
+  "defect_items": [
+    {
+      "defect_id": "공용 001, 021, 062, 143",
+      "work_type_major": "철근콘크리트",
+      "work_type_detail": "구조체 균열",
+      "location_category": "공용부분",
+      "location_sub": "외벽",
+      "location_detail": "외벽",
+      "building_no": null,
+      "defect_description": "외벽 관통 균열로 인한 우수 유입 및 내벽 오염",
+      "defect_type": "균열",
+      "defect_severity": [
+        "기능상",
+        "안전상"
+      ],
+      "warranty_year": "10년차",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85,
+        "cause_note": "관통 균열은 구조적 내구성 저하를 초래하므로 습식 주입식 공법 보수가 적정함"
+      }
+    },
+    {
+      "defect_id": "공용 10, 30, 48, 139, 152, 155",
+      "work_type_major": "마감",
+      "work_type_detail": "석재공사",
+      "location_category": "공용부분",
+      "location_sub": "기타",
+      "location_detail": "외벽, 계단실, 현관, 필로티 등",
+      "building_no": null,
+      "defect_description": "석재 파손 균열 오염 이색 물먹음 현상",
+      "defect_type": "기타",
+      "defect_severity": [
+        "미관상",
+        "기능상"
+      ],
+      "warranty_year": "2년차",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [
+          "자연노화"
+        ],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85,
+        "cause_note": "재료 불량 또는 보양 불량 등 시공상 과실이 복합적으로 작용함"
+      }
+    },
+    {
+      "defect_id": "공용 미시공 4",
+      "work_type_major": "잡공사",
+      "work_type_detail": "계단 난간",
+      "location_category": "공용부분",
+      "location_sub": "계단실",
+      "location_detail": "각 동 계단",
+      "building_no": null,
+      "defect_description": "계단 난간 끝나는 지점 손잡이 30cm 미연장",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "안전상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "ACCEPTED",
+      "exclusion_reason": null,
+      "cause_profile": {
+        "primary_cause": "미시공",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85,
+        "cause_note": "건축물 피난·방화구조 규칙에 따른 안전사고 대비 필수 시공 사항임"
+      }
+    },
+    {
+      "defect_id": "전유 1-4",
+      "work_type_major": "창호",
+      "work_type_detail": "방화문 도어체크",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "대피공간",
+      "building_no": null,
+      "defect_description": "대피공간 갑종방화문 도어체크 미시공",
+      "defect_type": "미시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "REJECTED_DESIGN",
+      "exclusion_reason": "시공 당시 관련 지침상 의무화 대상 아님",
+      "cause_profile": {
+        "primary_cause": "도면불일치",
+        "secondary_causes": [],
+        "liability_limit_applied": false,
+        "liability_ratio": null,
+        "cause_note": "2018년 지침 시달 이전 건축허가 세대로서 법적 시공 의무가 인정되지 않음"
+      }
+    },
+    {
+      "defect_id": "전유 2-1",
+      "work_type_major": "마감",
+      "work_type_detail": "타일 뒷채움",
+      "location_category": "전유부분",
+      "location_sub": "세대내부",
+      "location_detail": "욕실",
+      "building_no": null,
+      "defect_description": "욕실 벽체타일 뒷채움 부족(70% 미만)",
+      "defect_type": "부실시공",
+      "defect_severity": [
+        "기능상"
+      ],
+      "warranty_year": "사용승인전",
+      "judgment_result": "PARTIAL",
+      "exclusion_reason": "특기시방서의 70% 충진 기준 적용",
+      "cause_profile": {
+        "primary_cause": "시공불량",
+        "secondary_causes": [],
+        "liability_limit_applied": true,
+        "liability_ratio": 0.85,
+        "cause_note": "표준시방서보다 구체적인 특기시방서의 70% 기준을 우선 적용하여 보수비 산정함"
+      }
+    }
+  ],
+  "warranty_bonds": [
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "1년차",
+      "bond_period_start": "2016-02-02",
+      "bond_period_end": "2017-02-01",
+      "bond_amount": 1725131622,
+      "work_scope": "신축공사 전체(전기공사 제외)"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "주택도시보증공사",
+      "beneficiary": "롯데건설 주식회사",
+      "warranty_year": "2년차",
+      "bond_period_start": "2016-02-02",
+      "bond_period_end": "2018-02-01",
+      "bond_amount": 1725131622,
+      "work_scope": "신축공사 전체(전기공사 제외)"
+    },
+    {
+      "bond_type": "하자보수보증서",
+      "issuer": "전기공사공제조합",
+      "beneficiary": "주식회사 신보기전",
+      "warranty_year": "1년차",
+      "bond_period_start": "2016-02-27",
+      "bond_period_end": "2017-02-26",
+      "bond_amount": 918000000,
+      "work_scope": "전기, 통신, 소방설비공사"
+    }
+  ],
+  "liability_aggregation": [
+    {
+      "responsible_party": "신동해투자일호피에프브이 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 5243595646,
+      "repair_cost_adjusted": 4457056297,
+      "joint_liability_amount": null,
+      "final_liability_amount": 4515953304
+    },
+    {
+      "responsible_party": "롯데건설 주식회사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 5177989719,
+      "repair_cost_adjusted": 4401291261,
+      "joint_liability_amount": 4401291261,
+      "final_liability_amount": 4460188268
+    },
+    {
+      "responsible_party": "주택도시보증공사",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 2914974802,
+      "repair_cost_adjusted": 2477728582,
+      "joint_liability_amount": 2477728582,
+      "final_liability_amount": 2477728582
+    },
+    {
+      "responsible_party": "주식회사 신보기전",
+      "area_type": "공용부분(당초)",
+      "warranty_year": null,
+      "repair_cost_subtotal": 65605919,
+      "repair_cost_adjusted": 55765031,
+      "joint_liability_amount": 55765031,
+      "final_liability_amount": 55765031
+    }
+  ],
+  "metadata": {
+    "total_defect_items_found": 5,
+    "has_appendix_table": true,
+    "appendix_pages": "51-93",
+    "extraction_confidence": "high",
+    "extraction_notes": "P041 신규: 안성롯데캐슬. 2320세대/30동 최대규모. PFV+전기분리발주. 신동해투자 무자력 인정, 우리자산신탁 분양자지위 부정으로 제외. 보증 3건만(주택도시보증공사 1-2년차, 전기공사공제조합 1년차). project_id P040→P041 보정."
+  }
+}
